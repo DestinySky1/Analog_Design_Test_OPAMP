@@ -16,7 +16,7 @@
 
 ![RNL 晶体管图，左侧 PMOS 输入对向下折叠，右侧 NMOS 输入对向上折叠，中部两节点驱动第二级](../schematics/rail_to_rail/stage1.svg)
 
-[可编辑 RNL 源文件](../netlists/rail_to_rail/stage1.sp) · [矢量晶体管图](../schematics/rail_to_rail/stage1.svg)
+[可编辑 RNL 源文件](../schematics/rail_to_rail/stage1.sp) · [矢量晶体管图](../schematics/rail_to_rail/stage1.svg)
 
 从左侧 M12/M13 和右侧 M70/M71 的栅极都能直接追到 VIP/VIN。**低共模**时，M11 从 VDD 供电，PMOS 输入对的漏电流注入 net1/net3，再经下侧 NMOS 共栅管 M1/M10 折回 VON1/VOP1。**高共模**时，M72 将尾电流引到 VSS，NMOS 输入对从 net8/net9 吸电流，信号经上侧 PMOS 共栅管 M5/M4 折回同一对高阻节点。按图中的差分极性接线后，两条路径给第二级的差分激励同向。在 0.528 V 附近，两种输入管的单管跨导均约 0.714 mS；在 0 V，由 M12 提供约 1.232 mS，在 1.1 V，由 M70 提供约 1.734 mS。
 

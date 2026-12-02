@@ -20,8 +20,8 @@
 
 | 目录 | 内容 |
 |---|---|
-| `netlists/` | 仿真网表、参考网表和可编辑的 RNL 源网表（如 `ota.rnl.sp`、`ota.sp`） |
-| `schematics/` | 原理图导出图和标注图（如 SVG、PNG、PDF） |
+| `netlists/` | 仿真网表、移植用的参考网表 |
+| `schematics/` | 可编辑的 RNL 原理图源文件（如 `ota.rnl.sp`、带 RNL 注释的 `ota.sp`），以及原理图导出图和标注图 |
 | `tb/` | 本轮的测试台、设计复算和验证脚本 |
 | `results/` | 仿真指标、扫描表、波形、原始验证数据 |
 | `figures/` | 性能曲线、对比图 |

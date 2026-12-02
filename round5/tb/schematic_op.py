@@ -60,7 +60,7 @@ if __name__ == "__main__":
     args = p.parse_args()
     design, work = args.design, args.work
     work.mkdir(parents=True, exist_ok=True)
-    source = design / "netlists/ota.sp"
+    source = design / "schematics/ota.sp"
     rows = {r[0]:r for line in (design/"netlists/ota.cir").read_text().splitlines()
             if line[:1] in ("M","R","C") for r in [line.split()]}
     panels = []

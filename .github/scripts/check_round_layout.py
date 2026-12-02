@@ -30,8 +30,8 @@ def layout_error(path):
         if parts[1:] == ("README.md",):
             return None
         if len(parts) >= 3 and parts[1] in CATEGORIES:
-            if parts[1] != "netlists" and is_rnl_source(Path(path)):
-                return f"可编辑的 RNL 源网表应放在 {top}/netlists/。"
+            if parts[1] != "schematics" and is_rnl_source(Path(path)):
+                return f"可编辑的 RNL 原理图源文件应放在 {top}/schematics/。"
             return None
         return f"请按用途放入 {top}/ 下的分类目录，可选 {', '.join(sorted(CATEGORIES))}。"
     if (len(parts) == 1 and top in ROOT_FILES) or (top == ".github" and len(parts) > 1):

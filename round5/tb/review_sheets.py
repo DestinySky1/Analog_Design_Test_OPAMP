@@ -13,10 +13,7 @@ def label_sheets(drawing, device_file, destination):
             measurement = device_file.parent / "review" / "schematic_op.csv"
     with measurement.open() as fp:
         data = {r["name"]:{k:float(v) for k,v in r.items() if k!="name"} for r in csv.DictReader(fp)}
-    source = drawing / "ota.sp"
-    if drawing.name == "schematics" and not source.exists():
-        source = drawing.parent / "netlists/ota.sp"
-    lines = source.read_text().splitlines()
+    lines = (drawing / "ota.sp").read_text().splitlines()
     rows = {r[0]:r for line in lines if line[:1] in ("M","R","C") for r in [line.split()]}
     panels = []
     for key, (_, _, place) in PANELS.items():

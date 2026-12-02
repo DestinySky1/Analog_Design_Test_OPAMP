@@ -18,10 +18,10 @@ jobs:
           echo "bba0575cd8c40d8973862e0d1740e4d860b9370aa14c3017005550de3d1415d7  $RUNNER_TEMP/$archive" | sha256sum -c -
           tar -xzf "$RUNNER_TEMP/$archive" -C "$RUNNER_TEMP" rnl
           export PATH="$RUNNER_TEMP:$PATH"
-          rnl check round3/netlists/ota.rnl.sp
+          rnl check round3/schematics/ota.rnl.sp
           python3 sim/check_schematic.py
-          rnl check round5/netlists/rail_to_rail/stage1.sp
-          rnl check round4/netlists/ota.rnl.sp
+          rnl check round5/schematics/rail_to_rail/stage1.sp
+          rnl check round4/schematics/ota.rnl.sp
           python3 sim/check_schematic.py round4
   replay:
     runs-on: ubuntu-24.04
@@ -167,7 +167,7 @@ jobs:
           (cd verified-replay && zip -qr ../actions-replay.zip .)
           if [ "$GITHUB_REF_NAME" = v0.2.0 ]; then
             (cd verified-round4 && zip -qr ../round4-review.zip .)
-            gh release create "$GITHUB_REF_NAME" --verify-tag --title "v0.2.0 · 分级 gm/ID 设计的第四版 OTA" --generate-notes --notes-file round4/reports/release.md round4-review.zip verified-round4/design.pdf round4/netlists/ota.cir round4/netlists/stage1.cir round4/netlists/stage2.cir round4/netlists/ota.rnl.sp round4/schematics/ota.rnl.svg round4/schematics/ota.rnl.png
+            gh release create "$GITHUB_REF_NAME" --verify-tag --title "v0.2.0 · 分级 gm/ID 设计的第四版 OTA" --generate-notes --notes-file round4/reports/release.md round4-review.zip verified-round4/design.pdf round4/netlists/ota.cir round4/netlists/stage1.cir round4/netlists/stage2.cir round4/schematics/ota.rnl.sp round4/schematics/ota.rnl.svg round4/schematics/ota.rnl.png
           elif [ -d verified-bias ]; then
             (cd verified-bias && zip -qr ../bias-review.zip .)
             if [ "$GITHUB_REF_NAME" = v0.1.3 ]; then
@@ -177,9 +177,9 @@ jobs:
               title="v0.1.2 · OTA 七项偏置与共模复核"
               notes="补测第三版 OTA 的 40 组逐管工作点、20 个失配样本、大信号与共模环路。四个假设 SS/SF、85 °C 工作点的尾管饱和余量为负，最低 −3.28 mV。bias-review.zip 含测试网表、模型假设、频响、瞬态和日志。原设计可按 v0.1.1 复现。见 [测量定义及边界](https://github.com/DestinySky1/Analog_Design_Test_OPAMP/blob/v0.1.2/audit/bias/README.md)。"
             fi
-            gh release create "$GITHUB_REF_NAME" --verify-tag --title "$title" --generate-notes --notes "$notes" bias-review.zip round3/netlists/ota.rnl.sp round3/schematics/ota.rnl.svg round3/schematics/ota.rnl.png verified-replay/round3/reports/ota.pdf audit/nominal.zip actions-replay.zip
+            gh release create "$GITHUB_REF_NAME" --verify-tag --title "$title" --generate-notes --notes "$notes" bias-review.zip round3/schematics/ota.rnl.sp round3/schematics/ota.rnl.svg round3/schematics/ota.rnl.png verified-replay/round3/reports/ota.pdf audit/nominal.zip actions-replay.zip
           elif [ "$GITHUB_REF_NAME" = v0.1.1 ]; then
-            gh release create "$GITHUB_REF_NAME" --verify-tag --title "v0.1.1 · 最终 OTA 网表与原理图" --generate-notes --notes-file round3/reports/schematic-release.md round3/netlists/ota.rnl.sp round3/schematics/ota.rnl.svg round3/schematics/ota.rnl.png verified-replay/round3/reports/ota.pdf audit/nominal.zip actions-replay.zip
+            gh release create "$GITHUB_REF_NAME" --verify-tag --title "v0.1.1 · 最终 OTA 网表与原理图" --generate-notes --notes-file round3/reports/schematic-release.md round3/schematics/ota.rnl.sp round3/schematics/ota.rnl.svg round3/schematics/ota.rnl.png verified-replay/round3/reports/ota.pdf audit/nominal.zip actions-replay.zip
           else
             gh release create "$GITHUB_REF_NAME" --verify-tag --title "v0.1.0 · 180 nm 全差分 OTA 三轮设计" --notes-file audit/release-notes.md verified-replay/round3/reports/ota.pdf audit/nominal.zip actions-replay.zip
           fi

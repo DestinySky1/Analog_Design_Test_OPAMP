@@ -93,9 +93,8 @@ def export_labels(drawing,dest,panels,data):
 def atlas(design,work,rnl,ttc):
     from schematic_op import compare
     review=design/"results/review";dest=design/"schematics"
-    netlists = design / "netlists"
-    panels,_=build(design,dest,work/"geometry",rnl,source_dir=netlists)
-    op,note=compare(design,netlists/"ota.sp",review,work/"electrical")
+    panels,_=build(design,dest,work/"geometry",rnl)
+    op,note=compare(design,dest/"ota.sp",review,work/"electrical")
     (review/"rnl_check.txt").write_text((work/"geometry/ota.log").read_text()+"\n"+note)
     values={d["name"]:d for d in op}
     export_labels(dest,dest/"annotated",panels,values)

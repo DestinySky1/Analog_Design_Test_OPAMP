@@ -80,10 +80,7 @@ def main():
     source=drawing.emit([diagram],rows,title="FoldedInput",offset=(0,0))
     dest=args.dest
     dest.mkdir(parents=True,exist_ok=True)
-    source_dir = dest
-    if dest.resolve() == HERE.parents[1] / "schematics/rail_to_rail":
-        source_dir = HERE.parents[1] / "netlists/rail_to_rail"
-    path=source_dir/"stage1.sp"
+    path=dest/"stage1.sp"
     path.write_text(source)
     subprocess.run([args.rnl,"check",str(path)],check=True)
     subprocess.run([args.rnl,"render",str(path),"-o",str(dest)],check=True)

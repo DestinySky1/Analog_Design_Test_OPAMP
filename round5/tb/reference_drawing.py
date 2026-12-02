@@ -173,7 +173,7 @@ def emit(panels,rows,title="OTA", offset=None):
     return "\n".join(circuit+["* @RNL {"]+["*   "+x for x in r]+["* }",".ends "+title,".end",""])
 
 
-def build(design, dest, work, rnl, *, source_dir=None):
+def build(design, dest, work, rnl):
     dut=design if design.is_file() else design/"netlists/ota.cir"
     rows={s[0]:s for l in dut.read_text().splitlines() if l[:1] in ("M","R","C") for s in [l.split()]}
     panels=[]
@@ -191,13 +191,7 @@ def build(design, dest, work, rnl, *, source_dir=None):
             raise RuntimeError(f"RNL check failed for {path}: {log}")
         subprocess.run([rnl,"render",str(path),"-o",str(work/"render")],capture_output=True,check=True)
         return (work/"render"/(name+".OTA.svg")).read_bytes()
-    source=emit(panels,rows)
-    if source_dir is None:
-        source_dir = dest
-        if dut.parent.name == "netlists" and dest.resolve() == dut.resolve().parent.parent / "schematics":
-            source_dir = dut.parent
-    source_dir.mkdir(parents=True, exist_ok=True)
-    (source_dir / "ota.sp").write_text(source)
+    source=emit(panels,rows);(dest/"ota.sp").write_text(source)
     (dest/"ota.svg").write_bytes(render("ota",source))
     for g in panels:
         (dest/(FILES[g.key]+".svg")).write_bytes(render(g.key,emit([g],rows,offset=(0,0))))

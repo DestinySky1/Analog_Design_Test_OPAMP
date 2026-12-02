@@ -36,7 +36,7 @@
 
 新版按参考报告图 1、图 2 手工布置晶体管、电源轨、局部连线和结点。第一级偏置的三列器件与参考分压共页，M54/M58 与浮动驱动和推挽管共页，六条补偿支路接回相应的折叠或输出节点。五个原有功能区在总图中保留原报告的阅读顺序，新增的四管输入移位级另列。原网表和 180 nm 版的差异详见上文。
 
-[RNL 0.4 可编辑整机网表](netlists/ota.sp) · [偏置](schematics/cascode_bias.svg) · [第一级](schematics/folded_stage.svg) · [推挽第二级](schematics/push_pull.svg) · [共模反馈](schematics/cm_feedback.svg) · [驱动偏置](schematics/driver_bias.svg) · [新增输入移位](schematics/input_shift.svg) · [尺寸和工作点图册](reports/rnl_schematics_zh.pdf)
+[RNL 0.4 可编辑整机网表](schematics/ota.sp) · [偏置](schematics/cascode_bias.svg) · [第一级](schematics/folded_stage.svg) · [推挽第二级](schematics/push_pull.svg) · [共模反馈](schematics/cm_feedback.svg) · [驱动偏置](schematics/driver_bias.svg) · [新增输入移位](schematics/input_shift.svg) · [尺寸和工作点图册](reports/rnl_schematics_zh.pdf)
 
 ## 从器件工作点到整机
 
