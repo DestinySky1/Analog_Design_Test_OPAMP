@@ -4,7 +4,7 @@
 
 ![左图为增益随差分输出电压变化，右图为直流增益随输入共模电压变化](input_output_ranges.png)
 
-[双图矢量 PDF](input_output_ranges.pdf) · [SPICE](ota.cir) · [Spectre](ota.scs) · [输入曲线数据](data/input_range.csv) · [输出曲线数据](data/output_swing.csv) · [28 nm 参考网表](../OTA_schematic.scs)
+[中文设计说明 PDF](design_zh.pdf) · [双图矢量 PDF](input_output_ranges.pdf) · [SPICE](ota.cir) · [Spectre](ota.scs) · [输入曲线数据](data/input_range.csv) · [输出曲线数据](data/output_swing.csv) · [28 nm 参考网表](../OTA_schematic.scs)
 
 ## 两条曲线如何测量
 
@@ -26,7 +26,7 @@ MPbal0/1、MNbal0/1 的栅极接半电源 VOCREF。它们和相应输入管共�
 
 沿用指定 skill 的规格、单管表、分级定尺、整机反馈验证顺序。小信号一阶估算为 $i_{od,1}\simeq(g_{mp}+g_{mn})v_{id}$，$A_d\simeq G_{m,1}R_{out,1}A_2$。这给出两个独立的定尺条件：两端至少有一对输入管提供足够跨导，且交接时跨导和折叠节点输出电阻的变化不把增益拉出窗口。3 dB 允许的最大增益比为 $10^{3/20}=1.413$，标称实测最大／最小比为 1.191。[OPAMP__SKILL 设计流程](https://github.com/DestinySky1/OPAMP__SKILL/tree/8305966)
 
-用同一张 BSIM3 卡、10 µm 单管、0.18 µm 沟道，在实际源体偏置和漏源电压下，以 2 mV 步长扫描栅压，取 $J_D=|I_D|/W$、$g_m/I_D$，再用 $W=|I_{D,支路}|/J_D$ 回代。低轨 M12 支路为 53.30 µA，单管电流密度 0.2830 µA/µm，回算约 188 µm；高轨 M70 支路为 67.85 µA，电流密度 0.2615 µA/µm，回算约 259 µm。整机按全程增益起伏选用 **PMOS 200/0.18 µm、NMOS 270/0.18 µm**；平衡管分别取主对宽度的 0.65 倍。单管回算值与最终尺寸分别记录，便于检查宽度效应和模型近似。[单管扫描](data/mos_sweep.csv) · [工作点与宽度回代](data/sizing.csv)
+用同一张 BSIM3 卡、10 µm 单管、0.18 µm 沟道，在实际源体偏置和漏源电压下，以 2 mV 步长扫描栅压，取 $J_D=|I_D|/W$、$g_m/I_D$，再用 $W=|I_{D,\mathrm{branch}}|/J_D$ 回代。低轨 M12 支路为 53.30 µA，单管电流密度 0.2830 µA/µm，回算约 188 µm；高轨 M70 支路为 67.85 µA，电流密度 0.2615 µA/µm，回算约 259 µm。整机按全程增益起伏选用 **PMOS 200/0.18 µm、NMOS 270/0.18 µm**；平衡管分别取主对宽度的 0.65 倍。单管回算值与最终尺寸分别记录，便于检查宽度效应和模型近似。[单管扫描](data/mos_sweep.csv) · [工作点与宽度回代](data/sizing.csv)
 
 | 同台复跑的网表 | 按峰值 −3 dB 的输入区间 | VSS／VDD 处增益 | 第一级共模环路最小相位裕度，输入 0.55 V |
 |---|---:|---:|---:|
