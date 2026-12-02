@@ -28,4 +28,8 @@
 
 Round2 是参考对照，材料集中在 [设计过程](round2/design/)。跨轮共用的课程资料在 [REF/](REF/)，模型在 [model/](model/)，通用仿真和原理图核对工具在 [sim/](sim/)，跨轮复核包及原始输入校验清单在 [audit/](audit/)。
 
+同一轮有多个方案时，在分类下再分方案，例如 `round6/netlists/variant_a/ota.cir` 和 `round6/results/variant_a/pvt.csv`。轮次目录顶层可放 `README.md` 作为入口。
+
+每个 PR 都运行 `round-layout`，检查 Git 跟踪的全部文件。检查会指出不合规的路径和可用分类。评审时还需核对材料的实际用途，特别是放入共用目录的文件。若要新增全项目顶层入口，在同一个 PR 中说明用途，并同步更新本约定与路径检查。检查命令为 `python3 .github/scripts/check_round_layout.py`。
+
 查看在办事项和验收条件用 [Issues](https://github.com/DestinySky1/Analog_Design_Test_OPAMP/issues)，查看待审改动用 [Pull requests](https://github.com/DestinySky1/Analog_Design_Test_OPAMP/pulls)。实际检查结果见 [Actions](https://github.com/DestinySky1/Analog_Design_Test_OPAMP/actions)，已发布版本和附件见 [Releases](https://github.com/DestinySky1/Analog_Design_Test_OPAMP/releases)。
