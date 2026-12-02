@@ -1,0 +1,70 @@
+* Round 7: VBN1-biased input shunts, five-MOS bias and floating Class-AB outputs
+.subckt OTA VDD VIN VIP VON VOP VSS
+* First-stage current mirror and reference shifts
+Iref VDD VBN2 31.4752u
+Mbn VBN1 VBN1 VSS VSS nch W=39.344u L=0.6u
+Mbc VBP2 VBN1 VSS VSS nch W=39.344u L=0.6u
+Mbp VBP1 VBP1 VDD VDD pch W=88.524u L=0.6u
+MshiftP VBN1 VSS VBN2 VBN2 pch W=6.40693u L=0.6u
+MshiftN VBP1 VDD VBP2 VSS nch W=0.990998u L=0.6u
+R2 VDD VOCREF 290.478K
+R3 VOCREF VSS 290.478K
+* Parallel tails and complementary inputs
+M11 net11 VBP1 VDD VDD pch W=433.47u L=0.3u
+M64 net11 VCMFB VDD VDD pch W=10.0969u L=0.3u
+M12 net1 VIP net11 VDD pch W=527.88u L=0.18u
+M13 net3 VIN net11 VDD pch W=527.88u L=0.18u
+MPbal0 net1 VBN1 net11 VDD pch W=23.7066u L=0.18u
+MPbal1 net3 VBN1 net11 VDD pch W=23.7066u L=0.18u
+M72 ntail VBN1 VSS VSS nch W=2.98968u L=0.42u
+M65 ntail VCMFB VSS VSS nch W=194.536u L=0.42u
+M70 net8 VIP ntail VSS nch W=28.3469u L=0.18u
+M71 net9 VIN ntail VSS nch W=28.3469u L=0.18u
+MNbal0 net8 VBN1 ntail VSS nch W=393.771u L=0.18u
+MNbal1 net9 VBN1 ntail VSS nch W=393.771u L=0.18u
+* Folded-cascode first stage
+M7 net8 VBP1 VDD VDD pch W=596.548u L=0.54u
+M5 VON1 VBP2 net8 VDD pch W=68.5652u L=0.3u
+M1 VON1 VBN2 net1 VSS nch W=78.6412u L=0.3u
+M9 net1 VBN1 VSS VSS nch W=182.212u L=0.693u
+M6 net9 VBP1 VDD VDD pch W=596.548u L=0.54u
+M4 VOP1 VBP2 net9 VDD pch W=68.5652u L=0.3u
+M10 VOP1 VBN2 net3 VSS nch W=78.6412u L=0.3u
+M8 net3 VBN1 VSS VSS nch W=182.212u L=0.693u
+* Floating Class-AB replica bias
+M48 VBIAS2 VBP1 VDD VDD pch W=8.97505u L=0.42u
+M3 VBIAS2 VBIAS2 net19 VSS nch W=6.18677u L=0.18u
+M15 net19 net19 VSS VSS nch W=5.89862u L=0.18u
+M0 net22 net22 VDD VDD pch W=4.61889u L=0.18u
+M2 VBIAS1 VBIAS1 net22 net22 pch W=26.3234u L=0.18u
+M49 VBIAS1 VBN1 VSS VSS nch W=4.10191u L=0.42u
+* Left / right floating gate drive, outputs, and local compensation
+M54 VON1 VBP1 VDD VDD pch W=16.2613u L=0.42u
+M33 net17 VBIAS1 VON1 VON1 pch W=26.1119u L=0.18u
+M34 VON1 VBIAS2 net17 VSS nch W=7.25517u L=0.18u
+M55 net17 VBN1 VSS VSS nch W=7.81994u L=0.42u
+M44 VOP VON1 VDD VDD pch W=202.241u L=0.18u
+M36 VOP net17 VSS VSS nch W=324.678u L=0.18u
+Rx0 VON1 VBP1 49.7746K
+Cfold0 net1 VOP 0.42285p
+M58 VOP1 VBP1 VDD VDD pch W=16.2613u L=0.42u
+M41 net18 VBIAS1 VOP1 VOP1 pch W=26.1119u L=0.18u
+M40 VOP1 VBIAS2 net18 VSS nch W=7.25517u L=0.18u
+M57 net18 VBN1 VSS VSS nch W=7.81994u L=0.42u
+M43 VON VOP1 VDD VDD pch W=202.241u L=0.18u
+M42 VON net18 VSS VSS nch W=324.678u L=0.18u
+Rx2 VOP1 VBP1 49.7746K
+Cfold2 net3 VON 0.42285p
+* Output common-mode sensing and single tail regulator
+R0 VOP VOC 169.22K
+R1 VOC VON 169.22K
+Cf0 VOP VOC 0.0140655p
+Cf1 VON VOC 0.0140655p
+M62 net21 net21 VDD VDD pch W=6.80984u L=0.64713u
+M63 VCMFB net21 VDD VDD pch W=6.80984u L=0.64713u
+M46 net21 VOCREF net23 VSS nch W=2.33811u L=0.32356u
+M45 VCMFB VOC net23 VSS nch W=2.43865u L=0.32356u
+M59 net23 VBN1 VSS VSS nch W=3.5488u L=0.6u
+Cservo VCMFB cmz 87.1345p
+Rservo cmz VSS 1.29321K
+.ends OTA

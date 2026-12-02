@@ -1,0 +1,133 @@
+name: Round 7 OTA
+on:
+  pull_request:
+    paths: ['round7/**', 'round6/tb/**', 'round5/tb/**', 'sim/**', 'model/**', '.github/workflows/round7.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    name: Round 7 / ${{ matrix.design }}
+    runs-on: ubuntu-24.04
+    container: debian:trixie
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - design: first-pass
+            netlist: round7/design/bias_steering/first_pass.cir
+            reference: round7/results/bias_steering_first_pass
+          - design: final
+            netlist: round7/netlists/bias_steering/ota.cir
+            reference: round7/results/bias_steering
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      DEBIAN_FRONTEND: noninteractive
+      DUT: ${{ matrix.netlist }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install simulation tools
+        run: |
+          apt-get update -qq
+          apt-get install -y --no-install-recommends ngspice python3-numpy curl ca-certificates
+          ngspice --version
+      - name: Check the final schematic against the simulation netlist
+        if: matrix.design == 'final'
+        run: |
+          curl -fsSL --retry 3 https://github.com/rich-netlist/rnl/releases/download/core-v0.6.3/rnl-x86_64-unknown-linux-musl.tar.gz -o /tmp/rnl.tar.gz
+          echo '3a55776f62fa68323fe5a5586327f25f213179ae36c7cdd3ca7c70d668825584  /tmp/rnl.tar.gz' | sha256sum -c -
+          tar -xzf /tmp/rnl.tar.gz -C /tmp rnl
+          python3 round7/tb/draw.py /tmp/drawing --netlist "$DUT" --rnl /tmp/rnl
+          cmp round7/schematics/bias_steering/ota.sp /tmp/drawing/ota.sp
+          cmp round7/schematics/bias_steering/ota.svg /tmp/drawing/ota.svg
+      - name: Replay 40 DC sweeps and 338 dynamic conditions
+        run: |
+          for suite in range dynamic; do
+            python3 round7/tb/qualify.py /tmp/r7 --netlist "$DUT" --results /tmp/metrics --suite "$suite" --jobs 3
+          done
+      - name: Replay 20 mismatch seeds, input steering and RC controls
+        if: matrix.design == 'final'
+        run: |
+          python3 round7/tb/qualify.py /tmp/r7 --netlist "$DUT" --results /tmp/metrics --suite mismatch --jobs 3
+          python3 round7/tb/input_steering.py /tmp/controls --results /tmp/metrics --jobs 3
+      - name: Compare measurements and corner outcomes
+        run: python3 round7/tb/verify_steering.py "${{ matrix.reference }}" /tmp/metrics
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: round7-${{ matrix.design }}-measurements
+          path: |
+            /tmp/metrics/
+            /tmp/r7/dynamic/tt-1.1-27-0.75000/
+            /tmp/r7/dynamic/ss-1.1-85-0.55000/
+            /tmp/controls/controls/servo_open/ff-1.2--25-0.6/kick/
+
+  figure13:
+    name: Figure 13 / 1.8 V Miller
+    runs-on: ubuntu-24.04
+    container: debian:trixie
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      DEBIAN_FRONTEND: noninteractive
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install ngspice and the pinned RNL renderer
+        run: |
+          apt-get update -qq
+          apt-get install -y --no-install-recommends ngspice python3-numpy curl ca-certificates
+          curl -fsSL --retry 3 https://github.com/rich-netlist/rnl/releases/download/core-v0.6.3/rnl-x86_64-unknown-linux-musl.tar.gz -o /tmp/rnl.tar.gz
+          echo '3a55776f62fa68323fe5a5586327f25f213179ae36c7cdd3ca7c70d668825584  /tmp/rnl.tar.gz' | sha256sum -c -
+          tar -xzf /tmp/rnl.tar.gz -C /tmp rnl
+      - name: Check both drawn Figure 13 cores
+        run: |
+          python3 round7/tb/figure13_draw.py /tmp/draw --rnl /tmp/rnl
+          cmp round7/schematics/figure13/ota.sp /tmp/draw/ota.sp
+          cmp round7/schematics/figure13/ota.svg /tmp/draw/ota.svg
+          python3 round7/tb/figure13_draw.py /tmp/tt-draw --netlist round7/netlists/figure13_tt/ota.cir --rnl /tmp/rnl
+          cmp round7/schematics/figure13_tt/ota.sp /tmp/tt-draw/ota.sp
+          cmp round7/schematics/figure13_tt/ota.svg /tmp/tt-draw/ota.svg
+      - name: Replay DC, loops, settling, device gm and three-port reduction
+        run: |
+          python3 round7/tb/figure13_iterations.py /tmp/stages --results /tmp/fig13-data --jobs 3
+          python3 round7/tb/figure13.py /tmp/fig13 --results /tmp/fig13-data --jobs 3
+      - name: Compare the 1.8 V measurements with the archive
+        run: python3 round7/tb/figure13_verify.py round7/results/figure13 /tmp/fig13-data
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: figure13-1v8-measurements
+          path: |
+            /tmp/fig13-data/
+            /tmp/fig13/ports/
+            /tmp/fig13/dynamic/tt_27_0.9/
+
+
+  tt-rails:
+    name: TT / full-rail electrical limits
+    runs-on: ubuntu-24.04
+    container: debian:trixie
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      DEBIAN_FRONTEND: noninteractive
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install simulator
+        run: |
+          apt-get update -qq
+          apt-get install -y --no-install-recommends ngspice python3-numpy
+      - name: Recompute sizes and measure TT across both rails
+        run: python3 round7/tb/figure13_tt.py /tmp/tt --results /tmp/tt-data --jobs 3
+      - name: Enforce specifications and compare archived measurements
+        run: python3 round7/tb/figure13_tt_verify.py round7/results/figure13_tt /tmp/tt-data
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: figure13-tt-rail-measurements
+          path: |
+            /tmp/tt-data/
+            /tmp/tt/t27/v0/
+            /tmp/tt/t27/v0.9/
+            /tmp/tt/t27/v1.8/

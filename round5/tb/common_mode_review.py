@@ -87,7 +87,7 @@ def dc_sweep(dut, work, corner, vdd, temp, name):
     return rows
 
 
-def rejection(dut, work, row):
+def rejection(dut, work, row, vic=REF):
     case=row["case"]
     vdd=float(row["supply_V"])
     trim=float(row["trim_mV"])/1000
@@ -99,7 +99,7 @@ def rejection(dut, work, row):
         # Input common mode and load returns referred to the quiet external ground.
         body=(f"{OPTIONS}\n.temp {row['temp_C']}\nX1 vdd im ip om op vss OTA\n"
               f"Vdd vdd 0 {vdd} ac {int(mode=='plus')}\nVss vss 0 0 ac {int(mode=='minus')}\n"
-              f"Vcm cm 0 {REF} ac {int(mode=='cm')}\nVid id 0 {trim:.16g} ac {int(mode=='diff')}\n"
+              f"Vcm cm 0 {vic} ac {int(mode=='cm')}\nVid id 0 {trim:.16g} ac {int(mode=='diff')}\n"
               "Ep ip cm id 0 .5\nEm im cm id 0 -.5\nClp op 0 450f\nClm om 0 450f")
         run_spice(path,mode,body,AC+f"\nwrdata {mode}.txt real(v(op)) imag(v(op)) real(v(om)) imag(v(om))")
         f,r,i,m,n=table(path,mode)
