@@ -1,8 +1,8 @@
 # Analog_Design_Test_OPAMP
 
-本项目记录全差分运放（OTA）的五轮设计与仿真。当前工作区最新设计是 Round5，将 28 nm 参考拓扑移植到 180 nm。
+本项目记录全差分运放（OTA）的六轮设计与仿真。Round6 在 180 nm 互补输入 OTA 上采用单个全局输出共模反馈，驱动两组并联尾管。
 
-[第五轮轨到轨修订与设计说明](round5/design/rail_to_rail.md) · [输入／输出范围双图](round5/figures/input_output_ranges.png)
+[第六轮设计报告](round6/reports/ota.pdf) · [原理图](round6/schematics/ota.svg) · [测量与复现](round6/README.md)
 
 ## 轮次导航
 
@@ -13,6 +13,7 @@
 | Round3 | 改进初版并完成前三轮对比、PVT 和失配验证 | [设计报告](round3/reports/ota.pdf) · [设计记录与复现](round3/README.md) · [报告源文件](round3/reports/ota.tex) · [绘图脚本](round3/figures/figures.py) |
 | Round4 | 按 gm/ID 分级定尺，再验证组合后的整机 | [分级设计记录](round4/README.md) · [报告](round4/reports/design.pdf) |
 | Round5 | 在 180 nm 实现互补折叠轨到轨输入，验证输入共模范围与差分输出摆幅 | [本轮入口](round5/README.md) · [轨到轨设计报告](round5/reports/rail_to_rail_design_zh.pdf) |
+| Round6 | 单环尾电流共模反馈、五管偏置与 VOCREF 辅助管对照 | [本轮入口](round6/README.md) · [中文报告](round6/reports/ota.pdf) |
 
 ## 文件放在哪里
 

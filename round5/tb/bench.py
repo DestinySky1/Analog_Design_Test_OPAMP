@@ -11,7 +11,7 @@ CAPS = "Csp srcp fp 1p\nCsm srcm fm 1p\nCfp fp om 250f\nCfm fm op 250f\n"
 PINS = "vdd im ip om op 0"
 OPTIONS = ".options reltol=1e-5 vntol=1e-9 abstol=1e-14 gmin=1e-14 method=gear maxord=2"
 BIASES = (
-    "vbn1 vbp1 vbn2 vbp2 vbias1 vbias2 vcmfb voc vocref net23 net11 net1 net8 von1 vop1 net17 net18".split()
+    "vbn1 vbp1 vbn2 vbp2 vbias1 vbias2 vcmfb voc vocref net23 net11 net1 net8 von1 vop1 net17 net18 spair".split()
 )
 ATTRS = ("id", "gm", "gds", "vds", "vdsat", "vgs", "vbs")
 
@@ -95,8 +95,20 @@ def simulate(source, path, vdd=1.1, vic=0.75, temp=27.0, corner="tt", seed=None,
     bp, bm = vic + trim / 2, vic - trim / 2
     drive = f"Vic cm 0 {vic}\nVid id 0 dc {trim:.15g} ac 1\nEp ip cm id 0 .5\nEm im cm id 0 -.5\n"
     mos = [l.split()[0].lower() for l in source.splitlines() if l.startswith("M")]
-    expr = ["v(op)", "v(om)", "i(vdd)"] + [f"v(x1.{n})" for n in BIASES]
+    nodes = {token.lower() for line in source.splitlines() for token in line.split()[1:5]}
+    expr = ["v(op)", "v(om)", "i(vdd)"] + [f"v(x1.{n})" for n in BIASES if n in nodes]
     expr += [f"@m.x1.{n}[{a}]" for n in mos for a in ATTRS]
+    supply_passives = []
+    for line in source.splitlines():
+        if not line.startswith(("R", "I")):
+            continue
+        name, positive, negative, *_ = line.split()
+        if "VDD" in (positive, negative):
+            kind = name[0].lower()
+            field = "i" if kind == "r" else "dc"
+            probe = f"@{kind}.x1.{name.lower()}[{field}]"
+            supply_passives.append((probe, 1 if positive == "VDD" else -1))
+            expr.append(probe)
     control = (
         "op\nwrdata op.txt "
         + " ".join(expr)
@@ -111,9 +123,7 @@ def simulate(source, path, vdd=1.1, vic=0.75, temp=27.0, corner="tt", seed=None,
         for l in source.splitlines()
         if l.startswith("M") and "VDD" in (l.split()[1], l.split()[3])
     )
-    divider = next(l.split()[-1] for l in source.splitlines() if l.startswith("R2 "))
-    units = {"G": 1e9, "K": 1e3}
-    top_current += (vdd - op["v(x1.vocref)"]) / (float(divider[:-1]) * units[divider[-1]])
+    top_current += sum(sign * op[probe] for probe, sign in supply_passives)
     np.testing.assert_allclose(top_current, -op["i(vdd)"], rtol=0.001, atol=1e-9)
     f, r, b, rx, bx = table(path, "adm")
     adm = r + 1j * b
@@ -135,7 +145,7 @@ def simulate(source, path, vdd=1.1, vic=0.75, temp=27.0, corner="tt", seed=None,
     modes = ["dm", "cm"]
     if "Rtrack " in source:
         modes += ["detector", "track"]
-    if full:
+    if full and "R8 " in source:
         modes.append("bias")
     for mode in modes:
         label = mode + "port"
@@ -218,13 +228,14 @@ def simulate(source, path, vdd=1.1, vic=0.75, temp=27.0, corner="tt", seed=None,
             f"Vsm srcm 0 dc {bm:.16g} pulse({bm:.16g} {bm-.03125:.16g} 25n 10p 10p 50n 200n)\n"
             "Etp htp 0 srcp ip 1m\nLtp htp 0 1\nFtp srcp ip Etp -1u\nEtm htm 0 srcm im 1m\nLtm htm 0 1\nFtm srcm im Etm -1u"
         )
-        run_spice(
-            path,
-            "step",
-            wave,
-            "save all @m.x1.m44[id] @m.x1.m36[id]\ntran 25p 126n 0 25p\nwrdata step.txt v(op,om) v(op) v(om) @m.x1.m44[id] @m.x1.m36[id]",
-        )
-        t, y, opv, omv, pullup, pulldown = table(path, "step")
+        output_devices = ["@m.x1.m44[id]", "@m.x1.m36[id]"]
+        if "moqn0" in mos:
+            output_devices.append("@m.x1.moqn0[id]")
+        probes = " ".join(output_devices)
+        run_spice(path, "step", wave,
+                  f"save all {probes}\ntran 25p 126n 0 25p\nwrdata step.txt v(op,om) v(op) v(om) {probes}")
+        t, y, opv, omv, pullup, *sink_currents = table(path, "step")
+        pulldown = np.sum(sink_currents, axis=0)
         if t[-1] < 125.999e-9:
             raise ValueError("Truncated step")
         results.update(step_metrics(t, y))

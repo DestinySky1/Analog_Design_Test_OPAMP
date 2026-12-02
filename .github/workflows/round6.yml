@@ -1,0 +1,49 @@
+name: Round 6 OTA
+on:
+  pull_request:
+    paths: ['round6/**', 'round5/tb/**', 'sim/**', 'model/**', '.github/workflows/round6.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    container: debian:trixie
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      DEBIAN_FRONTEND: noninteractive
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install ngspice and RNL
+        run: |
+          apt-get update -qq
+          apt-get install -y --no-install-recommends ngspice python3-numpy curl ca-certificates
+          curl -fsSL --retry 3 https://github.com/rich-netlist/rnl/releases/download/core-v0.6.3/rnl-x86_64-unknown-linux-musl.tar.gz -o /tmp/rnl.tar.gz
+          echo '3a55776f62fa68323fe5a5586327f25f213179ae36c7cdd3ca7c70d668825584  /tmp/rnl.tar.gz' | sha256sum -c -
+          tar -xzf /tmp/rnl.tar.gz -C /tmp rnl
+          ngspice --version
+      - name: Check all drawn components and Spectre export
+        run: |
+          python3 round6/tb/schematic.py /tmp/drawing --rnl /tmp/rnl
+          cmp /tmp/drawing/ota.sp round6/schematics/ota.sp
+          cmp /tmp/drawing/ota.svg round6/schematics/ota.svg
+          cp round6/netlists/ota.scs /tmp/subckt.scs
+          python3 round6/tb/spectre.py
+          cmp /tmp/subckt.scs round6/netlists/ota.scs
+      - name: Replay DC, transient, loop, noise, ablation and mismatch experiments
+        run: |
+          python3 round6/tb/replay.py /tmp/r6 --results /tmp/metrics --jobs 3
+          python3 round6/tb/iterations.py /tmp/r6-iterations --results /tmp/metrics
+          python3 round6/tb/verify.py round6/results /tmp/metrics
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: round6-measurements
+          path: |
+            /tmp/metrics/
+            /tmp/r6/dynamic/tt-1.1-27-0.75000/
+            /tmp/r6/nominal/rejection/
+            /tmp/r6/swing/
+            /tmp/r6/balance/*/0.75/
+            round6/reports/ota.pdf
