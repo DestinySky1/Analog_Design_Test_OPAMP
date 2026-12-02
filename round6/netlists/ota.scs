@@ -1,0 +1,78 @@
+simulator lang=spectre
+// Include model/Modelfile_180n.scs in the testbench.
+subckt OTA VDD VIN VIP VON VOP VSS
+Iref (VDD VBN2) isource dc=27.027u
+Rbn (VBN2 VBN1) resistor r=11.2506k
+Mbn (VBN1 VBN1 VSS VSS) nch w=34.3035u l=0.693u ad=8.575875p as=8.575875p pd=69.107u ps=69.107u
+Mbc (VBP2 VBN1 VSS VSS) nch w=34.3035u l=0.693u ad=8.575875p as=8.575875p pd=69.107u ps=69.107u
+Rbp (VBP1 VBP2) resistor r=12.3686k
+Mbp (VBP1 VBP1 VDD VDD) pch w=72.506u l=0.54u ad=18.1265p as=18.1265p pd=145.512u ps=145.512u
+M59 (net23 VBN1 VSS VSS) nch w=192.682u l=0.6u ad=48.1705p as=48.1705p pd=385.864u ps=385.864u
+M10 (VOP1 VBN2 net3 VSS) nch w=36.8613u l=0.3u ad=9.215325p as=9.215325p pd=74.2226u ps=74.2226u
+M1 (VON1 VBN2 net1 VSS) nch w=36.8613u l=0.3u ad=9.215325p as=9.215325p pd=74.2226u ps=74.2226u
+M63 (VCMFB net21 VDD VDD) pch w=184.87u l=0.64713u ad=46.2175p as=46.2175p pd=370.24u ps=370.24u
+M62 (net21 net21 VDD VDD) pch w=184.87u l=0.64713u ad=46.2175p as=46.2175p pd=370.24u ps=370.24u
+M5 (VON1 VBP2 net8 VDD) pch w=35.0154u l=0.3u ad=8.75385p as=8.75385p pd=70.5308u ps=70.5308u
+M4 (VOP1 VBP2 net9 VDD) pch w=35.0154u l=0.3u ad=8.75385p as=8.75385p pd=70.5308u ps=70.5308u
+M46 (net21 VOCREF sx46 VSS) nch w=63.4739u l=0.32356u ad=15.868475p as=15.868475p pd=127.4478u ps=127.4478u
+M45 (VCMFB VOC sx45 VSS) nch w=66.2033u l=0.32356u ad=16.550825p as=16.550825p pd=132.9066u ps=132.9066u
+M42 (VON VOP1 VSS VSS) nch w=19.6u l=0.3u ad=4.9p as=4.9p pd=39.7u ps=39.7u
+M36 (VOP VON1 VSS VSS) nch w=19.6u l=0.3u ad=4.9p as=4.9p pd=39.7u ps=39.7u
+M43 (VON VOP1 spair spair) pch w=131.446u l=0.3u ad=32.8615p as=32.8615p pd=263.392u ps=263.392u
+M44 (VOP VON1 spair spair) pch w=131.446u l=0.3u ad=32.8615p as=32.8615p pd=263.392u ps=263.392u
+R3 (VOCREF VSS) resistor r=285.714k
+R1 (VOC VON) resistor r=166.445k
+R0 (VOP VOC) resistor r=166.445k
+R2 (VDD VOCREF) resistor r=285.714k
+C5 (net9 z5) capacitor c=0.08161741p
+Rz5 (z5 VON) resistor r=4.345954k
+C4 (net8 z4) capacitor c=0.08161741p
+Rz4 (z4 VOP) resistor r=4.345954k
+C2 (VOP1 z2) capacitor c=0.1041367p
+Rz2 (z2 VON) resistor r=1.903063k
+C0 (VON1 z0) capacitor c=0.1041367p
+Rz0 (z0 VOP) resistor r=1.903063k
+M12 (net1 VIP net11 VDD) pch w=98.868u l=0.18u ad=24.717p as=24.717p pd=198.236u ps=198.236u
+M70 (net8 VIP ntail VSS) nch w=141.386u l=0.18u ad=35.3465p as=35.3465p pd=283.272u ps=283.272u
+M7 (net8 VBP1 VDD VDD) pch w=481.362u l=0.54u ad=120.3405p as=120.3405p pd=963.224u ps=963.224u
+M9 (net1 VBN1 VSS VSS) nch w=180.138u l=0.693u ad=45.0345p as=45.0345p pd=360.776u ps=360.776u
+M64 (ptsrc VCMFB VDD VDD) pch w=4.92912u l=0.3u ad=1.23228p as=1.23228p pd=10.35824u ps=10.35824u
+M13 (net3 VIN net11 VDD) pch w=98.868u l=0.18u ad=24.717p as=24.717p pd=198.236u ps=198.236u
+M71 (net9 VIN ntail VSS) nch w=141.386u l=0.18u ad=35.3465p as=35.3465p pd=283.272u ps=283.272u
+M6 (net9 VBP1 VDD VDD) pch w=481.362u l=0.54u ad=120.3405p as=120.3405p pd=963.224u ps=963.224u
+M8 (net3 VBN1 VSS VSS) nch w=180.138u l=0.693u ad=45.0345p as=45.0345p pd=360.776u ps=360.776u
+M65 (ntsrc VCMFB VSS VSS) nch w=250.586u l=0.42u ad=62.6465p as=62.6465p pd=501.672u ps=501.672u
+M11 (ptsrc VBP1 VDD VDD) pch w=357.126u l=0.3u ad=89.2815p as=89.2815p pd=714.752u ps=714.752u
+M72 (ntsrc VBN1 VSS VSS) nch w=88.179u l=0.42u ad=22.04475p as=22.04475p pd=176.858u ps=176.858u
+Cf0 (VOP VOC) capacitor c=0.288535p
+Cf1 (VON VOC) capacitor c=0.288535p
+MPbal (pdiv VOCREF net11 VDD) pch w=305.802u l=0.18u ad=76.4505p as=76.4505p pd=612.104u ps=612.104u
+MNbal (ndiv VOCREF ntail VSS) nch w=224.546u l=0.18u ad=56.1365p as=56.1365p pd=449.592u ps=449.592u
+Cservo (VCMFB cmlag) capacitor c=0.7997651p
+Rservo (cmlag VSS) resistor r=1.645826k
+Rxs (VON1 VBP1) resistor r=214.286k
+Rxt (VOP1 VBP1) resistor r=214.286k
+Rtailp (ptsrc net11) resistor r=18.9329
+Rtailn (ntsrc ntail) resistor r=18.9329
+Moqn0 (VOP VBN1 VSS VSS) nch w=87.045u l=0.42u ad=21.76125p as=21.76125p pd=174.59u ps=174.59u
+Moqn1 (VON VBN1 VSS VSS) nch w=87.045u l=0.42u ad=21.76125p as=21.76125p pd=174.59u ps=174.59u
+Rshare (VDD spair) resistor r=1231.06
+Cshare (spair fcouple) capacitor c=89.95391p
+Rbal0 (pdiv net1) resistor r=11.5477k
+Rbal1 (pdiv net3) resistor r=11.5477k
+Rbal2 (ndiv net8) resistor r=3.16729k
+Rbal3 (ndiv net9) resistor r=3.16729k
+Madp (VBN1 VOCREF VDD VDD) pch w=4.60768u l=0.42u ad=1.15192p as=1.15192p pd=9.71536u ps=9.71536u
+Madn (VBP1 VOCREF VSS VSS) nch w=0.126168u l=0.42u ad=0.031542p as=0.031542p pd=0.752336u ps=0.752336u
+Rse45 (sx45 net23) resistor r=1.12886k
+Cse45 (sx45 net23) capacitor c=10.9883p
+Rse46 (sx46 net23) resistor r=1.12886k
+Cse46 (sx46 net23) capacitor c=10.9883p
+Rfeed (fcouple VCMFB) resistor r=0.02339698k
+C6 (net1 z6) capacitor c=0.5336951p
+Rz6 (z6 VOP) resistor r=0.1519594k
+C7 (net3 z7) capacitor c=0.5336951p
+Rz7 (z7 VON) resistor r=0.1519594k
+Cphase (VCMFB phaseaux) capacitor c=0.843023p
+Rphase (phaseaux VOCREF) resistor r=0.127574k
+ends OTA

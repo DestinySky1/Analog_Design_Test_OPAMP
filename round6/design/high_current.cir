@@ -1,0 +1,76 @@
+* Round 6 | global output common-mode feedback to complementary tails
+.subckt OTA VDD VIN VIP VON VOP VSS
+* Five-transistor bias: Mbn Mbc Mbp Madp Madn; one rail-referenced current
+Iref VDD VBN2 38.61u
+Rbn VBN2 VBN1 7.8754K
+Mbn VBN1 VBN1 VSS VSS nch W=49.005u L=0.693u
+Mbc VBP2 VBN1 VSS VSS nch W=49.005u L=0.693u
+Rbp VBP1 VBP2 8.658K
+Mbp VBP1 VBP1 VDD VDD pch W=103.58u L=0.54u
+M59 net23 VBN1 VSS VSS nch W=275.26u L=0.6u
+M10 VOP1 VBN2 net3 VSS nch W=52.659u L=0.3u
+M1 VON1 VBN2 net1 VSS nch W=52.659u L=0.3u
+M63 VCMFB net21 VDD VDD pch W=264.1u L=0.64713u
+M62 net21 net21 VDD VDD pch W=264.1u L=0.64713u
+M5 VON1 VBP2 net8 VDD pch W=50.022u L=0.3u
+M4 VOP1 VBP2 net9 VDD pch W=50.022u L=0.3u
+M46 net21 VOCREF sx46 VSS nch W=90.677u L=0.32356u
+M45 VCMFB VOC sx45 VSS nch W=90.677u L=0.32356u
+M42 VON VOP1 VSS VSS nch W=28u L=0.3u
+M36 VOP VON1 VSS VSS nch W=28u L=0.3u
+M43 VON VOP1 spair spair pch W=187.78u L=0.3u
+M44 VOP VON1 spair spair pch W=187.78u L=0.3u
+R3 VOCREF VSS 200K
+R1 VOC VON 98.285K
+R0 VOP VOC 98.285K
+R2 VDD VOCREF 200K
+C5 net9 z5 0.031869p
+Rz5 z5 VON 1.2083K
+C4 net8 z4 0.031869p
+Rz4 z4 VOP 1.2083K
+C2 VOP1 z2 0.073113p
+Rz2 z2 VON 0.66675K
+C0 VON1 z0 0.073113p
+Rz0 z0 VOP 0.66675K
+M12 net1 VIP net11 VDD pch W=141.24u L=0.18u
+M70 net8 VIP ntail VSS nch W=201.98u L=0.18u
+M7 net8 VBP1 VDD VDD pch W=687.66u L=0.54u
+M9 net1 VBN1 VSS VSS nch W=257.34u L=0.693u
+M64 ptsrc VCMFB VDD VDD pch W=7.0416u L=0.3u
+M13 net3 VIN net11 VDD pch W=141.24u L=0.18u
+M71 net9 VIN ntail VSS nch W=201.98u L=0.18u
+M6 net9 VBP1 VDD VDD pch W=687.66u L=0.54u
+M8 net3 VBN1 VSS VSS nch W=257.34u L=0.693u
+M65 ntsrc VCMFB VSS VSS nch W=357.98u L=0.42u
+M11 ptsrc VBP1 VDD VDD pch W=510.18u L=0.3u
+M72 ntsrc VBN1 VSS VSS nch W=125.97u L=0.42u
+Cf0 VOP VOC 0.19228p
+Cf1 VON VOC 0.19228p
+MPbal pdiv VOCREF net11 VDD pch W=436.86u L=0.18u
+MNbal ndiv VOCREF ntail VSS nch W=320.78u L=0.18u
+Cservo VCMFB cmlag 0.025774p
+Rservo cmlag VSS 0.57157K
+Rxs VON1 VBP1 150K
+Rxt VOP1 VBP1 150K
+Rtailp ptsrc net11 13.253
+Rtailn ntsrc ntail 13.253
+Moqn0 VOP VBN1 VSS VSS nch W=124.35u L=0.42u
+Moqn1 VON VBN1 VSS VSS nch W=124.35u L=0.42u
+Rshare VDD spair 861.74
+Cshare spair fcouple 95p
+Rbal0 pdiv net1 8.0834K
+Rbal1 pdiv net3 8.0834K
+Rbal2 ndiv net8 2.2171K
+Rbal3 ndiv net9 2.2171K
+Madp VBN1 VOCREF VDD VDD pch W=6.5824u L=0.42u
+Madn VBP1 VOCREF VSS VSS nch W=0.18024u L=0.42u
+Rse45 sx45 net23 0.7902K
+Cse45 sx45 net23 33.828p
+Rse46 sx46 net23 0.7902K
+Cse46 sx46 net23 33.828p
+Rfeed fcouple VCMFB 0.092603K
+C6 net1 z6 0.53343p
+Rz6 z6 VOP 0.17967K
+C7 net3 z7 0.53343p
+Rz7 z7 VON 0.17967K
+.ends OTA
