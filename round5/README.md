@@ -62,7 +62,7 @@
 
 ## 复现
 
-电气测量在 Codex Cloud 中执行。完整压缩包解压后，网表、报告和结果在 `round5/`，附件在 `reference/`，模型在 `model/`。Spectre 子电路供 Virtuoso / Spectre 导入；测量使用 ngspice 44.2。Spectre 顶层先包含项目模型，再包含第五轮子电路，实例端序与附件一致。
+电气测量在 Codex Cloud 中执行。仓库的 `round5/` 目录包含网表、报告、结果和[原始 28 nm 参考网表](OTA_schematic.scs)，模型在 `model/`。Spectre 子电路供 Virtuoso / Spectre 导入；测量使用 ngspice 44.2。Spectre 顶层先包含项目模型，再包含第五轮子电路，实例端序与附件一致。
 
 ```spectre
 simulator lang=spectre
@@ -71,12 +71,12 @@ include "ota.scs"
 Xota (vdd vin vip von vop 0) OTA
 ```
 
-在仓库根目录运行以下命令。前两行直接从交付网表重建结果，不依赖 28 nm 文件。第三行从附件重新定尺（交付压缩包内为 `reference/OTA_schematic.scs`）；第四行重建 RNL 图纸，需要 RNL core 0.6.3。Graphical Viewer 中可用 File → Open File 打开本地 RNL 源文件并选择 OTA 层。
+在仓库根目录运行以下命令。前两行直接从交付网表重建结果，不依赖 28 nm 文件。第三行从参考网表重新定尺。第四行重建 RNL 图纸，需要 RNL core 0.6.3。Graphical Viewer 中可用 File → Open File 打开本地 RNL 源文件并选择 OTA 层。
 
 ```bash
 PYTHONPATH=sim python sim/round5/verify.py round5 /tmp/ota5/results /tmp/ota5/decks
 python sim/round5/figures.py /tmp/ota5/results
-PYTHONPATH=sim python sim/round5/size.py /path/to/OTA_schematic.scs /tmp/ota5/sized
+PYTHONPATH=sim python sim/round5/size.py round5/OTA_schematic.scs /tmp/ota5/sized
 python sim/round5/schematic.py round5/ota.cir /tmp/ota5/drawings /tmp/ota5/rnl-work --rnl rnl
 ```
 

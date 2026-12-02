@@ -18,10 +18,10 @@
 
 ## 复现
 
-在审阅包根目录运行。ngspice 44.2 和 Python / NumPy 用于电气仿真，RNL core 0.6.3 用于生成图纸。图册使用 Inkscape、Ghostscript、PyMuPDF、fontTools 和 Noto Sans CJK SC。参考报告 PDF 的 SHA-256 是 `c193b63de6f78e89dcafda88d35b5b4c820319f71407fb8df97e552ea190cb8b`。原始 28 nm 输入网表在包内的 `reference/` 目录。若重建到自选目录，先将两份中间版本网表复制到该目录的 `iterations/` 下。
+在仓库根目录运行。ngspice 44.2 和 Python / NumPy 用于电气仿真，RNL core 0.6.3 用于生成图纸。图册使用 Inkscape、Ghostscript、PyMuPDF、fontTools 和 Noto Sans CJK SC。参考报告 PDF 的 SHA-256 是 `c193b63de6f78e89dcafda88d35b5b4c820319f71407fb8df97e552ea190cb8b`。第五轮目录中保存了[原始 28 nm 输入网表](../OTA_schematic.scs)。若重建到自选目录，先将两份中间版本网表复制到该目录的 `iterations/` 下。
 
 ```bash
-PYTHONPATH=sim python sim/round5/design_trace.py round5 round5/review /tmp/ota5-trace reference/OTA_schematic.scs
+PYTHONPATH=sim python sim/round5/design_trace.py round5 round5/review /tmp/ota5-trace round5/OTA_schematic.scs
 PYTHONPATH=sim python sim/round5/common_mode_review.py round5 round5/review /tmp/ota5-cm
 python sim/round5/schematic.py round5/ota.cir /tmp/ota5-sheets /tmp/ota5-rnl-work --rnl rnl
 PYTHONPATH=sim python sim/round5/schematic_op.py round5 /tmp/ota5-drawing-check
