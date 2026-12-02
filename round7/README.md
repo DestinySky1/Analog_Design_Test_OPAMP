@@ -1,8 +1,22 @@
 # Round 7　互补输入电流分配与 Class-AB 输出
 
-## 当前方案 · 1.8 V 论文图 13
+## 当前方案 · 1.8 V、TT 全轨输入
 
-当前候选使用两个反接的图 13 单端核心、四只各 0.21 pF 的普通 Miller 电容和一个外围全局共模环。按指标先确定跨导、电流、宽长比和电压预算，再校正开关偏压、轨端共模驱动与补偿。TT、27 °C、VIC = 0.9 V，差模/共模裕度 68.57°/83.33°，建立 4.83/4.96 ns。20 组 PVT 直流均未达到整段输入验收，296 个动态点中 132 个满足双向 10 ns。架构与原型的供电、尺寸及结果分别归档。
+图 13 的 PMOS/NMOS 输入管按各自活动轨端的 1.50/1.10 mS 定尺。实际 W/L 为 29.728/0.240 与 4.793/0.240 µm/µm。两份核心共用全局 CMFB，每只输出管栅漏之间接 0.252 pF 普通 Miller 电容。以 TT 的四个温度分别验收 1 mV 正反扫描、25 mV 间隔的两环相位裕度、双向 0.5% 建立与噪声。1 kHz 抑制比在两轨和中点测量，输出摆幅在 27 °C、中点测量。独立的 20 个阈值失配样本记录在报告中。
+
+[中文报告](reports/figure13_tt/ota.pdf) · [设计推导](reports/figure13_tt/design.md) · [仿真网表](netlists/figure13_tt/ota.cir) · [原理图](schematics/figure13_tt/ota.svg) · [逐管跨导](results/figure13_tt/transistors.csv) · [验收数据](results/figure13_tt)
+
+```bash
+export OPENBLAS_NUM_THREADS=1
+python3 round7/tb/figure13_tt.py /tmp/tt --results /tmp/tt-data --jobs 4
+python3 round7/tb/figure13_tt_verify.py round7/results/figure13_tt /tmp/tt-data
+python3 round7/tb/figure13_draw.py /tmp/tt-draw --netlist round7/netlists/figure13_tt/ota.cir --rnl /path/to/rnl
+python3 round7/reports/figure13/render.py --tt
+```
+
+## 前版对照 · 1.8 V 论文图 13
+
+前版使用两个反接的图 13 单端核心、四只各 0.21 pF 的普通 Miller 电容和一个外围全局共模环。按指标先确定跨导、电流、宽长比和电压预算，再校正开关偏压、轨端共模驱动与补偿。TT、27 °C、VIC = 0.9 V，差模/共模裕度 68.57°/83.33°，建立 4.83/4.96 ns。20 组 PVT 直流均未达到整段输入验收，296 个动态点中 132 个满足双向 10 ns。架构与原型的供电、尺寸及结果分别归档。
 
 [五页报告](reports/figure13/ota.pdf) · [初始指标和公式](design/figure13/targets.md) · [单管查表及尺寸](design/figure13/lookup.csv) · [最终网表](netlists/figure13/ota.cir) · [电路图](schematics/figure13/ota.svg) · [80 只管的工作点](results/figure13/transistors.csv) · [全套测量](results/figure13)
 

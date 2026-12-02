@@ -67,7 +67,7 @@ def sweep(dut, work, vdd, *, supply=False):
                    p_pair_uA=p,n_pair_uA=n,pair_sum_gm_mS=1e3*sum(values[-2:]))
 
 
-def three_port(dut, work, op):
+def three_port(dut, work, op, *, vic=VCM, direct_path=None):
     # Odd-mode half circuit via physically intact twins driven with opposite port voltages.
     ports=('VON1','net17','VOP1','net18')
     bare='\n'.join(line for line in dut.splitlines() if not line.startswith('CM'))
@@ -76,7 +76,7 @@ def three_port(dut, work, op):
     cols=[]
     for drive in range(4):
         body=f'{OPTIONS}\n.temp 27\nVdd vdd 0 {VDD}\nX1 {PINS} u l ub lb OTA\nClp op 0 450f\nCln om 0 450f\n'
-        body+=f'Vp ip 0 dc {VCM} ac {0.5*(drive==3)}\nVm im 0 dc {VCM} ac {-0.5*(drive==3)}\n'
+        body+=f'Vp ip 0 dc {vic} ac {0.5*(drive==3)}\nVm im 0 dc {vic} ac {-0.5*(drive==3)}\n'
         for i,(a,b,pa,pb) in enumerate([('u','ub','v(x1.von1)','v(x1.vop1)'),
                                            ('l','lb','v(x1.net17)','v(x1.net18)'),('op','om','v(op)','v(om)')]):
             for node,key,sign in [(a,pa,1),(b,pb,-1)]:
@@ -96,7 +96,7 @@ def three_port(dut, work, op):
         stamp+=c*np.outer(a,a)
     z=Y+2j*np.pi*freq[:,None,None]*stamp
     v=np.linalg.solve(z,-b[:,:,None])[:,:,0]
-    with np.load(work.parent/'nominal'/'curves.npz') as curves:
+    with np.load(direct_path or work.parent/'nominal'/'curves.npz') as curves:
         np.testing.assert_allclose(freq,curves['freq_Hz'])
         direct=curves['openloop']
         np.testing.assert_allclose(2*v[:,2],direct,rtol=.003,atol=2e-7)

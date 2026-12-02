@@ -85,6 +85,9 @@ jobs:
           python3 round7/tb/figure13_draw.py /tmp/draw --rnl /tmp/rnl
           cmp round7/schematics/figure13/ota.sp /tmp/draw/ota.sp
           cmp round7/schematics/figure13/ota.svg /tmp/draw/ota.svg
+          python3 round7/tb/figure13_draw.py /tmp/tt-draw --netlist round7/netlists/figure13_tt/ota.cir --rnl /tmp/rnl
+          cmp round7/schematics/figure13_tt/ota.sp /tmp/tt-draw/ota.sp
+          cmp round7/schematics/figure13_tt/ota.svg /tmp/tt-draw/ota.svg
       - name: Replay DC, loops, settling, device gm and three-port reduction
         run: |
           python3 round7/tb/figure13_iterations.py /tmp/stages --results /tmp/fig13-data --jobs 3
@@ -99,3 +102,32 @@ jobs:
             /tmp/fig13-data/
             /tmp/fig13/ports/
             /tmp/fig13/dynamic/tt_27_0.9/
+
+
+  tt-rails:
+    name: TT / full-rail electrical limits
+    runs-on: ubuntu-24.04
+    container: debian:trixie
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      DEBIAN_FRONTEND: noninteractive
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install simulator
+        run: |
+          apt-get update -qq
+          apt-get install -y --no-install-recommends ngspice python3-numpy
+      - name: Recompute sizes and measure TT across both rails
+        run: python3 round7/tb/figure13_tt.py /tmp/tt --results /tmp/tt-data --jobs 3
+      - name: Enforce specifications and compare archived measurements
+        run: python3 round7/tb/figure13_tt_verify.py round7/results/figure13_tt /tmp/tt-data
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: figure13-tt-rail-measurements
+          path: |
+            /tmp/tt-data/
+            /tmp/tt/t27/v0/
+            /tmp/tt/t27/v0.9/
+            /tmp/tt/t27/v1.8/

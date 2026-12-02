@@ -148,5 +148,6 @@ if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('dest',type=Path)
     parser.add_argument('--rnl',default='rnl')
+    parser.add_argument('--netlist',type=Path,default=ROUND/'netlists/figure13/ota.cir')
     args=parser.parse_args()
-    draw(ROUND/'netlists/figure13/ota.cir',args.dest,args.rnl)
+    draw(args.netlist,args.dest,args.rnl)
