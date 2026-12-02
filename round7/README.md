@@ -1,5 +1,23 @@
 # Round 7　互补输入电流分配与 Class-AB 输出
 
+## 当前方案 · 1.8 V 论文图 13
+
+当前候选使用两个反接的图 13 单端核心、四只各 0.21 pF 的普通 Miller 电容和一个外围全局共模环。按指标先确定跨导、电流、宽长比和电压预算，再校正开关偏压、轨端共模驱动与补偿。TT、27 °C、VIC = 0.9 V，差模/共模裕度 68.57°/83.33°，建立 4.83/4.96 ns。20 组 PVT 直流均未达到整段输入验收，296 个动态点中 132 个满足双向 10 ns。架构与原型的供电、尺寸及结果分别归档。
+
+[五页报告](reports/figure13/ota.pdf) · [初始指标和公式](design/figure13/targets.md) · [单管查表及尺寸](design/figure13/lookup.csv) · [最终网表](netlists/figure13/ota.cir) · [电路图](schematics/figure13/ota.svg) · [80 只管的工作点](results/figure13/transistors.csv) · [全套测量](results/figure13)
+
+在仓库根目录复现，使用 ngspice 44.2、Python 3、NumPy 与 RNL 0.6.3。
+
+```bash
+export OPENBLAS_NUM_THREADS=1
+python3 round7/tb/figure13_iterations.py /tmp/f13/stages --results /tmp/f13/results --jobs 4
+python3 round7/tb/figure13.py /tmp/f13/full --results /tmp/f13/results --jobs 4
+python3 round7/tb/figure13_verify.py round7/results/figure13 /tmp/f13/results
+python3 round7/tb/figure13_draw.py /tmp/f13/draw --rnl /path/to/rnl
+```
+
+## 历史对照 · 1.1/1.2 V 输入辅助支路
+
 [五页实验报告](reports/bias_steering/ota.pdf) · [最终候选 SPICE](netlists/bias_steering/ota.cir) · [完整原理图](schematics/bias_steering/ota.svg) · [RNL 源](schematics/bias_steering/ota.sp)
 
 本轮以合并的 Round 6 和交接版 Round 7（提交 4266b3a）为起点。依照 Hogervorst 等人的输入电流转向思路，实测了 3:1、1:1、0.35:1 跨尾镜，以及两种由已有 MOS 偏压驱动的折叠节点辅助支路。最终候选的四只辅助管均接 VBN1，M46 保留 VOCREF 参考，M64 和 M65 仍由同一 VCMFB 直接驱动。[参考论文，第 II 节与图 4](https://people.eecs.berkeley.edu/~pister/140sp17/resources/HogervorstRail2Rail1994.pdf#page=3)

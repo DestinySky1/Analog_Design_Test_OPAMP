@@ -1,0 +1,99 @@
+* Fig. 13 at 1.8 V. Two identical single-ended cores, reversed differential drive.
+.subckt OTA VDD VIN VIP VON VOP VSS
+* Shared reference, Vb1/Vb4 and switch threshold
+Iref VDD VBN2 32u
+Mbn VBN1 VBN1 VSS VSS nch W=11.116u L=0.6u
+Mbc VBP2 VBN1 VSS VSS nch W=10.572u L=0.6u
+Mbp VBP1 VBP1 VDD VDD pch W=42.603u L=0.6u
+MshiftP VBN1 VSS VBN2 VBN2 pch W=3.053u L=0.6u
+MshiftN VBP1 VDD VBP2 VSS nch W=2.165u L=0.6u
+R2 VDD VOCREF 300K
+R3 VOCREF VSS 300K
+RswH VBN2 VSWN 194K
+RswL VSWN VBN1 206K
+* Shared M21-M24 diode stacks and Ib2/Ib5
+M0 net22 net22 VDD VDD pch W=0.519u L=0.18u
+M2 VBIAS1 VBIAS1 net22 net22 pch W=0.519u L=0.18u
+M3 VBIAS2 VBIAS2 net19 VSS nch W=2.244u L=0.18u
+M15 net19 net19 VSS VSS nch W=0.226u L=0.18u
+M48 VBIAS2 VBP1 VDD VDD pch W=6.705u L=0.6u
+M49 VBIAS1 VBN1 VSS VSS nch W=1.78u L=0.6u
+* Core A; numbers follow Fig. 13
+MA1 Afpr VIN Atp VDD pch W=7.547u L=0.24u
+MA2 Afps VIP Atp VDD pch W=7.547u L=0.24u
+MA3 Afnr VIN Atn VSS nch W=2.352u L=0.24u
+MA4 Afns VIP Atn VSS nch W=2.352u L=0.24u
+MA5 Amrp VSWN Atn VSS nch W=4.704u L=0.24u
+MA6 Amrp Amrp VDD VDD pch W=88.757u L=0.6u
+MA7 Atp Amrp VDD VDD pch W=266.271u L=0.6u
+MA8 Amrn Asw Atp VDD pch W=15.094u L=0.24u
+MA9 Amrn Amrn VSS VSS nch W=23.153u L=0.6u
+MA10 Atn Amrn VSS VSS nch W=69.459u L=0.6u
+MA11 Afnr Agu VDD VDD pch W=30.076u L=0.5u
+MA12 Afns Agu VDD VDD pch W=30.076u L=0.5u
+MA13 Agu VBP2 Afnr VDD pch W=12.042u L=0.3u
+MA14 VON1 VBP2 Afns VDD pch W=12.042u L=0.3u
+MA15 Agl VBN2 Afpr VSS nch W=3.378u L=0.3u
+MA16 net17 VBN2 Afps VSS nch W=3.378u L=0.3u
+MA17 Afpr Agl VSS VSS nch W=13.132u L=0.5u
+MA18 Afps Agl VSS VSS nch W=13.132u L=0.5u
+MA19 VON1 VBIAS2 net17 VSS nch W=1.624u L=0.18u
+MA20 net17 VBIAS1 VON1 VDD pch W=5.176u L=0.18u
+MA27 Agu VBIAS2 Agl VSS nch W=1.624u L=0.18u
+MA28 Agl VBIAS1 Agu VDD pch W=5.176u L=0.18u
+MA29 VDD VBN1 Adet VSS nch W=0.819u L=0.42u
+MA30 Asw VBP1 Adet VSS nch W=0.819u L=0.42u
+MA31 Asw Asw VDD VDD pch W=0.631u L=0.6u
+MADT Adet VBN1 VSS VSS nch W=1.049u L=0.6u
+MATP Atp VBP1 VDD VDD pch W=91.9u L=0.6u
+MATN Atn VBN1 VSS VSS nch W=24.029u L=0.6u
+M44 VOP VON1 VDD VDD pch W=61.904u L=0.18u
+M36 VOP net17 VSS VSS nch W=21.744u L=0.18u
+CMpA VON1 VOP 0.21p
+CMnA net17 VOP 0.21p
+* Core B; numbers follow Fig. 13
+MB1 Bfpr VIP Btp VDD pch W=7.547u L=0.24u
+MB2 Bfps VIN Btp VDD pch W=7.547u L=0.24u
+MB3 Bfnr VIP Btn VSS nch W=2.352u L=0.24u
+MB4 Bfns VIN Btn VSS nch W=2.352u L=0.24u
+MB5 Bmrp VSWN Btn VSS nch W=4.704u L=0.24u
+MB6 Bmrp Bmrp VDD VDD pch W=88.757u L=0.6u
+MB7 Btp Bmrp VDD VDD pch W=266.271u L=0.6u
+MB8 Bmrn Bsw Btp VDD pch W=15.094u L=0.24u
+MB9 Bmrn Bmrn VSS VSS nch W=23.153u L=0.6u
+MB10 Btn Bmrn VSS VSS nch W=69.459u L=0.6u
+MB11 Bfnr Bgu VDD VDD pch W=30.076u L=0.5u
+MB12 Bfns Bgu VDD VDD pch W=30.076u L=0.5u
+MB13 Bgu VBP2 Bfnr VDD pch W=12.042u L=0.3u
+MB14 VOP1 VBP2 Bfns VDD pch W=12.042u L=0.3u
+MB15 Bgl VBN2 Bfpr VSS nch W=3.378u L=0.3u
+MB16 net18 VBN2 Bfps VSS nch W=3.378u L=0.3u
+MB17 Bfpr Bgl VSS VSS nch W=13.132u L=0.5u
+MB18 Bfps Bgl VSS VSS nch W=13.132u L=0.5u
+MB19 VOP1 VBIAS2 net18 VSS nch W=1.624u L=0.18u
+MB20 net18 VBIAS1 VOP1 VDD pch W=5.176u L=0.18u
+MB27 Bgu VBIAS2 Bgl VSS nch W=1.624u L=0.18u
+MB28 Bgl VBIAS1 Bgu VDD pch W=5.176u L=0.18u
+MB29 VDD VBN1 Bdet VSS nch W=0.819u L=0.42u
+MB30 Bsw VBP1 Bdet VSS nch W=0.819u L=0.42u
+MB31 Bsw Bsw VDD VDD pch W=0.631u L=0.6u
+MBDT Bdet VBN1 VSS VSS nch W=1.049u L=0.6u
+MBTP Btp VBP1 VDD VDD pch W=91.9u L=0.6u
+MBTN Btn VBN1 VSS VSS nch W=24.029u L=0.6u
+M43 VON VOP1 VDD VDD pch W=61.904u L=0.18u
+M42 VON net18 VSS VSS nch W=21.744u L=0.18u
+CMpB VOP1 VON 0.21p
+CMnB net18 VON 0.21p
+* Global output average and symmetric common-mode correction
+R0 VOP VOC 150K
+R1 VOC VON 150K
+M62 net21 net21 VDD VDD pch W=8.828u L=1.2u
+M63 VCMFB net21 VDD VDD pch W=8.828u L=1.2u
+M45 net21 VOC net23 VSS nch W=1.335u L=0.8u
+M46 VCMFB VOCREF net23 VSS nch W=1.335u L=0.8u
+M59 net23 VBN1 VSS VSS nch W=1.446u L=0.6u
+McPA VOP VCMFB VDD VDD pch W=15.085u L=0.6u
+McNA VOP VCMFB VSS VSS nch W=4.345u L=0.6u
+McPB VON VCMFB VDD VDD pch W=15.085u L=0.6u
+McNB VON VCMFB VSS VSS nch W=4.345u L=0.6u
+.ends OTA

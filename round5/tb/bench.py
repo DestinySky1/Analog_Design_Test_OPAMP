@@ -58,7 +58,9 @@ def step_metrics(t, y, hold_ns=50.0):
                 edge_times.append(
                     np.interp(fraction * delta, prog[max(0, k - 1) : k + 1], times[max(0, k - 1) : k + 1])
                 )
-            metrics[name + "_10_90_V_per_us"] = 0.8 * delta * 1000 / (edge_times[1] - edge_times[0])
+            interval = edge_times[1] - edge_times[0]
+            # An oscillating output can already exceed both thresholds at the first sample.
+            metrics[name + "_10_90_V_per_us"] = 0.8 * delta * 1000 / interval if interval > 0 else None
         metrics[name + "_step_V"] = delta
         metrics[name + "_static_pct"] = 100 * abs(1 - delta / 0.25)
         for delay in (10, 40):

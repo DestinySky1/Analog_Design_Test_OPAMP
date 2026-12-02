@@ -62,3 +62,40 @@ jobs:
             /tmp/r7/dynamic/tt-1.1-27-0.75000/
             /tmp/r7/dynamic/ss-1.1-85-0.55000/
             /tmp/controls/controls/servo_open/ff-1.2--25-0.6/kick/
+
+  figure13:
+    name: Figure 13 / 1.8 V Miller
+    runs-on: ubuntu-24.04
+    container: debian:trixie
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      DEBIAN_FRONTEND: noninteractive
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install ngspice and the pinned RNL renderer
+        run: |
+          apt-get update -qq
+          apt-get install -y --no-install-recommends ngspice python3-numpy curl ca-certificates
+          curl -fsSL --retry 3 https://github.com/rich-netlist/rnl/releases/download/core-v0.6.3/rnl-x86_64-unknown-linux-musl.tar.gz -o /tmp/rnl.tar.gz
+          echo '3a55776f62fa68323fe5a5586327f25f213179ae36c7cdd3ca7c70d668825584  /tmp/rnl.tar.gz' | sha256sum -c -
+          tar -xzf /tmp/rnl.tar.gz -C /tmp rnl
+      - name: Check both drawn Figure 13 cores
+        run: |
+          python3 round7/tb/figure13_draw.py /tmp/draw --rnl /tmp/rnl
+          cmp round7/schematics/figure13/ota.sp /tmp/draw/ota.sp
+          cmp round7/schematics/figure13/ota.svg /tmp/draw/ota.svg
+      - name: Replay DC, loops, settling, device gm and three-port reduction
+        run: |
+          python3 round7/tb/figure13_iterations.py /tmp/stages --results /tmp/fig13-data --jobs 3
+          python3 round7/tb/figure13.py /tmp/fig13 --results /tmp/fig13-data --jobs 3
+      - name: Compare the 1.8 V measurements with the archive
+        run: python3 round7/tb/figure13_verify.py round7/results/figure13 /tmp/fig13-data
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: figure13-1v8-measurements
+          path: |
+            /tmp/fig13-data/
+            /tmp/fig13/ports/
+            /tmp/fig13/dynamic/tt_27_0.9/

@@ -75,7 +75,7 @@ Em im cm id 0 -.5
         max(gain_db)-min(gain_db), cm_err*1000, lo < 1e-8 and hi > vdd-1e-8 and cm_err <= .01]
 
 
-def output_sweep(source, path, vcm=.75, vdd=1.1):
+def output_sweep(source, path, vcm=.75, vdd=1.1, span=1.2):
     setup(path, source, "tt", None)
     # Unity differential DC servo distributes points almost uniformly in VOD.
     # Read actual device pin voltages. The gain is VOD/VID, independent of servo gain.
@@ -91,7 +91,7 @@ Em im cm err 0 -.5
 Clp op 0 450f
 Cln om 0 450f"""
     controls = []
-    for name, start, stop, step in (("forward",-1.2,1.2,.001),("back",1.2,-1.2,-.001)):
+    for name, start, stop, step in (("forward",-span,span,.001),("back",span,-span,-.001)):
         controls += [f"dc Vtarget {start} {stop} {step}", f"wrdata {name}.txt v(ip,im) v(op,om) v(op) v(om)"]
     run_spice(path, "output", body, "\n".join(controls))
     _, vi, vo, op, on = table(path, "forward")
