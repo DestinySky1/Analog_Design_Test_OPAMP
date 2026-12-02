@@ -4,7 +4,7 @@
 
 ### 第三版网表与原理图
 
-[在 RNL Viewer 打开 OTA](https://rich-netlist.github.io/rnl/viewer/?url=https%3A%2F%2Fraw.githubusercontent.com%2FDestinySky1%2FAnalog_Design_Test_OPAMP%2Fmain%2Fround3%2Fschematics%2Fota.rnl.sp&level=ota) · [RNL 源文件](schematics/ota.rnl.sp) · [SVG 矢量原理图](schematics/ota.rnl.svg) · [高清 PNG](schematics/ota.rnl.png) · [仿真用 SPICE 网表](netlists/ota.cir)
+[在 RNL Viewer 打开 OTA](https://rich-netlist.github.io/rnl/viewer/?url=https%3A%2F%2Fraw.githubusercontent.com%2FDestinySky1%2FAnalog_Design_Test_OPAMP%2Fmain%2Fround3%2Fnetlists%2Fota.rnl.sp&level=ota) · [RNL 源文件](netlists/ota.rnl.sp) · [SVG 矢量原理图](schematics/ota.rnl.svg) · [高清 PNG](schematics/ota.rnl.png) · [仿真用 SPICE 网表](netlists/ota.cir)
 
 RNL 文件在原始 SPICE 网表中用注释保存符号、位置和布线。也可以在 Viewer 中选择 **File → Open File** 打开下载的 `ota.rnl.sp`，选择 `ota` 层。SVG 适合放大查看，PNG 为 3078 × 2428 像素。
 

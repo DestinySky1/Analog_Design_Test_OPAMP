@@ -1,7 +1,7 @@
 """Check the repository's tracked paths against the round directory convention."""
 
 import os
-from pathlib import PurePosixPath
+from pathlib import Path, PurePosixPath
 import re
 import subprocess
 import sys
@@ -13,6 +13,16 @@ SHARED = {"REF", "model", "sim", "audit"}
 ROOT_FILES = {".gitattributes", ".gitignore", "AGENTS.md", "README.md"}
 
 
+def is_rnl_source(path):
+    name = path.name.lower()
+    if name.endswith((".rnl", ".rnl.sp")):
+        return True
+    if path.suffix.lower() not in {".sp", ".spi", ".spice", ".cir", ".scs"}:
+        return False
+    with path.open("rb") as stream:
+        return any(re.match(rb"^\s*\*\s*@rnl\b", line, re.I) for line in stream)
+
+
 def layout_error(path):
     parts = PurePosixPath(path).parts
     top = parts[0]
@@ -20,6 +30,8 @@ def layout_error(path):
         if parts[1:] == ("README.md",):
             return None
         if len(parts) >= 3 and parts[1] in CATEGORIES:
+            if parts[1] != "netlists" and is_rnl_source(Path(path)):
+                return f"可编辑的 RNL 源网表应放在 {top}/netlists/。"
             return None
         return f"请按用途放入 {top}/ 下的分类目录，可选 {', '.join(sorted(CATEGORIES))}。"
     if (len(parts) == 1 and top in ROOT_FILES) or (top == ".github" and len(parts) > 1):

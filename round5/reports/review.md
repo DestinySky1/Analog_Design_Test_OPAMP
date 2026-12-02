@@ -1,6 +1,6 @@
 # 第五轮设计与共模复核
 
-[设计说明（7 页 PDF）](design_review_zh.pdf) · [RNL 尺寸与工作点图册（14 页 PDF）](rnl_schematics_zh.pdf) · [五区总图 PNG](../schematics/rnl_overview.png) · [RNL 可编辑源文件](../schematics/ota.sp)
+[设计说明（7 页 PDF）](design_review_zh.pdf) · [RNL 尺寸与工作点图册（14 页 PDF）](rnl_schematics_zh.pdf) · [五区总图 PNG](../schematics/rnl_overview.png) · [RNL 可编辑源文件](../netlists/ota.sp)
 
 设计说明从反馈和建立误差推导到电流预算、真实体偏下的 180 nm 单管扫描、宽度回代、两级和补偿，再列出四版电路的同台复跑。图册按用户所附报告的图 1、图 2 排列第一级偏置、第一级放大、第二级偏置、第二级放大和共模反馈。第 1、2 页的尺寸图、工作点图共用相同布局。C4/C5 及其串联电阻在第一级，C0–C3 及其串联电阻在第二级。第 3–12 页按五区逐一放大，第 13–14 页为适配版新增的四管输入移位级。MOS 体端以 RNL 源文件中 D/G/S/B 的第四端为准。
 
