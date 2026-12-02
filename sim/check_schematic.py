@@ -14,8 +14,8 @@ def geometry(path):
 
 
 design = Path(__file__).resolve().parents[1] / (sys.argv[1] if len(sys.argv) > 1 else "round3")
-source = design / "ota.rnl.sp"
-netlist = (design / "ota.cir").read_text().splitlines()
+source = design / "schematics/ota.rnl.sp"
+netlist = (design / "netlists/ota.cir").read_text().splitlines()
 original = [line for line in netlist if line and not line.startswith("*")]
 annotated = [line for line in source.read_text().splitlines() if line and not line.startswith("*")]
 assert original == annotated, "The subcircuit or its electrical statements changed"
@@ -31,7 +31,7 @@ assert drawn == instances, f"Rendered instance mismatch: {drawn ^ instances}"
 
 with tempfile.TemporaryDirectory() as out:
     subprocess.run(["rnl", "render", source, "-o", out], check=True)
-    assert geometry(Path(out) / "ota.rnl.ota.svg") == geometry(design / "ota.rnl.svg"), (
+    assert geometry(Path(out) / "ota.rnl.ota.svg") == geometry(design / "schematics/ota.rnl.svg"), (
         "The published SVG differs from the drawing rendered from the RNL"
     )
 
