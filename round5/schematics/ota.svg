@@ -1,0 +1,234 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1239" height="1239" viewBox="-166.43 -801.47 1239.15 1238.61" font-family="Noto Sans SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" style="font-kerning:none;font-variant-ligatures:none;text-spacing-trim:space-all;text-autospace:no-autospace">
+<rect class="backdrop" x="-166.43" y="-801.47" width="1239.15" height="1238.61" fill="#ffffff"/>
+<g data-id="#X_input_shift"><rect x="-56.00" y="-700.00" width="112.00" height="112.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#X_input_shift"><text x="-49.70" y="-682.64" font-size="7.70" font-weight="bold" textLength="20.32" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VBN1</text></g>
+<g data-id="#X_input_shift"><text x="-49.70" y="-654.64" font-size="7.70" font-weight="bold" textLength="15.76" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VDD</text></g>
+<g data-id="#X_input_shift"><text x="-49.70" y="-626.64" font-size="7.70" font-weight="bold" textLength="13.07" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VIN</text></g>
+<g data-id="#X_input_shift"><text x="-49.70" y="-598.64" font-size="7.70" font-weight="bold" textLength="12.44" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VIP</text></g>
+<g data-id="#X_input_shift"><text x="33.95" y="-682.64" font-size="7.70" font-weight="bold" textLength="15.75" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VOC</text></g>
+<g data-id="#X_input_shift"><text x="35.32" y="-654.64" font-size="7.70" font-weight="bold" textLength="14.38" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VSS</text></g>
+<g data-id="#X_input_shift"><text x="22.01" y="-626.64" font-size="7.70" font-weight="bold" textLength="27.69" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">vi_lo_n</text></g>
+<g data-id="#X_input_shift"><text x="21.99" y="-598.64" font-size="7.70" font-weight="bold" textLength="27.71" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">vi_lo_p</text></g>
+<g data-id="#X_folded_stage"><rect x="350.00" y="-742.00" width="196.00" height="196.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#X_folded_stage"><text x="356.30" y="-724.64" font-size="7.70" font-weight="bold" textLength="20.32" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VBN1</text></g>
+<g data-id="#X_folded_stage"><text x="356.30" y="-696.64" font-size="7.70" font-weight="bold" textLength="20.32" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VBN2</text></g>
+<g data-id="#X_folded_stage"><text x="356.30" y="-668.64" font-size="7.70" font-weight="bold" textLength="19.69" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VBP1</text></g>
+<g data-id="#X_folded_stage"><text x="356.30" y="-640.64" font-size="7.70" font-weight="bold" textLength="19.69" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VBP2</text></g>
+<g data-id="#X_folded_stage"><text x="356.30" y="-612.64" font-size="7.70" font-weight="bold" textLength="26.13" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VCMFB</text></g>
+<g data-id="#X_folded_stage"><text x="356.30" y="-584.64" font-size="7.70" font-weight="bold" textLength="15.76" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VDD</text></g>
+<g data-id="#X_folded_stage"><text x="356.30" y="-556.64" font-size="7.70" font-weight="bold" textLength="21.01" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VON1</text></g>
+<g data-id="#X_folded_stage"><text x="519.33" y="-710.64" font-size="7.70" font-weight="bold" textLength="20.37" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VOP1</text></g>
+<g data-id="#X_folded_stage"><text x="525.32" y="-682.64" font-size="7.70" font-weight="bold" textLength="14.38" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VSS</text></g>
+<g data-id="#X_folded_stage"><text x="522.51" y="-654.64" font-size="7.70" font-weight="bold" textLength="17.19" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">net8</text></g>
+<g data-id="#X_folded_stage"><text x="522.51" y="-626.64" font-size="7.70" font-weight="bold" textLength="17.19" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">net9</text></g>
+<g data-id="#X_folded_stage"><text x="512.01" y="-598.64" font-size="7.70" font-weight="bold" textLength="27.69" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">vi_lo_n</text></g>
+<g data-id="#X_folded_stage"><text x="511.99" y="-570.64" font-size="7.70" font-weight="bold" textLength="27.71" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">vi_lo_p</text></g>
+<g data-id="#X_push_pull"><rect x="812.00" y="-728.00" width="168.00" height="168.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#X_push_pull"><text x="818.30" y="-710.64" font-size="7.70" font-weight="bold" textLength="26.83" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VBIAS1</text></g>
+<g data-id="#X_push_pull"><text x="818.30" y="-682.64" font-size="7.70" font-weight="bold" textLength="26.83" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VBIAS2</text></g>
+<g data-id="#X_push_pull"><text x="818.30" y="-654.64" font-size="7.70" font-weight="bold" textLength="20.32" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VBN1</text></g>
+<g data-id="#X_push_pull"><text x="818.30" y="-626.64" font-size="7.70" font-weight="bold" textLength="15.76" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VDD</text></g>
+<g data-id="#X_push_pull"><text x="818.30" y="-598.64" font-size="7.70" font-weight="bold" textLength="16.46" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VON</text></g>
+<g data-id="#X_push_pull"><text x="818.30" y="-570.64" font-size="7.70" font-weight="bold" textLength="21.01" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VON1</text></g>
+<g data-id="#X_push_pull"><text x="957.87" y="-696.64" font-size="7.70" font-weight="bold" textLength="15.83" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VOP</text></g>
+<g data-id="#X_push_pull"><text x="953.33" y="-668.64" font-size="7.70" font-weight="bold" textLength="20.37" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VOP1</text></g>
+<g data-id="#X_push_pull"><text x="959.32" y="-640.64" font-size="7.70" font-weight="bold" textLength="14.38" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VSS</text></g>
+<g data-id="#X_push_pull"><text x="951.96" y="-612.64" font-size="7.70" font-weight="bold" textLength="21.74" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">net17</text></g>
+<g data-id="#X_push_pull"><text x="951.96" y="-584.64" font-size="7.70" font-weight="bold" textLength="21.74" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">net18</text></g>
+<g data-id="#X_cm_feedback"><rect x="-56.00" y="-350.00" width="112.00" height="112.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#X_cm_feedback"><text x="-49.70" y="-332.64" font-size="7.70" font-weight="bold" textLength="20.32" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VBN1</text></g>
+<g data-id="#X_cm_feedback"><text x="-49.70" y="-304.64" font-size="7.70" font-weight="bold" textLength="26.13" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VCMFB</text></g>
+<g data-id="#X_cm_feedback"><text x="-49.70" y="-276.64" font-size="7.70" font-weight="bold" textLength="15.76" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VDD</text></g>
+<g data-id="#X_cm_feedback"><text x="-49.70" y="-248.64" font-size="7.70" font-weight="bold" textLength="15.75" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VOC</text></g>
+<g data-id="#X_cm_feedback"><text x="33.24" y="-318.64" font-size="7.70" font-weight="bold" textLength="16.46" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VON</text></g>
+<g data-id="#X_cm_feedback"><text x="33.87" y="-290.64" font-size="7.70" font-weight="bold" textLength="15.83" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VOP</text></g>
+<g data-id="#X_cm_feedback"><text x="35.32" y="-262.64" font-size="7.70" font-weight="bold" textLength="14.38" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VSS</text></g>
+<g data-id="#X_cascode_bias_n"><rect x="-42.00" y="-42.00" width="84.00" height="84.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#X_cascode_bias_n"><text x="-35.70" y="-24.64" font-size="7.70" font-weight="bold" textLength="20.32" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VBN1</text></g>
+<g data-id="#X_cascode_bias_n"><text x="-35.70" y="3.36" font-size="7.70" font-weight="bold" textLength="20.32" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VBN2</text></g>
+<g data-id="#X_cascode_bias_n"><text x="-35.70" y="31.36" font-size="7.70" font-weight="bold" textLength="19.69" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VBP1</text></g>
+<g data-id="#X_cascode_bias_n"><text x="19.94" y="-10.64" font-size="7.70" font-weight="bold" textLength="15.76" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VDD</text></g>
+<g data-id="#X_cascode_bias_n"><text x="21.32" y="17.36" font-size="7.70" font-weight="bold" textLength="14.38" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VSS</text></g>
+<g data-id="#X_cascode_bias_p"><rect x="406.00" y="-42.00" width="84.00" height="84.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#X_cascode_bias_p"><text x="412.30" y="-24.64" font-size="7.70" font-weight="bold" textLength="20.32" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VBN1</text></g>
+<g data-id="#X_cascode_bias_p"><text x="412.30" y="3.36" font-size="7.70" font-weight="bold" textLength="19.69" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VBP1</text></g>
+<g data-id="#X_cascode_bias_p"><text x="412.30" y="31.36" font-size="7.70" font-weight="bold" textLength="19.69" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VBP2</text></g>
+<g data-id="#X_cascode_bias_p"><text x="467.94" y="-10.64" font-size="7.70" font-weight="bold" textLength="15.76" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VDD</text></g>
+<g data-id="#X_cascode_bias_p"><text x="469.32" y="17.36" font-size="7.70" font-weight="bold" textLength="14.38" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VSS</text></g>
+<g data-id="#X_driver_bias"><rect x="854.00" y="-336.00" width="84.00" height="84.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#X_driver_bias"><text x="860.30" y="-318.64" font-size="7.70" font-weight="bold" textLength="26.83" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VBIAS1</text></g>
+<g data-id="#X_driver_bias"><text x="860.30" y="-290.64" font-size="7.70" font-weight="bold" textLength="26.83" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VBIAS2</text></g>
+<g data-id="#X_driver_bias"><text x="860.30" y="-262.64" font-size="7.70" font-weight="bold" textLength="20.32" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VBN1</text></g>
+<g data-id="#X_driver_bias"><text x="912.01" y="-318.64" font-size="7.70" font-weight="bold" textLength="19.69" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VBP1</text></g>
+<g data-id="#X_driver_bias"><text x="915.94" y="-290.64" font-size="7.70" font-weight="bold" textLength="15.76" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VDD</text></g>
+<g data-id="#X_driver_bias"><text x="917.32" y="-262.64" font-size="7.70" font-weight="bold" textLength="14.38" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VSS</text></g>
+<g data-id="#X_compensation"><rect x="392.00" y="-350.00" width="112.00" height="112.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#X_compensation"><text x="398.30" y="-332.64" font-size="7.70" font-weight="bold" textLength="16.46" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VON</text></g>
+<g data-id="#X_compensation"><text x="398.30" y="-304.64" font-size="7.70" font-weight="bold" textLength="21.01" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VON1</text></g>
+<g data-id="#X_compensation"><text x="398.30" y="-276.64" font-size="7.70" font-weight="bold" textLength="15.83" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VOP</text></g>
+<g data-id="#X_compensation"><text x="398.30" y="-248.64" font-size="7.70" font-weight="bold" textLength="20.37" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">VOP1</text></g>
+<g data-id="#X_compensation"><text x="475.96" y="-332.64" font-size="7.70" font-weight="bold" textLength="21.74" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">net17</text></g>
+<g data-id="#X_compensation"><text x="475.96" y="-304.64" font-size="7.70" font-weight="bold" textLength="21.74" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">net18</text></g>
+<g data-id="#X_compensation"><text x="480.51" y="-276.64" font-size="7.70" font-weight="bold" textLength="17.19" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">net8</text></g>
+<g data-id="#X_compensation"><text x="480.51" y="-248.64" font-size="7.70" font-weight="bold" textLength="17.19" lengthAdjust="spacingAndGlyphs" fill="#6b6b70" xml:space="preserve">net9</text></g>
+<g data-id="%io_port_VDD"><circle cx="-93.92" cy="112.00" r="3.47" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%io_port_VDD"><path d="M-84.00,112.00 L-90.45,112.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%io_port_VIN"><circle cx="-93.92" cy="168.00" r="3.47" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%io_port_VIN"><path d="M-84.00,168.00 L-90.45,168.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%io_port_VIP"><circle cx="-93.92" cy="224.00" r="3.47" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%io_port_VIP"><path d="M-84.00,224.00 L-90.45,224.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%io_port_VON"><circle cx="-93.92" cy="280.00" r="3.47" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%io_port_VON"><path d="M-84.00,280.00 L-90.45,280.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%io_port_VOP"><circle cx="-93.92" cy="336.00" r="3.47" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%io_port_VOP"><path d="M-84.00,336.00 L-90.45,336.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%io_port_VSS"><circle cx="-93.92" cy="392.00" r="3.47" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%io_port_VSS"><path d="M-84.00,392.00 L-90.45,392.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M-56.00,-658.00 L-70.00,-658.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M350.00,-588.00 L336.00,-588.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M812.00,-630.00 L798.00,-630.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M-56.00,-280.00 L-70.00,-280.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M42.00,-14.00 L56.00,-14.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M490.00,-14.00 L504.00,-14.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M938.00,-294.00 L952.00,-294.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M-56.00,-630.00 L-70.00,-630.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M-56.00,-602.00 L-70.00,-602.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M812.00,-602.00 L798.00,-602.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M56.00,-322.00 L70.00,-322.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M392.00,-336.00 L378.00,-336.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M980.00,-700.00 L994.00,-700.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M56.00,-294.00 L70.00,-294.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M392.00,-280.00 L378.00,-280.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M56.00,-658.00 L70.00,-658.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M546.00,-686.00 L560.00,-686.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M980.00,-644.00 L994.00,-644.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M56.00,-266.00 L70.00,-266.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M42.00,14.00 L56.00,14.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M490.00,14.00 L504.00,14.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M938.00,-266.00 L952.00,-266.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M-56.00,-686.00 L-70.00,-686.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M350.00,-728.00 L336.00,-728.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M812.00,-658.00 L798.00,-658.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M-56.00,-336.00 L-70.00,-336.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M-42.00,-28.00 L-56.00,-28.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M406.00,-28.00 L392.00,-28.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M854.00,-266.00 L840.00,-266.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M56.00,-686.00 L70.00,-686.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M-56.00,-252.00 L-70.00,-252.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M56.00,-630.00 L70.00,-630.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M546.00,-602.00 L560.00,-602.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M56.00,-602.00 L70.00,-602.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M546.00,-574.00 L560.00,-574.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M350.00,-700.00 L336.00,-700.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M-42.00,-0.00 L-56.00,-0.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M350.00,-672.00 L336.00,-672.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M-42.00,28.00 L-56.00,28.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M406.00,-0.00 L392.00,-0.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M938.00,-322.00 L952.00,-322.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M350.00,-644.00 L336.00,-644.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M406.00,28.00 L392.00,28.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M350.00,-616.00 L336.00,-616.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M-56.00,-308.00 L-70.00,-308.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M350.00,-560.00 L336.00,-560.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M812.00,-574.00 L798.00,-574.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M392.00,-308.00 L378.00,-308.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M546.00,-714.00 L560.00,-714.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M980.00,-672.00 L994.00,-672.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M392.00,-252.00 L378.00,-252.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M546.00,-658.00 L560.00,-658.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M504.00,-280.00 L518.00,-280.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M546.00,-630.00 L560.00,-630.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M504.00,-252.00 L518.00,-252.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M812.00,-714.00 L798.00,-714.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M854.00,-322.00 L840.00,-322.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M812.00,-686.00 L798.00,-686.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M854.00,-294.00 L840.00,-294.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M980.00,-616.00 L994.00,-616.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M504.00,-336.00 L518.00,-336.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M980.00,-588.00 L994.00,-588.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="%l"><path d="M504.00,-308.00 L518.00,-308.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#X_input_shift::name"><text x="-46.48" y="-708.23" font-size="14.00" font-weight="bold" textLength="92.96" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">X_input_shift</text></g>
+<g data-id="#X_input_shift::model"><text x="-38.12" y="-567.56" font-size="14.00" font-weight="bold" textLength="76.24" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">input_shift</text></g>
+<g data-id="#X_folded_stage::name"><text x="394.60" y="-750.23" font-size="14.00" font-weight="bold" textLength="106.79" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">X_folded_stage</text></g>
+<g data-id="#X_folded_stage::model"><text x="402.96" y="-525.56" font-size="14.00" font-weight="bold" textLength="90.08" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">folded_stage</text></g>
+<g data-id="#X_push_pull::name"><text x="853.38" y="-736.23" font-size="14.00" font-weight="bold" textLength="85.23" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">X_push_pull</text></g>
+<g data-id="#X_push_pull::model"><text x="861.74" y="-539.56" font-size="14.00" font-weight="bold" textLength="68.52" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">push_pull</text></g>
+<g data-id="#X_cm_feedback::name"><text x="-54.57" y="-358.23" font-size="14.00" font-weight="bold" textLength="109.14" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">X_cm_feedback</text></g>
+<g data-id="#X_cm_feedback::model"><text x="-46.21" y="-217.56" font-size="14.00" font-weight="bold" textLength="92.43" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">cm_feedback</text></g>
+<g data-id="#X_cascode_bias_n::name"><text x="-62.96" y="-50.23" font-size="14.00" font-weight="bold" textLength="125.92" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">X_cascode_bias_n</text></g>
+<g data-id="#X_cascode_bias_n::model"><text x="-54.60" y="62.44" font-size="14.00" font-weight="bold" textLength="109.20" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">cascode_bias_n</text></g>
+<g data-id="#X_cascode_bias_p::name"><text x="385.02" y="-50.23" font-size="14.00" font-weight="bold" textLength="125.96" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">X_cascode_bias_p</text></g>
+<g data-id="#X_cascode_bias_p::model"><text x="393.38" y="62.44" font-size="14.00" font-weight="bold" textLength="109.24" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">cascode_bias_p</text></g>
+<g data-id="#X_driver_bias::name"><text x="848.60" y="-344.23" font-size="14.00" font-weight="bold" textLength="94.81" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">X_driver_bias</text></g>
+<g data-id="#X_driver_bias::model"><text x="856.95" y="-231.56" font-size="14.00" font-weight="bold" textLength="78.09" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">driver_bias</text></g>
+<g data-id="#X_compensation::name"><text x="390.21" y="-358.23" font-size="14.00" font-weight="bold" textLength="115.57" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">X_compensation</text></g>
+<g data-id="#X_compensation::model"><text x="398.57" y="-217.56" font-size="14.00" font-weight="bold" textLength="98.85" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">compensation</text></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="-102.86" y="-651.90" font-size="14.00" font-weight="bold" textLength="28.66" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VDD</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="303.14" y="-581.90" font-size="14.00" font-weight="bold" textLength="28.66" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VDD</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="765.14" y="-623.90" font-size="14.00" font-weight="bold" textLength="28.66" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VDD</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="-102.86" y="-273.90" font-size="14.00" font-weight="bold" textLength="28.66" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VDD</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="60.20" y="-7.90" font-size="14.00" font-weight="bold" textLength="28.66" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VDD</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="508.20" y="-7.90" font-size="14.00" font-weight="bold" textLength="28.66" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VDD</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="956.20" y="-287.90" font-size="14.00" font-weight="bold" textLength="28.66" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VDD</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="-97.97" y="-623.90" font-size="14.00" font-weight="bold" textLength="23.77" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VIN</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="-96.82" y="-595.90" font-size="14.00" font-weight="bold" textLength="22.62" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VIP</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="763.87" y="-595.90" font-size="14.00" font-weight="bold" textLength="29.93" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VON</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="74.20" y="-315.90" font-size="14.00" font-weight="bold" textLength="29.93" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VON</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="343.87" y="-329.90" font-size="14.00" font-weight="bold" textLength="29.93" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VON</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="998.20" y="-693.90" font-size="14.00" font-weight="bold" textLength="28.78" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VOP</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="74.20" y="-287.90" font-size="14.00" font-weight="bold" textLength="28.78" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VOP</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="345.02" y="-273.90" font-size="14.00" font-weight="bold" textLength="28.78" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VOP</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="74.20" y="-651.90" font-size="14.00" font-weight="bold" textLength="26.14" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VSS</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="564.20" y="-679.90" font-size="14.00" font-weight="bold" textLength="26.14" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VSS</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="998.20" y="-637.90" font-size="14.00" font-weight="bold" textLength="26.14" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VSS</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="74.20" y="-259.90" font-size="14.00" font-weight="bold" textLength="26.14" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VSS</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="60.20" y="20.10" font-size="14.00" font-weight="bold" textLength="26.14" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VSS</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="508.20" y="20.10" font-size="14.00" font-weight="bold" textLength="26.14" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VSS</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="956.20" y="-259.90" font-size="14.00" font-weight="bold" textLength="26.14" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VSS</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="-111.15" y="-679.90" font-size="14.00" font-weight="bold" textLength="36.95" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VBN1</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="294.85" y="-721.90" font-size="14.00" font-weight="bold" textLength="36.95" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VBN1</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="756.85" y="-651.90" font-size="14.00" font-weight="bold" textLength="36.95" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VBN1</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="-111.15" y="-329.90" font-size="14.00" font-weight="bold" textLength="36.95" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VBN1</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="-97.15" y="-21.90" font-size="14.00" font-weight="bold" textLength="36.95" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VBN1</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="350.85" y="-21.90" font-size="14.00" font-weight="bold" textLength="36.95" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VBN1</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="798.85" y="-259.90" font-size="14.00" font-weight="bold" textLength="36.95" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VBN1</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="74.20" y="-679.90" font-size="14.00" font-weight="bold" textLength="28.63" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VOC</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="-102.83" y="-245.90" font-size="14.00" font-weight="bold" textLength="28.63" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VOC</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="74.20" y="-623.90" font-size="14.00" font-weight="bold" textLength="50.34" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">vi_lo_n</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="564.20" y="-595.90" font-size="14.00" font-weight="bold" textLength="50.34" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">vi_lo_n</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="74.20" y="-595.90" font-size="14.00" font-weight="bold" textLength="50.39" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">vi_lo_p</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="564.20" y="-567.90" font-size="14.00" font-weight="bold" textLength="50.39" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">vi_lo_p</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="294.85" y="-693.90" font-size="14.00" font-weight="bold" textLength="36.95" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VBN2</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="-97.15" y="6.10" font-size="14.00" font-weight="bold" textLength="36.95" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VBN2</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="296.00" y="-665.90" font-size="14.00" font-weight="bold" textLength="35.80" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VBP1</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="-96.00" y="34.10" font-size="14.00" font-weight="bold" textLength="35.80" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VBP1</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="352.00" y="6.10" font-size="14.00" font-weight="bold" textLength="35.80" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VBP1</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="956.20" y="-315.90" font-size="14.00" font-weight="bold" textLength="35.80" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VBP1</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="296.00" y="-637.90" font-size="14.00" font-weight="bold" textLength="35.80" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VBP2</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="352.00" y="34.10" font-size="14.00" font-weight="bold" textLength="35.80" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VBP2</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="284.28" y="-609.90" font-size="14.00" font-weight="bold" textLength="47.52" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VCMFB</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="-121.72" y="-301.90" font-size="14.00" font-weight="bold" textLength="47.52" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VCMFB</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="293.61" y="-553.90" font-size="14.00" font-weight="bold" textLength="38.19" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VON1</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="755.61" y="-567.90" font-size="14.00" font-weight="bold" textLength="38.19" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VON1</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="335.61" y="-301.90" font-size="14.00" font-weight="bold" textLength="38.19" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VON1</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="564.20" y="-707.90" font-size="14.00" font-weight="bold" textLength="37.04" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VOP1</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="998.20" y="-665.90" font-size="14.00" font-weight="bold" textLength="37.04" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VOP1</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="336.76" y="-245.90" font-size="14.00" font-weight="bold" textLength="37.04" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VOP1</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="564.20" y="-651.90" font-size="14.00" font-weight="bold" textLength="31.26" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">net8</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="522.20" y="-273.90" font-size="14.00" font-weight="bold" textLength="31.26" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">net8</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="564.20" y="-623.90" font-size="14.00" font-weight="bold" textLength="31.26" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">net9</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="522.20" y="-245.90" font-size="14.00" font-weight="bold" textLength="31.26" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">net9</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="745.01" y="-707.90" font-size="14.00" font-weight="bold" textLength="48.79" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VBIAS1</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="787.01" y="-315.90" font-size="14.00" font-weight="bold" textLength="48.79" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VBIAS1</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="745.01" y="-679.90" font-size="14.00" font-weight="bold" textLength="48.79" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VBIAS2</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="787.01" y="-287.90" font-size="14.00" font-weight="bold" textLength="48.79" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VBIAS2</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="998.20" y="-609.90" font-size="14.00" font-weight="bold" textLength="39.52" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">net17</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="522.20" y="-329.90" font-size="14.00" font-weight="bold" textLength="39.52" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">net17</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="998.20" y="-581.90" font-size="14.00" font-weight="bold" textLength="39.52" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">net18</text></g></g>
+<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="522.20" y="-301.90" font-size="14.00" font-weight="bold" textLength="39.52" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">net18</text></g></g>
+<g data-id="%io_port_VDD::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="-130.16" y="118.10" font-size="14.00" font-weight="bold" textLength="28.66" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VDD</text></g></g>
+<g data-id="%io_port_VIN::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="-125.27" y="174.10" font-size="14.00" font-weight="bold" textLength="23.77" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VIN</text></g></g>
+<g data-id="%io_port_VIP::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="-124.12" y="230.10" font-size="14.00" font-weight="bold" textLength="22.62" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VIP</text></g></g>
+<g data-id="%io_port_VON::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="-131.43" y="286.10" font-size="14.00" font-weight="bold" textLength="29.93" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VON</text></g></g>
+<g data-id="%io_port_VOP::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="-130.28" y="342.10" font-size="14.00" font-weight="bold" textLength="28.78" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VOP</text></g></g>
+<g data-id="%io_port_VSS::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="-127.64" y="398.10" font-size="14.00" font-weight="bold" textLength="26.14" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VSS</text></g></g>
+</svg>

@@ -1,0 +1,65 @@
+hint ota.sp:21:5: RNL9403 route-overruled: UNROUTE removes 3 of 3 pins from this ROUTE-NET tree on VBN1 (13.7)
+hint ota.sp:21:5: RNL9403 route-overruled: UNROUTE removes 5 of 5 pins from this ROUTE-NET tree on VDD (13.7)
+hint ota.sp:21:5: RNL9403 route-overruled: UNROUTE removes 3 of 3 pins from this ROUTE-NET tree on VIN (13.7)
+hint ota.sp:21:5: RNL9403 route-overruled: UNROUTE removes 3 of 3 pins from this ROUTE-NET tree on VIP (13.7)
+hint ota.sp:21:5: RNL9403 route-overruled: UNROUTE removes 2 of 3 pins from this ROUTE-NET tree on VOC (13.7)
+hint ota.sp:21:5: RNL9403 route-overruled: UNROUTE removes 5 of 5 pins from this ROUTE-NET tree on VSS (13.7)
+hint ota.sp:21:5: RNL9403 route-overruled: UNROUTE removes 5 of 5 pins from this ROUTE-NET tree on vi_lo_n (13.7)
+hint ota.sp:21:5: RNL9403 route-overruled: UNROUTE removes 5 of 5 pins from this ROUTE-NET tree on vi_lo_p (13.7)
+hint ota.sp:136:5: RNL9403 route-overruled: UNROUTE removes 5 of 5 pins from this ROUTE-NET tree on VBN1 (13.7)
+hint ota.sp:136:5: RNL9403 route-overruled: UNROUTE removes 5 of 5 pins from this ROUTE-NET tree on VBN2 (13.7)
+hint ota.sp:136:5: RNL9403 route-overruled: UNROUTE removes 11 of 11 pins from this ROUTE-NET tree on VBP1 (13.7)
+hint ota.sp:136:5: RNL9403 route-overruled: UNROUTE removes 5 of 5 pins from this ROUTE-NET tree on VBP2 (13.7)
+hint ota.sp:136:5: RNL9403 route-overruled: UNROUTE removes 3 of 3 pins from this ROUTE-NET tree on VCMFB (13.7)
+hint ota.sp:136:5: RNL9403 route-overruled: UNROUTE removes 13 of 13 pins from this ROUTE-NET tree on VDD (13.7)
+hint ota.sp:136:5: RNL9403 route-overruled: UNROUTE removes 5 of 5 pins from this ROUTE-NET tree on VSS (13.7)
+hint ota.sp:136:5: RNL9403 route-overruled: UNROUTE removes 3 of 3 pins from this ROUTE-NET tree on vi_lo_n (13.7)
+hint ota.sp:136:5: RNL9403 route-overruled: UNROUTE removes 3 of 3 pins from this ROUTE-NET tree on vi_lo_p (13.7)
+hint ota.sp:331:5: RNL9403 route-overruled: UNROUTE removes 5 of 5 pins from this ROUTE-NET tree on VBIAS1 (13.7)
+hint ota.sp:331:5: RNL9403 route-overruled: UNROUTE removes 5 of 5 pins from this ROUTE-NET tree on VBIAS2 (13.7)
+hint ota.sp:331:5: RNL9403 route-overruled: UNROUTE removes 5 of 5 pins from this ROUTE-NET tree on VBN1 (13.7)
+hint ota.sp:331:5: RNL9403 route-overruled: UNROUTE removes 5 of 5 pins from this ROUTE-NET tree on VDD (13.7)
+hint ota.sp:331:5: RNL9403 route-overruled: UNROUTE removes 9 of 9 pins from this ROUTE-NET tree on VSS (13.7)
+hint ota.sp:494:5: RNL9403 route-overruled: UNROUTE removes 3 of 3 pins from this ROUTE-NET tree on VBN1 (13.7)
+hint ota.sp:494:5: RNL9403 route-overruled: UNROUTE removes 7 of 7 pins from this ROUTE-NET tree on VCMFB (13.7)
+hint ota.sp:494:5: RNL9403 route-overruled: UNROUTE removes 7 of 7 pins from this ROUTE-NET tree on VDD (13.7)
+hint ota.sp:494:5: RNL9403 route-overruled: UNROUTE removes 7 of 7 pins from this ROUTE-NET tree on VSS (13.7)
+hint ota.sp:633:5: RNL9403 route-overruled: UNROUTE removes 5 of 5 pins from this ROUTE-NET tree on VBN1 (13.7)
+hint ota.sp:633:5: RNL9403 route-overruled: UNROUTE removes 19 of 19 pins from this ROUTE-NET tree on VBN2 (13.7)
+hint ota.sp:633:5: RNL9403 route-overruled: UNROUTE removes 3 of 3 pins from this ROUTE-NET tree on VBP1 (13.7)
+hint ota.sp:633:5: RNL9403 route-overruled: UNROUTE removes 3 of 3 pins from this ROUTE-NET tree on VDD (13.7)
+hint ota.sp:633:5: RNL9403 route-overruled: UNROUTE removes 5 of 5 pins from this ROUTE-NET tree on VSS (13.7)
+hint ota.sp:741:5: RNL9403 route-overruled: UNROUTE removes 5 of 5 pins from this ROUTE-NET tree on VBN1 (13.7)
+hint ota.sp:741:5: RNL9403 route-overruled: UNROUTE removes 7 of 7 pins from this ROUTE-NET tree on VBP1 (13.7)
+hint ota.sp:741:5: RNL9403 route-overruled: UNROUTE removes 19 of 19 pins from this ROUTE-NET tree on VBP2 (13.7)
+hint ota.sp:741:5: RNL9403 route-overruled: UNROUTE removes 5 of 5 pins from this ROUTE-NET tree on VDD (13.7)
+hint ota.sp:741:5: RNL9403 route-overruled: UNROUTE removes 3 of 3 pins from this ROUTE-NET tree on VSS (13.7)
+hint ota.sp:848:5: RNL9403 route-overruled: UNROUTE removes 7 of 7 pins from this ROUTE-NET tree on VBIAS1 (13.7)
+hint ota.sp:848:5: RNL9403 route-overruled: UNROUTE removes 7 of 7 pins from this ROUTE-NET tree on VBIAS2 (13.7)
+hint ota.sp:848:5: RNL9403 route-overruled: UNROUTE removes 3 of 3 pins from this ROUTE-NET tree on VBN1 (13.7)
+hint ota.sp:848:5: RNL9403 route-overruled: UNROUTE removes 3 of 3 pins from this ROUTE-NET tree on VBP1 (13.7)
+hint ota.sp:848:5: RNL9403 route-overruled: UNROUTE removes 5 of 5 pins from this ROUTE-NET tree on VDD (13.7)
+hint ota.sp:848:5: RNL9403 route-overruled: UNROUTE removes 5 of 5 pins from this ROUTE-NET tree on VSS (13.7)
+hint ota.sp:951:5: RNL9403 route-overruled: UNROUTE removes 2 of 3 pins from this ROUTE-NET tree on VON1 (13.7)
+hint ota.sp:951:5: RNL9403 route-overruled: UNROUTE removes 2 of 3 pins from this ROUTE-NET tree on VOP1 (13.7)
+hint ota.sp:951:5: RNL9403 route-overruled: UNROUTE removes 2 of 3 pins from this ROUTE-NET tree on net17 (13.7)
+hint ota.sp:951:5: RNL9403 route-overruled: UNROUTE removes 2 of 3 pins from this ROUTE-NET tree on net18 (13.7)
+hint ota.sp:951:5: RNL9403 route-overruled: UNROUTE removes 2 of 3 pins from this ROUTE-NET tree on net8 (13.7)
+hint ota.sp:951:5: RNL9403 route-overruled: UNROUTE removes 2 of 3 pins from this ROUTE-NET tree on net9 (13.7)
+hint ota.sp:274:5: RNL7000 close: folded_stage: the wire of &net8 from %io_port_net8::pin to %rt5 (line 274) and the wire of &net3 from #M13::d to %rt8 (line 283) run 1 apart for 78: crowded
+hint ota.sp:274:5: RNL7000 close: folded_stage: the wire of &net8 from %io_port_net8::pin to %rt5 (line 274) and the wire of &net9 from %io_port_net9::pin to %rt6 (line 277) run 1 apart for 35: crowded
+hint ota.sp:280:5: RNL7000 close: folded_stage: the wire of &net1 from #M12::d to %rt7 (line 280) and the wire of &net3 from #M13::d to %rt8 (line 283) run 1 apart for 28: crowded
+hint ota.sp:271:5: RNL7016 zero-length: folded_stage: the wire of &VOP1 from %rt3 to %rt4 (line 271) has no length
+hint ota.sp:280:5: RNL7001 crossings: folded_stage: 11 crossings of wires: &VON1 with &net1 at (20, 7.4), &VON1 with &net3 at (0, 7.4), &VON1 with &VOP1 at (48, 4), &VOP1 with &net1 at (20, 4), &VOP1 with &net3 at (0, 4), &net8 with &net1 at (48, -6), &net8 with &net3 at (78, -6), &net8 with &net9 at (78, 29) and 3 more
+hint ota.sp:429:5: RNL7000 close: push_pull: the wire of &VOP1 from %io_port_VOP1::pin to %rt5 (line 429) and the wire of &net18 from %rt10 to #M41::d (line 443) run 1 apart for 19: crowded
+hint ota.sp:421:5: RNL7001 crossings: push_pull: 10 crossings of wires: &VON with &VON1 at (-8, 1), &VON with &VOP at (24, 1), &VON with &net17 at (0, 1), &VON with &net17 at (3, 1), &VON with &VOP1 at (49, -10), &VOP with &net17 at (0, -6.4), &VOP with &net17 at (3, -6.4), &VOP with &VOP1 at (24, -10) and 2 more
+hint ota.sp:570:5: RNL7000 close: cm_feedback: the wire of &VOC from %rt1 to %rt2 (line 570) and the wire of &net23 from #M45::s to %rt8 (line 585) run 1 apart for 12: crowded
+hint ota.sp:570:5: RNL7000 close: cm_feedback: the wire of &VOC from %rt1 to %rt2 (line 570) and the wire of &net23 from %rt8 to #M46::s (line 587) run 1 apart for 12: crowded
+hint ota.sp:581:5: RNL7000 close: cm_feedback: the wire of &VON from %rt6 to #Cf1::p (line 581) and the wire of &VOP from %io_port_VOP::pin to %rt7 (line 582) run 1 apart for 12: crowded
+hint ota.sp:582:5: RNL7001 crossings: cm_feedback: 7 crossings of wires: &VSS with &VOP at (12, -15), &VOC with &VOCREF at (-24, 4), &VOC with &net23 at (12, 4), &VOC with &VOP at (52, 8), &VON with &net23 at (12, -8), &VON with &VOP at (52, -8), &net21 with &VOCREF at (24, 13)
+hint ota.sp:1006:5: RNL7000 close: compensation: the wire of &VON from %io_port_VON::pin to %rt1 (line 1006) and the wire of &VOP from %rt4 to #Rz1::n (line 1015) run 1 apart for 16: crowded
+hint ota.sp:1012:5: RNL7001 crossings: compensation: 2 crossings of wires: &VON with &VOP at (0, -5), &VON with &VOP at (64, -5)
+0 errors, 0 violations, 0 warnings, 61 hints
+
+Hierarchical pin order and expanded device connections / parameters match round5/ota.cir.
+Counter({'M': 57, 'R': 13, 'C': 10})

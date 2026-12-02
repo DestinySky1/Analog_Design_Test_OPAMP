@@ -1,0 +1,84 @@
+simulator lang=spectre
+// Load Modelfile_180n.scs in the top-level bench.
+subckt OTA VDD VIN VIP VON VOP VSS
+M59 (net23 VBN1 VSS VSS) nch w=16.03u l=0.6u ad=4.0075p as=4.0075p pd=32.56u ps=32.56u
+M49 (VBIAS1 VBN1 VSS VSS) nch w=4.84u l=0.42u ad=1.21p as=1.21p pd=10.18u ps=10.18u
+M57 (net18 VBN1 VSS VSS) nch w=8.18u l=0.42u ad=2.045p as=2.045p pd=16.86u ps=16.86u
+M55 (net17 VBN1 VSS VSS) nch w=8.18u l=0.42u ad=2.045p as=2.045p pd=16.86u ps=16.86u
+M29 (VBP2 VBN1 VSS VSS) nch w=6.76u l=0.42u ad=1.69p as=1.69p pd=14.02u ps=14.02u
+M25 (VBN2 VBN2 net6 VSS) nch w=7.93u l=0.42u ad=1.9825p as=1.9825p pd=16.36u ps=16.36u
+M26 (D VBN2 net7 VSS) nch w=3.42u l=0.42u ad=0.855p as=0.855p pd=7.34u ps=7.34u
+M27 (net7 VBN2 net12 VSS) nch w=2.68u l=0.42u ad=0.67p as=0.67p pd=5.86u ps=5.86u
+M19 (VBN1 VBN2 net5 VSS) nch w=5.15u l=0.6u ad=1.2875p as=1.2875p pd=10.8u ps=10.8u
+M28 (net12 VBN2 VSS VSS) nch w=2.19u l=0.42u ad=0.5475p as=0.5475p pd=4.88u ps=4.88u
+M18 (net5 VBN1 VSS VSS) nch w=7.27u l=0.6u ad=1.8175p as=1.8175p pd=15.04u ps=15.04u
+M21 (net10 VBN2 D VSS) nch w=4.49u l=0.42u ad=1.1225p as=1.1225p pd=9.48u ps=9.48u
+M20 (net6 VBN2 net10 VSS) nch w=4.52u l=0.42u ad=1.13p as=1.13p pd=9.54u ps=9.54u
+M8 (net3 VBN1 VSS VSS) nch w=121.39u l=0.42u ad=30.3475p as=30.3475p pd=243.28u ps=243.28u
+M10 (VOP1 VBN2 net3 VSS) nch w=18.17u l=0.3u ad=4.5425p as=4.5425p pd=36.84u ps=36.84u
+M1 (VON1 VBN2 net1 VSS) nch w=18.17u l=0.3u ad=4.5425p as=4.5425p pd=36.84u ps=36.84u
+M9 (net1 VBN1 VSS VSS) nch w=121.39u l=0.42u ad=30.3475p as=30.3475p pd=243.28u ps=243.28u
+M63 (VCMFB VCMFB VDD VDD) pch w=14.26u l=0.6u ad=3.565p as=3.565p pd=29.02u ps=29.02u
+M62 (net21 net21 VDD VDD) pch w=14.26u l=0.6u ad=3.565p as=3.565p pd=29.02u ps=29.02u
+M48 (VBIAS2 VBP1 VDD VDD) pch w=10.59u l=0.42u ad=2.6475p as=2.6475p pd=21.68u ps=21.68u
+M32 (VBP2 VBP2 net13 VDD) pch w=5.21u l=0.42u ad=1.3025p as=1.3025p pd=10.92u ps=10.92u
+M31 (net16 VBP2 VDD VDD) pch w=5.58u l=0.42u ad=1.395p as=1.395p pd=11.66u ps=11.66u
+M30 (net15 VBP2 net16 VDD) pch w=6.12u l=0.42u ad=1.53p as=1.53p pd=12.74u ps=12.74u
+M24 (net14 VBP2 net15 net15) pch w=7.33u l=0.42u ad=1.8325p as=1.8325p pd=15.16u ps=15.16u
+M23 (net4 VBP2 net14 VDD) pch w=7.87u l=0.42u ad=1.9675p as=1.9675p pd=16.24u ps=16.24u
+M16 (VBP1 VBP2 net2 VDD) pch w=6.67u l=0.6u ad=1.6675p as=1.6675p pd=13.84u ps=13.84u
+M64 (net11 VCMFB VDD VDD) pch w=52.34u l=0.3u ad=13.085p as=13.085p pd=105.18u ps=105.18u
+M22 (net13 VBP2 net4 VDD) pch w=7.74u l=0.42u ad=1.935p as=1.935p pd=15.98u ps=15.98u
+M17 (VBN2 VBP1 VDD VDD) pch w=13.94u l=0.42u ad=3.485p as=3.485p pd=28.38u ps=28.38u
+M14 (net2 VBP1 VDD VDD) pch w=16.79u l=0.6u ad=4.1975p as=4.1975p pd=34.08u ps=34.08u
+M54 (VON1 VBP1 VDD VDD) pch w=17.01u l=0.42u ad=4.2525p as=4.2525p pd=34.52u ps=34.52u
+M58 (VOP1 VBP1 VDD VDD) pch w=17.01u l=0.42u ad=4.2525p as=4.2525p pd=34.52u ps=34.52u
+M13 (net3 vi_lo_n net11 VDD) pch w=97.08u l=0.18u ad=24.27p as=24.27p pd=194.66u ps=194.66u
+M12 (net1 vi_lo_p net11 VDD) pch w=97.08u l=0.18u ad=24.27p as=24.27p pd=194.66u ps=194.66u
+M7 (net8 VBP1 VDD VDD) pch w=43.16u l=0.3u ad=10.79p as=10.79p pd=86.82u ps=86.82u
+M6 (net9 VBP1 VDD VDD) pch w=43.16u l=0.3u ad=10.79p as=10.79p pd=86.82u ps=86.82u
+M5 (VON1 VBP2 net8 VDD) pch w=17.26u l=0.3u ad=4.315p as=4.315p pd=35.02u ps=35.02u
+M4 (VOP1 VBP2 net9 VDD) pch w=17.26u l=0.3u ad=4.315p as=4.315p pd=35.02u ps=35.02u
+M11 (net11 VBP1 VDD VDD) pch w=295.83u l=0.3u ad=73.9575p as=73.9575p pd=592.16u ps=592.16u
+M45 (VCMFB VOC net23 VSS) nch w=16.64u l=0.3u ad=4.16p as=4.16p pd=33.78u ps=33.78u
+M46 (net21 VOCREF net23 VSS) nch w=16.64u l=0.3u ad=4.16p as=4.16p pd=33.78u ps=33.78u
+M15 (net19 net19 VSS VSS) nch w=6.96u l=0.18u ad=1.74p as=1.74p pd=14.42u ps=14.42u
+M3 (VBIAS2 VBIAS2 net19 VSS) nch w=7.30u l=0.18u ad=1.825p as=1.825p pd=15.1u ps=15.1u
+M42 (VON net18 VSS VSS) nch w=191.81u l=0.18u ad=47.9525p as=47.9525p pd=384.12u ps=384.12u
+M36 (VOP net17 VSS VSS) nch w=191.81u l=0.18u ad=47.9525p as=47.9525p pd=384.12u ps=384.12u
+M34 (VON1 VBIAS2 net17 VSS) nch w=10.85u l=0.18u ad=2.7125p as=2.7125p pd=22.2u ps=22.2u
+M40 (VOP1 VBIAS2 net18 VSS) nch w=10.85u l=0.18u ad=2.7125p as=2.7125p pd=22.2u ps=22.2u
+M0 (net22 net22 VDD VDD) pch w=5.45u l=0.18u ad=1.3625p as=1.3625p pd=11.4u ps=11.4u
+M2 (VBIAS1 VBIAS1 net22 net22) pch w=31.06u l=0.18u ad=7.765p as=7.765p pd=62.62u ps=62.62u
+M43 (VON VOP1 VDD VDD) pch w=155.22u l=0.18u ad=38.805p as=38.805p pd=310.94u ps=310.94u
+M44 (VOP VON1 VDD VDD) pch w=155.22u l=0.18u ad=38.805p as=38.805p pd=310.94u ps=310.94u
+M33 (net17 VBIAS1 VON1 VON1) pch w=39.05u l=0.18u ad=9.7625p as=9.7625p pd=78.6u ps=78.6u
+M41 (net18 VBIAS1 VOP1 VOP1) pch w=39.05u l=0.18u ad=9.7625p as=9.7625p pd=78.6u ps=78.6u
+R3 (VOCREF VSS) resistor r=200k
+R1 (VOC VON) resistor r=240k
+R0 (VOP VOC) resistor r=240k
+R2 (VDD VOCREF) resistor r=200k
+R8 (VBP1 VBN1) resistor r=9375
+C5 (net9 z5) capacitor c=234f
+Rz5 (z5 VON) resistor r=0.84k
+C4 (net8 z4) capacitor c=234f
+Rz4 (z4 VOP) resistor r=0.84k
+C3 (net18 z3) capacitor c=65f
+Rz3 (z3 VON) resistor r=12.5k
+C2 (VOP1 z2) capacitor c=35f
+Rz2 (z2 VON) resistor r=12.5k
+C1 (net17 z1) capacitor c=65f
+Rz1 (z1 VOP) resistor r=12.5k
+C0 (VON1 z0) capacitor c=35f
+Rz0 (z0 VOP) resistor r=12.5k
+M65 (VDD VIP vi_lo_p VSS) nch w=29.29u l=0.18u ad=7.3225p as=7.3225p pd=59.08u ps=59.08u
+M66 (VDD VIN vi_lo_n VSS) nch w=29.29u l=0.18u ad=7.3225p as=7.3225p pd=59.08u ps=59.08u
+M67 (vi_lo_p vtrack VSS VSS) nch w=96.97u l=0.3u ad=24.2425p as=24.2425p pd=194.44u ps=194.44u
+M68 (vi_lo_n vtrack VSS VSS) nch w=96.97u l=0.3u ad=24.2425p as=24.2425p pd=194.44u ps=194.44u
+Rc (VOC cv) resistor r=12k
+Cc (cv VSS) capacitor c=18p
+Cf0 (VOP VOC) capacitor c=140f
+Cf1 (VON VOC) capacitor c=140f
+Rtrack (vtrack VBN1) resistor r=550k
+Ctrack (VOC vtrack) capacitor c=70f
+ends OTA
