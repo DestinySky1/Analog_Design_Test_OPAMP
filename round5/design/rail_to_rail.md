@@ -67,3 +67,5 @@ python "$d/characterize.py" /tmp/ota-r5-devices --results /tmp/ota-r5-data
 python "$d/iterations.py" /tmp/ota-r5-iterations --results /tmp/ota-r5-data
 python "$d/draw_stage.py" /tmp/ota-r5-rnl --rnl rnl
 ```
+
+四版对照从 Git 历史读取 R5-original。浅克隆或源码 ZIP 可下载[固定版本的基线网表](https://github.com/DestinySky1/Analog_Design_Test_OPAMP/blob/04bfbb9f524fce285b1fb89f83507b3a1a427985/round5/netlists/ota.cir)，在 `iterations.py` 命令末尾加 `--baseline /path/to/ota.cir`。其余测量直接使用本轮的轨到轨网表。

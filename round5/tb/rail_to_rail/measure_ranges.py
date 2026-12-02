@@ -13,7 +13,7 @@ HERE = Path(__file__).resolve().parent
 ROUND = HERE.parents[1]
 ROOT = ROUND.parent
 DUT = ROUND / "netlists/rail_to_rail/ota.cir"
-sys.path[:0] = [str(ROOT / "sim"), str(ROUND / "tb")]
+sys.path.insert(0, str(ROOT / "sim"))
 from bench import OPTIONS, PINS, setup
 from common_mode_review import bands
 from measure import bounds, db, run_spice, table
