@@ -20,6 +20,7 @@ jobs:
           export PATH="$RUNNER_TEMP:$PATH"
           rnl check round3/netlists/ota.rnl.sp
           python3 sim/check_schematic.py
+          rnl check round5/netlists/rail_to_rail/stage1.sp
           rnl check round4/netlists/ota.rnl.sp
           python3 sim/check_schematic.py round4
   replay:
@@ -104,6 +105,17 @@ jobs:
         run: |
           apt-get update -qq
           apt-get install -y --no-install-recommends ngspice python3-numpy python3-matplotlib texlive-publishers texlive-fonts-recommended lmodern texlive-latex-recommended poppler-utils
+      - name: Replay the round-five complementary input range and differential swing
+        run: |
+          python3 round5/tb/rail_to_rail/measure_ranges.py /tmp/rri --results /tmp/rri-data
+          python3 - <<'PYTHON'
+          import json
+          from pathlib import Path
+          found = json.loads(Path("/tmp/rri-data/output.json").read_text())
+          saved = json.loads(Path("round5/results/rail_to_rail/output.json").read_text())
+          for key in ("low_V", "high_V"):
+              assert abs(found[key] - saved[key]) < 0.002, (key, found[key], saved[key])
+          PYTHON
       - name: Check the hand-wired round-five schematic and replay its DC and AC responses
         run: python3 round5/tb/schematic_op.py round5 /tmp/round5-schematic
       - name: Characterize single transistors, size each stage, then test the integrated design

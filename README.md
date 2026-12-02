@@ -2,6 +2,8 @@
 
 本项目记录全差分运放（OTA）的五轮设计与仿真。当前工作区最新设计是 Round5，将 28 nm 参考拓扑移植到 180 nm。
 
+[第五轮轨到轨修订与设计说明](round5/design/rail_to_rail.md) · [输入／输出范围双图](round5/figures/rail_to_rail/input_output_ranges.png)
+
 ## 轮次导航
 
 | 轮次 | 本轮做了什么 | 从哪里看 |
