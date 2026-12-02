@@ -10,9 +10,9 @@ from pathlib import Path
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
-ROUND = HERE.parents[1]
+ROUND = HERE.parent
 ROOT = ROUND.parent
-DUT = ROUND / "netlists/rail_to_rail/ota.cir"
+DUT = ROUND / "netlists/ota.cir"
 sys.path.insert(0, str(ROOT / "sim"))
 from bench import OPTIONS, PINS, setup
 from common_mode_review import bands

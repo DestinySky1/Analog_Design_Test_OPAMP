@@ -9,7 +9,7 @@ from measure_ranges import DUT, OPTIONS, PINS, ROUND, run_spice, setup, table
 
 def check(work):
     source = DUT.read_text().splitlines()
-    drawing = (ROUND / "schematics/rail_to_rail/stage1.sp").read_text().splitlines()
+    drawing = (ROUND / "schematics/stage1.sp").read_text().splitlines()
     header = next(line.split() for line in drawing if line.startswith(".subckt "))
     name, ports = header[1], header[2:]
     drawn = [line for line in drawing if line.startswith("M")]

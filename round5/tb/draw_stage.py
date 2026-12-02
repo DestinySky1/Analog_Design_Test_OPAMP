@@ -58,7 +58,7 @@ def main():
     p.add_argument("dest",type=Path)
     p.add_argument("--rnl",default="rnl")
     args=p.parse_args()
-    rows={line.split()[0]:line.split() for line in (HERE.parents[1]/"netlists/rail_to_rail/ota.cir").read_text().splitlines()
+    rows={line.split()[0]:line.split() for line in (HERE.parent/"netlists/ota.cir").read_text().splitlines()
           if line.startswith(("M","R","C"))}
     diagram=drawing.Panel(rows,"signal")
     input_bank(diagram,True)

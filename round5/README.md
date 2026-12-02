@@ -5,9 +5,9 @@
 | 要查看的内容 | 文件 |
 |---|---|
 | 设计推导、单管扫描与仿真迭代 | [中文报告 PDF](reports/rail_to_rail_design_zh.pdf) · [设计说明与复跑命令](design/rail_to_rail.md#复跑) |
-| 电路与输入级原理图 | [Spectre 网表](netlists/rail_to_rail/ota.scs) · [SPICE 网表](netlists/rail_to_rail/ota.cir) · [第一级矢量图](schematics/rail_to_rail/stage1.svg) · [可编辑 RNL](schematics/rail_to_rail/stage1.sp) |
-| 输入共模范围与差分输出摆幅 | [双图 PNG](figures/rail_to_rail/input_output_ranges.png) · [矢量 PDF](figures/rail_to_rail/input_output_ranges.pdf) |
-| 验证数据 | [40 组直流范围](results/rail_to_rail/pvt.csv) · [162 个动态工作点](results/rail_to_rail/dynamic.csv) · [输出共模范围](results/rail_to_rail/output_cm.csv) · [CMRR 与 PSRR](results/rail_to_rail/rejection_1kHz.csv) |
+| 电路与输入级原理图 | [Spectre 网表](netlists/ota.scs) · [SPICE 网表](netlists/ota.cir) · [第一级矢量图](schematics/stage1.svg) · [可编辑 RNL](schematics/stage1.sp) |
+| 输入共模范围与差分输出摆幅 | [双图 PNG](figures/input_output_ranges.png) · [矢量 PDF](figures/input_output_ranges.pdf) |
+| 验证数据 | [40 组直流范围](results/pvt.csv) · [162 个动态工作点](results/dynamic.csv) · [输出共模范围](results/output_cm.csv) · [CMRR 与 PSRR](results/rejection_1kHz.csv) |
 
 ## 参考与复现
 
