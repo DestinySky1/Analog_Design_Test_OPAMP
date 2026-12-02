@@ -2,7 +2,7 @@
 
 在项目给定的 180 nm BSIM3v3 模型、1.1 V 电源、0.75 V 外部输入共模和 27 °C 下，适配版对 250 mV 差分阶跃的上升 / 下降 0.5% 建立时间为 **7.95 / 8.03 ns**。40 个 PVT 压力组合中的最慢边沿为 **9.934 ns**。标称开环增益相对第四轮提高 12.35 dB，代价是静态功耗从 0.499 mW 增至 0.905 mW，积分输出噪声从 481 µV 增至 597 µV rms。
 
-[180 nm Spectre 子电路](ota.scs) · [仿真用 SPICE 子电路](ota.cir) · [层次原理图](schematics/ota.svg) · [性能曲线 PDF](performance.pdf) · [标称数据](metrics.json) · [仿真证据 ZIP](evidence.zip)
+[180 nm Spectre 子电路](ota.scs) · [仿真用 SPICE 子电路](ota.cir) · [晶体管级总图](schematics/ota.svg) · [性能曲线 PDF](performance.pdf) · [标称数据](metrics.json) · [仿真证据 ZIP](evidence.zip)
 
 [中文设计推导、单管扫描与四版迭代](review/design_review_zh.pdf) · [按参考报告重绘的 RNL 参数和工作点图册](review/rnl_schematics_zh.pdf) · [输入／输出共模与双电源轨抑制的完整复核](review/README.md)
 
@@ -32,9 +32,9 @@
 - 对每侧 PMOS 栅、NMOS 栅和折叠支路分别采用 35、65、234 fF。前两条路径各串 12.5 kΩ，折叠支路串 840 Ω。每对左右元件完全对称。
 - R0/R1 取 240 kΩ，参考分压取 200 kΩ / 200 kΩ。共模检测节点到地串联 12 kΩ 与 18 pF，两侧检测臂各并 140 fF。另用 70 fF 从检测节点耦合到输入跟随器的电流沉栅极，直流经 550 kΩ 接回 VBN1。这条交流通路抵消部分输出共模经外部反馈电容返回输入端的作用。
 
-层次总图按同名网络标记跨模块连接。RNL core 0.6.3 已对源文件执行 check、solve、再次 check 和 render；最终图纸为 0 错误、0 规则违规、0 绘图警告。
+新版按参考报告图 1、图 2 手工布置晶体管、电源轨、局部连线和结点。第一级偏置的三列器件与参考分压共页，M54/M58 与浮动驱动和推挽管共页，六条补偿支路接回相应的折叠或输出节点。五个原有功能区在总图中保留原报告的阅读顺序，新增的四管输入移位级另列。原网表和 180 nm 版的差异详见上文。
 
-[RNL 0.4 层次源文件](schematics/ota.sp) · [输入移位](schematics/input_shift.svg) · [折叠第一级](schematics/folded_stage.svg) · [推挽第二级](schematics/push_pull.svg) · [共模反馈](schematics/cm_feedback.svg) · [补偿](schematics/compensation.svg) · [N 偏置](schematics/cascode_bias_n.svg) · [P 偏置](schematics/cascode_bias_p.svg) · [驱动偏置](schematics/driver_bias.svg)
+[RNL 0.4 可编辑整机网表](schematics/ota.sp) · [偏置](schematics/cascode_bias.svg) · [第一级](schematics/folded_stage.svg) · [推挽第二级](schematics/push_pull.svg) · [共模反馈](schematics/cm_feedback.svg) · [驱动偏置](schematics/driver_bias.svg) · [新增输入移位](schematics/input_shift.svg) · [尺寸和工作点图册](review/rnl_schematics_zh.pdf)
 
 ## 从器件工作点到整机
 
@@ -71,7 +71,7 @@ include "ota.scs"
 Xota (vdd vin vip von vop 0) OTA
 ```
 
-在仓库根目录运行以下命令。前两行直接从交付网表重建结果，不依赖 28 nm 文件。第三行从附件重新定尺（交付压缩包内为 `reference/OTA_schematic.scs`）；第四行重建 RNL 图纸，需要 RNL core 0.6.3。Graphical Viewer 中可用 File → Open File 打开本地的层次 RNL 源文件。
+在仓库根目录运行以下命令。前两行直接从交付网表重建结果，不依赖 28 nm 文件。第三行从附件重新定尺（交付压缩包内为 `reference/OTA_schematic.scs`）；第四行重建 RNL 图纸，需要 RNL core 0.6.3。Graphical Viewer 中可用 File → Open File 打开本地 RNL 源文件并选择 OTA 层。
 
 ```bash
 PYTHONPATH=sim python sim/round5/verify.py round5 /tmp/ota5/results /tmp/ota5/decks
