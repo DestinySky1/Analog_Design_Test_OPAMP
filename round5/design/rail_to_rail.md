@@ -22,6 +22,42 @@
 
 MPbal0/1、MNbal0/1 的栅极接半电源 VOCREF。它们和相应输入管共源、共漏，在交接区重新分配尾电流。图中导线交叉处以实心圆表示电气连接，带同名标签的栅极共网。体端和 W/L 均可在 RNL 的 D/G/S/B 器件行中核对。原 28 nm 报告的 PMOS 输入支路仍可辨认，右侧 NMOS 输入组和两组平衡管是为轨到轨输入所作的拓扑改动。
 
+## M64、M65 为什么只放在上侧
+
+参考报告图 1 的第一级为 PMOS 差分输入，原 28 nm 网表只有一只 M64，漏极接公共尾节点 net11，栅极受输出共模反馈 VCMFB 控制。第五轮保留了输入对的固定尾偏置 M11，另用 M64、M65 分别从 VDD 向 net8、net9 注入电流。两管均为 300/0.30 µm 的 PMOS，分别并在固定偏置 M7、M6 旁，栅极共接 vxa。应按这三个端点辨认作用。[28 nm 网表](../netlists/OTA_schematic.scs) · [180 nm 网表](../netlists/ota.cir)
+
+两只 170 kΩ 电阻 Rxs0、Rxs1 取第一级输出的直流均值 $v_x=(V_{ON1}+V_{OP1})/2$。当 $v_x$ 高于 VOCREF 时，Mx2 相对 Mx1 多吸电流，PMOS 镜 Mx3/Mx4 拉高 vxa；M64/M65 的 $V_{SG}$ 减小，两根折叠支路同时减少上拉电流，均值回落。对匹配的左右支路，小扰动满足 $\Delta i_{64}\simeq\Delta i_{65}\simeq-g_{mp}\Delta v_{xa}$，两者的差分电流近似为零。下侧 M9/M8 接固定 VBN1，设定静态下拉电流。执行管只放在上侧，就能通过增减已有上拉电流沿两个方向校正均值。轨到轨输入来自两组互补输入对。[整机图右上角的第一级共模反馈](../schematics/ota.svg)
+
+在 1.10 V、TT、27 °C、零差分偏置附近，两轨和中点处的 M64、M65 电流幅值每支分别为 74.08、86.98、102.38 µA。只把这两只执行管的栅压固定在中点闭环值 0.60558 V，第一级两端共模分别变为 0.922 V 和 0.112 V。闭环时两端分别为 0.5510 V 和 0.5506 V。单侧执行带来的调节范围和环路稳定性仍受偏置与补偿限制。[对照数据](../results/cm_bias_check.csv) · [各角落相位裕度](../results/dynamic.csv)
+
+## VOCREF 的来源和新增负载
+
+参考报告图 1 左上的 R2/R3 与本版都取电源中点。原网表每只 1 GΩ，本版每只 200 kΩ。按同一 1.10 V 计算，理想空载参考均为 0.550 V。戴维南电阻 $R_2\parallel R_3$ 从 500 MΩ 降至 100 kΩ，同一栅漏电流引起的参考偏移随之缩小；代价是分压支路静态电流从 0.55 nA 增至 2.75 µA。这个比较来自分压公式。原报告中用于**采样输出**的 100 kΩ 属于 R0/R1，180 nm 版为两只 120 kΩ，采样节点名为 VOC。
+
+本版的 VOCREF 同时接第一级误差放大器 Mx1、输出误差放大器 M46，以及四只输入平衡管 MPbal0/1、MNbal0/1。每只平衡管与相邻信号管共源、共漏，栅压固定。当 VIP、VIN 一起扫过电源中点时，每边尾电流在信号管和平衡管之间重新分配，改变信号管可提供的跨导。四个栅极都没有差分激励。对称管分流也会牺牲部分峰值增益。
+
+| 同一 TT 网表的单项对照 | 全程最小增益 | 峰值增益 | 起伏 | 第一级共模相对 0.55 V 的最大偏差 |
+|---|---:|---:|---:|---:|
+| 完整闭环 | 60.84 dB | 62.36 dB | 1.52 dB | 1.02 mV |
+| 只去掉四只输入平衡管 | 55.67 dB | 66.72 dB | 11.04 dB | 2.70 mV |
+| 只固定 M64/M65 的栅压 | −12.24 dB | 64.97 dB | 77.21 dB | 437.67 mV |
+
+三种接法都保留同一分压器、器件尺寸、输出共模环及负载。输入共模从 0 扫到 1.1 V，步长 1 mV，差分扰动取 ±0.1 µV。按各自峰值减 3 dB，完整电路覆盖两轨；只去掉四只平衡管时失去全程覆盖。表中两项改动分别隔离了平衡管与第一级共模反馈的贡献。[复跑脚本](../tb/check_cm_bias.py) · [轨端、中点与全程极值](../results/cm_bias_check.csv)
+
+## 第二级推挽输出与共模反馈
+
+![第二级。上排为 VOP、VON 两侧推挽输出，下排为驱动偏置与输出共模反馈。](../schematics/stage2.svg)
+
+沿 VOP 一侧读图，VON1 直接驱动上拉 M44，并经 M33/M34 电平移动到 net17 驱动下拉 M36；另一侧由 VOP1 驱动 M43，经 M41/M40、net18 驱动 M42，形成 VON。M48/M3/M15 和 M0/M2/M49 产生 VBIAS2、VBIAS1，给两组电平移动器建立静态偏置。Rfbp、Rfbn 各 2.4 MΩ，将各侧输出回接其第一级驱动节点。C0–C5 与各自串联的 Rz0–Rz5 分别接回第一级输出、下拉栅驱动或折叠节点。[第二级矢量图](../schematics/stage2.svg) · [第二级 RNL](../schematics/stage2.sp)
+
+输出端由 R0/R1、Cf0/Cf1 采样 $V_{OC}=(V_{OP}+V_{ON})/2$。M45/M46 比较 VOC 与 VOCREF，M62/M63 镜像负载产生 VCMFB。当 VOC 升高，VCMFB 上升，左右各一组 Moutn/Moutp 同时增强下拉、减弱上拉，校正最终输出均值。第一级的 vxa 与第二级的 VCMFB 是两个独立的控制节点。
+
+## 整机连线与校验
+
+![整机。上排从左到右为偏置与半电源参考、互补折叠输入级、第一级共模反馈。下排为第二级偏置、AB 类推挽输出、输出共模反馈。](../schematics/ota.svg)
+
+整机沿参考报告图 1 的功能分区绘制。上排先看 R2/R3 产生 VOCREF，再沿左右输入对追到 VON1/VOP1。右上角的反馈只回到上排的 M64/M65。下排由左侧产生驱动偏置，中央两臂输出 VOP/VON，右侧采样两者并将 VCMFB 送回两臂。跨区同名节点相连，实心圆为导线接点。图内包含网表全部 **70 只 MOS、16 只电阻、15 只电容**，RNL 源保留各管 D/G/S/B 和 W/L。验证将两张分级图分别嵌回网表，再独立用整机图驱动同一测试台；在输入共模 0、0.55、1.1 V 三点，比对各 MOS 的工作点电流与跨导、两级输出电压，以及 1 Hz–1 GHz 的复差模响应。[整机矢量图](../schematics/ota.svg) · [整机 RNL](../schematics/ota.sp) · [等效性检查](../tb/check_stage.py)
+
 ## 定尺和迭代依据
 
 沿用指定 skill 的规格、单管表、分级定尺、整机反馈验证顺序。小信号一阶估算为 $i_{od,1}\simeq(g_{mp}+g_{mn})v_{id}$，$A_d\simeq G_{m,1}R_{out,1}A_2$。这给出两个独立的定尺条件：两端至少有一对输入管提供足够跨导，且交接时跨导和折叠节点输出电阻的变化不把增益拉出窗口。3 dB 允许的最大增益比为 $10^{3/20}=1.413$，标称实测最大／最小比为 1.191。[OPAMP__SKILL 设计流程](https://github.com/DestinySky1/OPAMP__SKILL/tree/8305966)
@@ -65,7 +101,9 @@ python "$d/plot_ranges.py" /tmp/ota-r5-data /tmp/ota-r5-figures
 python "$d/dynamics.py" /tmp/ota-r5-dynamic --results /tmp/ota-r5-data
 python "$d/characterize.py" /tmp/ota-r5-devices --results /tmp/ota-r5-data
 python "$d/iterations.py" /tmp/ota-r5-iterations --results /tmp/ota-r5-data
+python "$d/check_cm_bias.py" /tmp/ota-r5-bias --output /tmp/ota-r5-data/cm_bias_check.csv
 python "$d/draw_stage.py" /tmp/ota-r5-rnl --rnl rnl
+python "$d/check_stage.py" /tmp/ota-r5-schematic-test
 ```
 
 四版对照从 Git 历史读取 R5-original。浅克隆或源码 ZIP 可下载[固定版本的基线网表](https://github.com/DestinySky1/Analog_Design_Test_OPAMP/blob/04bfbb9f524fce285b1fb89f83507b3a1a427985/round5/netlists/ota.cir)，在 `iterations.py` 命令末尾加 `--baseline /path/to/ota.cir`。其余测量直接使用本轮的轨到轨网表。

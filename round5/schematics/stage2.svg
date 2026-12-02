@@ -1,0 +1,588 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2608" height="2836" viewBox="-35.00 -168.73 2608.13 2835.73" font-family="Noto Sans SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" style="font-kerning:none;font-variant-ligatures:none;text-spacing-trim:space-all;text-autospace:no-autospace">
+<rect class="backdrop" x="-35.00" y="-168.73" width="2608.13" height="2835.73" fill="#ffffff"/>
+<g data-id="#M54"><path d="M302.06,135.77 L322.00,135.77 L322.00,154.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M54"><path d="M291.48,112.57 L291.48,139.43 L295.55,139.43 L295.55,112.57 L291.48,112.57 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M54"><path d="M298.80,108.50 L298.80,143.50 L302.87,143.50 L302.87,108.50 L298.80,108.50 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M54"><path d="M293.51,126.00 L280.00,126.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M54"><path d="M315.90,116.03 L322.00,116.03 L322.00,98.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M54"><path d="M302.87,116.03 L315.90,110.33 L315.90,121.73 L302.87,116.03 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M33"><path d="M218.06,471.77 L238.00,471.77 L238.00,490.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M33"><path d="M218.06,452.23 L238.00,452.23 L238.00,434.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M33"><path d="M207.48,448.57 L207.48,475.43 L211.55,475.43 L211.55,448.57 L207.48,448.57 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M33"><path d="M214.80,444.50 L214.80,479.50 L218.87,479.50 L218.87,444.50 L214.80,444.50 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M33"><path d="M209.51,462.00 L196.00,462.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M33"><path d="M216.84,462.00 L229.05,462.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M33"><path d="M238.00,462.00 L229.05,457.12 L229.05,466.88 L238.00,462.00 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M34"><path d="M411.94,592.23 L392.00,592.23 L392.00,574.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M34"><path d="M422.52,588.57 L422.52,615.43 L418.45,615.43 L418.45,588.57 L422.52,588.57 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M34"><path d="M415.20,584.50 L415.20,619.50 L411.13,619.50 L411.13,584.50 L415.20,584.50 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M34"><path d="M420.49,602.00 L434.00,602.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M34"><path d="M413.16,611.77 L392.00,611.77 L392.00,630.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M34"><path d="M391.19,611.77 L404.21,606.07 L404.21,617.47 L391.19,611.77 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M55"><path d="M302.06,984.23 L322.00,984.23 L322.00,966.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M55"><path d="M291.48,980.57 L291.48,1007.43 L295.55,1007.43 L295.55,980.57 L291.48,980.57 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M55"><path d="M298.80,976.50 L298.80,1011.50 L302.87,1011.50 L302.87,976.50 L298.80,976.50 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M55"><path d="M293.51,994.00 L280.00,994.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M55"><path d="M300.84,1003.77 L322.00,1003.77 L322.00,1022.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M55"><path d="M322.81,1003.77 L309.79,998.07 L309.79,1009.47 L322.81,1003.77 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M44"><path d="M778.06,303.77 L798.00,303.77 L798.00,322.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M44"><path d="M767.48,280.57 L767.48,307.43 L771.55,307.43 L771.55,280.57 L767.48,280.57 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M44"><path d="M774.80,276.50 L774.80,311.50 L778.87,311.50 L778.87,276.50 L774.80,276.50 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M44"><path d="M769.51,294.00 L756.00,294.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M44"><path d="M791.90,284.03 L798.00,284.03 L798.00,266.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M44"><path d="M778.87,284.03 L791.90,278.33 L791.90,289.73 L778.87,284.03 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M36"><path d="M778.06,816.23 L798.00,816.23 L798.00,798.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M36"><path d="M767.48,812.57 L767.48,839.43 L771.55,839.43 L771.55,812.57 L767.48,812.57 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M36"><path d="M774.80,808.50 L774.80,843.50 L778.87,843.50 L778.87,808.50 L774.80,808.50 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M36"><path d="M769.51,826.00 L756.00,826.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M36"><path d="M776.84,835.77 L798.00,835.77 L798.00,854.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M36"><path d="M798.81,835.77 L785.79,830.07 L785.79,841.47 L798.81,835.77 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#C0"><path d="M555.47,380.73 L555.47,403.27" fill="none" stroke="#1d1d1f" stroke-width="3.36"/></g>
+<g data-id="#C0"><path d="M564.53,380.73 L564.53,403.27" fill="none" stroke="#1d1d1f" stroke-width="3.36"/></g>
+<g data-id="#C0"><path d="M555.47,392.00 L532.00,392.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#C0"><path d="M564.53,392.00 L588.00,392.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#Rz0"><path d="M658.00,392.00 L673.79,392.00 L677.05,384.48 L680.30,398.45 L684.37,384.48 L688.44,398.98 L692.51,384.48 L696.58,398.45 L698.21,392.00 L714.00,392.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#C1"><path d="M555.47,716.73 L555.47,739.27" fill="none" stroke="#1d1d1f" stroke-width="3.36"/></g>
+<g data-id="#C1"><path d="M564.53,716.73 L564.53,739.27" fill="none" stroke="#1d1d1f" stroke-width="3.36"/></g>
+<g data-id="#C1"><path d="M555.47,728.00 L532.00,728.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#C1"><path d="M564.53,728.00 L588.00,728.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#Rz1"><path d="M658.00,728.00 L673.79,728.00 L677.05,720.48 L680.30,734.45 L684.37,720.48 L688.44,734.98 L692.51,720.48 L696.58,734.45 L698.21,728.00 L714.00,728.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#Moutp0"><path d="M1027.94,303.77 L1008.00,303.77 L1008.00,322.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#Moutp0"><path d="M1038.52,280.57 L1038.52,307.43 L1034.45,307.43 L1034.45,280.57 L1038.52,280.57 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#Moutp0"><path d="M1031.20,276.50 L1031.20,311.50 L1027.13,311.50 L1027.13,276.50 L1031.20,276.50 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#Moutp0"><path d="M1036.49,294.00 L1050.00,294.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#Moutp0"><path d="M1014.10,284.03 L1008.00,284.03 L1008.00,266.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#Moutp0"><path d="M1027.13,284.03 L1014.10,278.33 L1014.10,289.73 L1027.13,284.03 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#Moutn0"><path d="M1027.94,816.23 L1008.00,816.23 L1008.00,798.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#Moutn0"><path d="M1038.52,812.57 L1038.52,839.43 L1034.45,839.43 L1034.45,812.57 L1038.52,812.57 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#Moutn0"><path d="M1031.20,808.50 L1031.20,843.50 L1027.13,843.50 L1027.13,808.50 L1031.20,808.50 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#Moutn0"><path d="M1036.49,826.00 L1050.00,826.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#Moutn0"><path d="M1029.16,835.77 L1008.00,835.77 L1008.00,854.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#Moutn0"><path d="M1007.19,835.77 L1020.21,830.07 L1020.21,841.47 L1007.19,835.77 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#Rfbp"><path d="M616.00,518.00 L600.21,518.00 L596.95,525.52 L593.70,511.55 L589.63,525.52 L585.56,511.02 L581.49,525.52 L577.42,511.55 L575.79,518.00 L560.00,518.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#C4"><path d="M653.47,1248.73 L653.47,1271.27" fill="none" stroke="#1d1d1f" stroke-width="3.36"/></g>
+<g data-id="#C4"><path d="M662.53,1248.73 L662.53,1271.27" fill="none" stroke="#1d1d1f" stroke-width="3.36"/></g>
+<g data-id="#C4"><path d="M653.47,1260.00 L630.00,1260.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#C4"><path d="M662.53,1260.00 L686.00,1260.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#Rz4"><path d="M840.00,1260.00 L855.79,1260.00 L859.05,1252.48 L862.30,1266.45 L866.37,1252.48 L870.44,1266.98 L874.51,1252.48 L878.58,1266.45 L880.21,1260.00 L896.00,1260.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M58"><path d="M1534.06,135.77 L1554.00,135.77 L1554.00,154.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M58"><path d="M1523.48,112.57 L1523.48,139.43 L1527.55,139.43 L1527.55,112.57 L1523.48,112.57 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M58"><path d="M1530.80,108.50 L1530.80,143.50 L1534.87,143.50 L1534.87,108.50 L1530.80,108.50 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M58"><path d="M1525.51,126.00 L1512.00,126.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M58"><path d="M1547.90,116.03 L1554.00,116.03 L1554.00,98.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M58"><path d="M1534.87,116.03 L1547.90,110.33 L1547.90,121.73 L1534.87,116.03 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M41"><path d="M1450.06,471.77 L1470.00,471.77 L1470.00,490.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M41"><path d="M1450.06,452.23 L1470.00,452.23 L1470.00,434.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M41"><path d="M1439.48,448.57 L1439.48,475.43 L1443.55,475.43 L1443.55,448.57 L1439.48,448.57 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M41"><path d="M1446.80,444.50 L1446.80,479.50 L1450.87,479.50 L1450.87,444.50 L1446.80,444.50 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M41"><path d="M1441.51,462.00 L1428.00,462.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M41"><path d="M1448.84,462.00 L1461.05,462.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M41"><path d="M1470.00,462.00 L1461.05,457.12 L1461.05,466.88 L1470.00,462.00 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M40"><path d="M1643.94,592.23 L1624.00,592.23 L1624.00,574.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M40"><path d="M1654.52,588.57 L1654.52,615.43 L1650.45,615.43 L1650.45,588.57 L1654.52,588.57 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M40"><path d="M1647.20,584.50 L1647.20,619.50 L1643.13,619.50 L1643.13,584.50 L1647.20,584.50 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M40"><path d="M1652.49,602.00 L1666.00,602.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M40"><path d="M1645.16,611.77 L1624.00,611.77 L1624.00,630.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M40"><path d="M1623.19,611.77 L1636.21,606.07 L1636.21,617.47 L1623.19,611.77 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M57"><path d="M1534.06,984.23 L1554.00,984.23 L1554.00,966.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M57"><path d="M1523.48,980.57 L1523.48,1007.43 L1527.55,1007.43 L1527.55,980.57 L1523.48,980.57 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M57"><path d="M1530.80,976.50 L1530.80,1011.50 L1534.87,1011.50 L1534.87,976.50 L1530.80,976.50 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M57"><path d="M1525.51,994.00 L1512.00,994.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M57"><path d="M1532.84,1003.77 L1554.00,1003.77 L1554.00,1022.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M57"><path d="M1554.81,1003.77 L1541.79,998.07 L1541.79,1009.47 L1554.81,1003.77 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M43"><path d="M2010.06,303.77 L2030.00,303.77 L2030.00,322.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M43"><path d="M1999.48,280.57 L1999.48,307.43 L2003.55,307.43 L2003.55,280.57 L1999.48,280.57 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M43"><path d="M2006.80,276.50 L2006.80,311.50 L2010.87,311.50 L2010.87,276.50 L2006.80,276.50 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M43"><path d="M2001.51,294.00 L1988.00,294.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M43"><path d="M2023.90,284.03 L2030.00,284.03 L2030.00,266.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M43"><path d="M2010.87,284.03 L2023.90,278.33 L2023.90,289.73 L2010.87,284.03 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M42"><path d="M2010.06,816.23 L2030.00,816.23 L2030.00,798.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M42"><path d="M1999.48,812.57 L1999.48,839.43 L2003.55,839.43 L2003.55,812.57 L1999.48,812.57 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M42"><path d="M2006.80,808.50 L2006.80,843.50 L2010.87,843.50 L2010.87,808.50 L2006.80,808.50 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M42"><path d="M2001.51,826.00 L1988.00,826.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M42"><path d="M2008.84,835.77 L2030.00,835.77 L2030.00,854.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M42"><path d="M2030.81,835.77 L2017.79,830.07 L2017.79,841.47 L2030.81,835.77 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#C2"><path d="M1787.47,380.73 L1787.47,403.27" fill="none" stroke="#1d1d1f" stroke-width="3.36"/></g>
+<g data-id="#C2"><path d="M1796.53,380.73 L1796.53,403.27" fill="none" stroke="#1d1d1f" stroke-width="3.36"/></g>
+<g data-id="#C2"><path d="M1787.47,392.00 L1764.00,392.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#C2"><path d="M1796.53,392.00 L1820.00,392.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#Rz2"><path d="M1890.00,392.00 L1905.79,392.00 L1909.05,384.48 L1912.30,398.45 L1916.37,384.48 L1920.44,398.98 L1924.51,384.48 L1928.58,398.45 L1930.21,392.00 L1946.00,392.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#C3"><path d="M1787.47,716.73 L1787.47,739.27" fill="none" stroke="#1d1d1f" stroke-width="3.36"/></g>
+<g data-id="#C3"><path d="M1796.53,716.73 L1796.53,739.27" fill="none" stroke="#1d1d1f" stroke-width="3.36"/></g>
+<g data-id="#C3"><path d="M1787.47,728.00 L1764.00,728.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#C3"><path d="M1796.53,728.00 L1820.00,728.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#Rz3"><path d="M1890.00,728.00 L1905.79,728.00 L1909.05,720.48 L1912.30,734.45 L1916.37,720.48 L1920.44,734.98 L1924.51,720.48 L1928.58,734.45 L1930.21,728.00 L1946.00,728.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#Moutp1"><path d="M2259.94,303.77 L2240.00,303.77 L2240.00,322.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#Moutp1"><path d="M2270.52,280.57 L2270.52,307.43 L2266.45,307.43 L2266.45,280.57 L2270.52,280.57 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#Moutp1"><path d="M2263.20,276.50 L2263.20,311.50 L2259.13,311.50 L2259.13,276.50 L2263.20,276.50 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#Moutp1"><path d="M2268.49,294.00 L2282.00,294.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#Moutp1"><path d="M2246.10,284.03 L2240.00,284.03 L2240.00,266.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#Moutp1"><path d="M2259.13,284.03 L2246.10,278.33 L2246.10,289.73 L2259.13,284.03 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#Moutn1"><path d="M2259.94,816.23 L2240.00,816.23 L2240.00,798.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#Moutn1"><path d="M2270.52,812.57 L2270.52,839.43 L2266.45,839.43 L2266.45,812.57 L2270.52,812.57 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#Moutn1"><path d="M2263.20,808.50 L2263.20,843.50 L2259.13,843.50 L2259.13,808.50 L2263.20,808.50 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#Moutn1"><path d="M2268.49,826.00 L2282.00,826.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#Moutn1"><path d="M2261.16,835.77 L2240.00,835.77 L2240.00,854.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#Moutn1"><path d="M2239.19,835.77 L2252.21,830.07 L2252.21,841.47 L2239.19,835.77 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#Rfbn"><path d="M1848.00,518.00 L1832.21,518.00 L1828.95,525.52 L1825.70,511.55 L1821.63,525.52 L1817.56,511.02 L1813.49,525.52 L1809.42,511.55 L1807.79,518.00 L1792.00,518.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#C5"><path d="M1885.47,1248.73 L1885.47,1271.27" fill="none" stroke="#1d1d1f" stroke-width="3.36"/></g>
+<g data-id="#C5"><path d="M1894.53,1248.73 L1894.53,1271.27" fill="none" stroke="#1d1d1f" stroke-width="3.36"/></g>
+<g data-id="#C5"><path d="M1885.47,1260.00 L1862.00,1260.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#C5"><path d="M1894.53,1260.00 L1918.00,1260.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#Rz5"><path d="M2072.00,1260.00 L2087.79,1260.00 L2091.05,1252.48 L2094.30,1266.45 L2098.37,1252.48 L2102.44,1266.98 L2106.51,1252.48 L2110.58,1266.45 L2112.21,1260.00 L2128.00,1260.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M48"><path d="M120.06,1717.77 L140.00,1717.77 L140.00,1736.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M48"><path d="M109.48,1694.57 L109.48,1721.43 L113.55,1721.43 L113.55,1694.57 L109.48,1694.57 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M48"><path d="M116.80,1690.50 L116.80,1725.50 L120.87,1725.50 L120.87,1690.50 L116.80,1690.50 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M48"><path d="M111.51,1708.00 L98.00,1708.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M48"><path d="M133.90,1698.03 L140.00,1698.03 L140.00,1680.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M48"><path d="M120.87,1698.03 L133.90,1692.33 L133.90,1703.73 L120.87,1698.03 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M3"><path d="M159.94,2048.23 L140.00,2048.23 L140.00,2030.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M3"><path d="M170.52,2044.57 L170.52,2071.43 L166.45,2071.43 L166.45,2044.57 L170.52,2044.57 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M3"><path d="M163.20,2040.50 L163.20,2075.50 L159.13,2075.50 L159.13,2040.50 L163.20,2040.50 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M3"><path d="M168.49,2058.00 L182.00,2058.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M3"><path d="M161.16,2067.77 L140.00,2067.77 L140.00,2086.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M3"><path d="M139.19,2067.77 L152.21,2062.07 L152.21,2073.47 L139.19,2067.77 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M15"><path d="M159.94,2328.23 L140.00,2328.23 L140.00,2310.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M15"><path d="M170.52,2324.57 L170.52,2351.43 L166.45,2351.43 L166.45,2324.57 L170.52,2324.57 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M15"><path d="M163.20,2320.50 L163.20,2355.50 L159.13,2355.50 L159.13,2320.50 L163.20,2320.50 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M15"><path d="M168.49,2338.00 L182.00,2338.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M15"><path d="M161.16,2347.77 L140.00,2347.77 L140.00,2366.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M15"><path d="M139.19,2347.77 L152.21,2342.07 L152.21,2353.47 L139.19,2347.77 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M0"><path d="M526.06,1815.77 L546.00,1815.77 L546.00,1834.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M0"><path d="M515.48,1792.57 L515.48,1819.43 L519.55,1819.43 L519.55,1792.57 L515.48,1792.57 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M0"><path d="M522.80,1788.50 L522.80,1823.50 L526.87,1823.50 L526.87,1788.50 L522.80,1788.50 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M0"><path d="M517.51,1806.00 L504.00,1806.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M0"><path d="M539.90,1796.03 L546.00,1796.03 L546.00,1778.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M0"><path d="M526.87,1796.03 L539.90,1790.33 L539.90,1801.73 L526.87,1796.03 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M2"><path d="M526.06,2123.77 L546.00,2123.77 L546.00,2142.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M2"><path d="M526.06,2104.23 L546.00,2104.23 L546.00,2086.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M2"><path d="M515.48,2100.57 L515.48,2127.43 L519.55,2127.43 L519.55,2100.57 L515.48,2100.57 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M2"><path d="M522.80,2096.50 L522.80,2131.50 L526.87,2131.50 L526.87,2096.50 L522.80,2096.50 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M2"><path d="M517.51,2114.00 L504.00,2114.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M2"><path d="M524.84,2114.00 L537.05,2114.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M2"><path d="M546.00,2114.00 L537.05,2109.12 L537.05,2118.88 L546.00,2114.00 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M49"><path d="M526.06,2482.23 L546.00,2482.23 L546.00,2464.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M49"><path d="M515.48,2478.57 L515.48,2505.43 L519.55,2505.43 L519.55,2478.57 L515.48,2478.57 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M49"><path d="M522.80,2474.50 L522.80,2509.50 L526.87,2509.50 L526.87,2474.50 L522.80,2474.50 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M49"><path d="M517.51,2492.00 L504.00,2492.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M49"><path d="M524.84,2501.77 L546.00,2501.77 L546.00,2520.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M49"><path d="M546.81,2501.77 L533.79,2496.07 L533.79,2507.47 L546.81,2501.77 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#R0"><path d="M994.00,1904.00 L994.00,1919.79 L1001.52,1923.05 L987.55,1926.30 L1001.52,1930.37 L987.02,1934.44 L1001.52,1938.51 L987.55,1942.58 L994.00,1944.21 L994.00,1960.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#R1"><path d="M994.00,2324.00 L994.00,2339.79 L1001.52,2343.05 L987.55,2346.30 L1001.52,2350.37 L987.02,2354.44 L1001.52,2358.51 L987.55,2362.58 L994.00,2364.21 L994.00,2380.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#Cf0"><path d="M1215.27,1927.47 L1192.73,1927.47" fill="none" stroke="#1d1d1f" stroke-width="3.36"/></g>
+<g data-id="#Cf0"><path d="M1215.27,1936.53 L1192.73,1936.53" fill="none" stroke="#1d1d1f" stroke-width="3.36"/></g>
+<g data-id="#Cf0"><path d="M1204.00,1927.47 L1204.00,1904.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#Cf0"><path d="M1204.00,1936.53 L1204.00,1960.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#Cf1"><path d="M1192.73,2356.53 L1215.27,2356.53" fill="none" stroke="#1d1d1f" stroke-width="3.36"/></g>
+<g data-id="#Cf1"><path d="M1192.73,2347.47 L1215.27,2347.47" fill="none" stroke="#1d1d1f" stroke-width="3.36"/></g>
+<g data-id="#Cf1"><path d="M1204.00,2356.53 L1204.00,2380.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#Cf1"><path d="M1204.00,2347.47 L1204.00,2324.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M62"><path d="M1671.94,1745.77 L1652.00,1745.77 L1652.00,1764.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M62"><path d="M1682.52,1722.57 L1682.52,1749.43 L1678.45,1749.43 L1678.45,1722.57 L1682.52,1722.57 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M62"><path d="M1675.20,1718.50 L1675.20,1753.50 L1671.13,1753.50 L1671.13,1718.50 L1675.20,1718.50 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M62"><path d="M1680.49,1736.00 L1694.00,1736.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M62"><path d="M1658.10,1726.03 L1652.00,1726.03 L1652.00,1708.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M62"><path d="M1671.13,1726.03 L1658.10,1720.33 L1658.10,1731.73 L1671.13,1726.03 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M63"><path d="M2024.06,1745.77 L2044.00,1745.77 L2044.00,1764.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M63"><path d="M2013.48,1722.57 L2013.48,1749.43 L2017.55,1749.43 L2017.55,1722.57 L2013.48,1722.57 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M63"><path d="M2020.80,1718.50 L2020.80,1753.50 L2024.87,1753.50 L2024.87,1718.50 L2020.80,1718.50 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M63"><path d="M2015.51,1736.00 L2002.00,1736.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M63"><path d="M2037.90,1726.03 L2044.00,1726.03 L2044.00,1708.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M63"><path d="M2024.87,1726.03 L2037.90,1720.33 L2037.90,1731.73 L2024.87,1726.03 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M45"><path d="M1632.06,2104.23 L1652.00,2104.23 L1652.00,2086.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M45"><path d="M1621.48,2100.57 L1621.48,2127.43 L1625.55,2127.43 L1625.55,2100.57 L1621.48,2100.57 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M45"><path d="M1628.80,2096.50 L1628.80,2131.50 L1632.87,2131.50 L1632.87,2096.50 L1628.80,2096.50 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M45"><path d="M1623.51,2114.00 L1610.00,2114.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M45"><path d="M1630.84,2123.77 L1652.00,2123.77 L1652.00,2142.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M45"><path d="M1652.81,2123.77 L1639.79,2118.07 L1639.79,2129.47 L1652.81,2123.77 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M46"><path d="M2063.94,2104.23 L2044.00,2104.23 L2044.00,2086.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M46"><path d="M2074.52,2100.57 L2074.52,2127.43 L2070.45,2127.43 L2070.45,2100.57 L2074.52,2100.57 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M46"><path d="M2067.20,2096.50 L2067.20,2131.50 L2063.13,2131.50 L2063.13,2096.50 L2067.20,2096.50 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M46"><path d="M2072.49,2114.00 L2086.00,2114.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M46"><path d="M2065.16,2123.77 L2044.00,2123.77 L2044.00,2142.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M46"><path d="M2043.19,2123.77 L2056.21,2118.07 L2056.21,2129.47 L2043.19,2123.77 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M59"><path d="M1828.06,2468.23 L1848.00,2468.23 L1848.00,2450.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M59"><path d="M1817.48,2464.57 L1817.48,2491.43 L1821.55,2491.43 L1821.55,2464.57 L1817.48,2464.57 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M59"><path d="M1824.80,2460.50 L1824.80,2495.50 L1828.87,2495.50 L1828.87,2460.50 L1824.80,2460.50 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M59"><path d="M1819.51,2478.00 L1806.00,2478.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M59"><path d="M1826.84,2487.77 L1848.00,2487.77 L1848.00,2506.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#M59"><path d="M1848.81,2487.77 L1835.79,2482.07 L1835.79,2493.47 L1848.81,2487.77 Z" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#Cservo"><path d="M2293.27,2319.47 L2270.73,2319.47" fill="none" stroke="#1d1d1f" stroke-width="3.36"/></g>
+<g data-id="#Cservo"><path d="M2293.27,2328.53 L2270.73,2328.53" fill="none" stroke="#1d1d1f" stroke-width="3.36"/></g>
+<g data-id="#Cservo"><path d="M2282.00,2319.47 L2282.00,2296.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#Cservo"><path d="M2282.00,2328.53 L2282.00,2352.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#Coc0"><path d="M2454.53,1845.27 L2454.53,1822.73" fill="none" stroke="#1d1d1f" stroke-width="3.36"/></g>
+<g data-id="#Coc0"><path d="M2445.47,1845.27 L2445.47,1822.73" fill="none" stroke="#1d1d1f" stroke-width="3.36"/></g>
+<g data-id="#Coc0"><path d="M2454.53,1834.00 L2478.00,1834.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#Coc0"><path d="M2445.47,1834.00 L2422.00,1834.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#Coc1"><path d="M2454.53,2041.27 L2454.53,2018.73" fill="none" stroke="#1d1d1f" stroke-width="3.36"/></g>
+<g data-id="#Coc1"><path d="M2445.47,2041.27 L2445.47,2018.73" fill="none" stroke="#1d1d1f" stroke-width="3.36"/></g>
+<g data-id="#Coc1"><path d="M2454.53,2030.00 L2478.00,2030.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="#Coc1"><path d="M2445.47,2030.00 L2422.00,2030.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="238.00" cy="413.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="322.00" cy="294.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="392.00" cy="294.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="462.00" cy="294.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="504.00" cy="294.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="322.00" cy="826.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="392.00" cy="826.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="504.00" cy="826.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="798.00" cy="392.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="798.00" cy="518.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="798.00" cy="560.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="798.00" cy="728.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="1008.00" cy="560.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="1470.00" cy="413.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="1554.00" cy="294.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="1624.00" cy="294.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="1694.00" cy="294.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="1736.00" cy="294.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="1554.00" cy="826.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="1624.00" cy="826.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="1736.00" cy="826.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="2030.00" cy="392.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="2030.00" cy="518.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="2030.00" cy="560.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="2030.00" cy="728.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="2240.00" cy="560.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="798.00" cy="-0.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="1008.00" cy="-0.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="1554.00" cy="-0.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="2030.00" cy="-0.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="798.00" cy="1120.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="1008.00" cy="1120.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="1554.00" cy="1120.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="2030.00" cy="1120.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="140.00" cy="2002.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="140.00" cy="2282.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="546.00" cy="1862.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="546.00" cy="2065.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="546.00" cy="2170.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="994.00" cy="2114.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="1204.00" cy="2114.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="1652.00" cy="1792.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="1715.00" cy="1736.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="2044.00" cy="1932.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="2282.00" cy="1932.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="2282.00" cy="2030.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="a usage of $JUNCTION"><circle cx="1848.00" cy="2310.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
+<g data-id="#M54::name"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="329.00" y="111.30" font-size="14.00" font-weight="bold" textLength="28.46" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">M54</text></g></g>
+<g data-id="#M33::name"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="245.00" y="447.30" font-size="14.00" font-weight="bold" textLength="28.46" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">M33</text></g></g>
+<g data-id="#M34::name"><g transform="matrix(1.000000000 0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="356.54" y="587.30" font-size="14.00" font-weight="bold" textLength="28.46" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">M34</text></g></g>
+<g data-id="#M55::name"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="329.00" y="979.30" font-size="14.00" font-weight="bold" textLength="28.46" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">M55</text></g></g>
+<g data-id="#M44::name"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="805.00" y="279.30" font-size="14.00" font-weight="bold" textLength="28.46" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">M44</text></g></g>
+<g data-id="#M36::name"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="805.00" y="811.30" font-size="14.00" font-weight="bold" textLength="28.46" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">M36</text></g></g>
+<g data-id="#C0::name"><g transform="matrix(0.000000000 -1.000000000 1.000000000 0.000000000 181.300000000 931.700000000)"><text x="556.50" y="375.20" font-size="14.00" font-weight="bold" textLength="17.44" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">C0</text></g></g>
+<g data-id="#C0::value"><g transform="matrix(0.000000000 -1.000000000 1.000000000 0.000000000 201.600000000 952.000000000)"><text x="576.80" y="375.20" font-size="14.00" font-weight="bold" textLength="42.80" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">26.95f</text></g></g>
+<g data-id="#Rz0::name"><g transform="matrix(0.000000000 -1.000000000 1.000000000 0.000000000 303.800000000 1061.200000000)"><text x="682.50" y="378.70" font-size="14.00" font-weight="bold" textLength="24.96" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">Rz0</text></g></g>
+<g data-id="#Rz0::value"><g transform="matrix(0.000000000 -1.000000000 1.000000000 0.000000000 324.100000000 1081.500000000)"><text x="702.80" y="378.70" font-size="14.00" font-weight="bold" textLength="38.93" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">12.5K</text></g></g>
+<g data-id="#C1::name"><g transform="matrix(0.000000000 -1.000000000 1.000000000 0.000000000 -154.700000000 1267.700000000)"><text x="556.50" y="711.20" font-size="14.00" font-weight="bold" textLength="17.44" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">C1</text></g></g>
+<g data-id="#C1::value"><g transform="matrix(0.000000000 -1.000000000 1.000000000 0.000000000 -134.400000000 1288.000000000)"><text x="576.80" y="711.20" font-size="14.00" font-weight="bold" textLength="42.80" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">50.05f</text></g></g>
+<g data-id="#Rz1::name"><g transform="matrix(0.000000000 -1.000000000 1.000000000 0.000000000 -32.200000000 1397.200000000)"><text x="682.50" y="714.70" font-size="14.00" font-weight="bold" textLength="24.96" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">Rz1</text></g></g>
+<g data-id="#Rz1::value"><g transform="matrix(0.000000000 -1.000000000 1.000000000 0.000000000 -11.900000000 1417.500000000)"><text x="702.80" y="714.70" font-size="14.00" font-weight="bold" textLength="38.93" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">12.5K</text></g></g>
+<g data-id="#Moutp0::name"><g transform="matrix(1.000000000 0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="948.21" y="279.30" font-size="14.00" font-weight="bold" textLength="52.79" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">Moutp0</text></g></g>
+<g data-id="#Moutn0::name"><g transform="matrix(1.000000000 0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="948.25" y="811.30" font-size="14.00" font-weight="bold" textLength="52.75" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">Moutn0</text></g></g>
+<g data-id="#Rfbp::name"><g transform="matrix(-0.000000000 -1.000000000 1.000000000 -0.000000000 39.900000000 1102.500000000)"><text x="538.41" y="543.51" font-size="14.00" font-weight="bold" textLength="32.79" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">Rfbp</text></g></g>
+<g data-id="#Rfbp::value"><g transform="matrix(-0.000000000 -1.000000000 1.000000000 -0.000000000 60.200000000 1122.800000000)"><text x="548.86" y="543.51" font-size="14.00" font-weight="bold" textLength="42.64" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">2400K</text></g></g>
+<g data-id="#C4::name"><g transform="matrix(0.000000000 -1.000000000 1.000000000 0.000000000 -588.700000000 1897.700000000)"><text x="654.50" y="1243.20" font-size="14.00" font-weight="bold" textLength="17.44" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">C4</text></g></g>
+<g data-id="#C4::value"><g transform="matrix(0.000000000 -1.000000000 1.000000000 0.000000000 -568.400000000 1918.000000000)"><text x="674.80" y="1243.20" font-size="14.00" font-weight="bold" textLength="51.06" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">180.18f</text></g></g>
+<g data-id="#Rz4::name"><g transform="matrix(0.000000000 -1.000000000 1.000000000 0.000000000 -382.200000000 2111.200000000)"><text x="864.50" y="1246.70" font-size="14.00" font-weight="bold" textLength="24.96" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">Rz4</text></g></g>
+<g data-id="#Rz4::value"><g transform="matrix(0.000000000 -1.000000000 1.000000000 0.000000000 -361.900000000 2131.500000000)"><text x="884.80" y="1246.70" font-size="14.00" font-weight="bold" textLength="38.93" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">0.84K</text></g></g>
+<g data-id="#M58::name"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="1561.00" y="111.30" font-size="14.00" font-weight="bold" textLength="28.46" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">M58</text></g></g>
+<g data-id="#M41::name"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="1477.00" y="447.30" font-size="14.00" font-weight="bold" textLength="28.46" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">M41</text></g></g>
+<g data-id="#M40::name"><g transform="matrix(1.000000000 0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="1588.54" y="587.30" font-size="14.00" font-weight="bold" textLength="28.46" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">M40</text></g></g>
+<g data-id="#M57::name"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="1561.00" y="979.30" font-size="14.00" font-weight="bold" textLength="28.46" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">M57</text></g></g>
+<g data-id="#M43::name"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="2037.00" y="279.30" font-size="14.00" font-weight="bold" textLength="28.46" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">M43</text></g></g>
+<g data-id="#M42::name"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="2037.00" y="811.30" font-size="14.00" font-weight="bold" textLength="28.46" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">M42</text></g></g>
+<g data-id="#C2::name"><g transform="matrix(0.000000000 -1.000000000 1.000000000 0.000000000 1413.300000000 2163.700000000)"><text x="1788.50" y="375.20" font-size="14.00" font-weight="bold" textLength="17.44" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">C2</text></g></g>
+<g data-id="#C2::value"><g transform="matrix(0.000000000 -1.000000000 1.000000000 0.000000000 1433.600000000 2184.000000000)"><text x="1808.80" y="375.20" font-size="14.00" font-weight="bold" textLength="42.80" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">26.95f</text></g></g>
+<g data-id="#Rz2::name"><g transform="matrix(0.000000000 -1.000000000 1.000000000 0.000000000 1535.800000000 2293.200000000)"><text x="1914.50" y="378.70" font-size="14.00" font-weight="bold" textLength="24.96" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">Rz2</text></g></g>
+<g data-id="#Rz2::value"><g transform="matrix(0.000000000 -1.000000000 1.000000000 0.000000000 1556.100000000 2313.500000000)"><text x="1934.80" y="378.70" font-size="14.00" font-weight="bold" textLength="38.93" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">12.5K</text></g></g>
+<g data-id="#C3::name"><g transform="matrix(0.000000000 -1.000000000 1.000000000 0.000000000 1077.300000000 2499.700000000)"><text x="1788.50" y="711.20" font-size="14.00" font-weight="bold" textLength="17.44" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">C3</text></g></g>
+<g data-id="#C3::value"><g transform="matrix(0.000000000 -1.000000000 1.000000000 0.000000000 1097.600000000 2520.000000000)"><text x="1808.80" y="711.20" font-size="14.00" font-weight="bold" textLength="42.80" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">50.05f</text></g></g>
+<g data-id="#Rz3::name"><g transform="matrix(0.000000000 -1.000000000 1.000000000 0.000000000 1199.800000000 2629.200000000)"><text x="1914.50" y="714.70" font-size="14.00" font-weight="bold" textLength="24.96" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">Rz3</text></g></g>
+<g data-id="#Rz3::value"><g transform="matrix(0.000000000 -1.000000000 1.000000000 0.000000000 1220.100000000 2649.500000000)"><text x="1934.80" y="714.70" font-size="14.00" font-weight="bold" textLength="38.93" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">12.5K</text></g></g>
+<g data-id="#Moutp1::name"><g transform="matrix(1.000000000 0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="2180.21" y="279.30" font-size="14.00" font-weight="bold" textLength="52.79" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">Moutp1</text></g></g>
+<g data-id="#Moutn1::name"><g transform="matrix(1.000000000 0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="2180.25" y="811.30" font-size="14.00" font-weight="bold" textLength="52.75" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">Moutn1</text></g></g>
+<g data-id="#Rfbn::name"><g transform="matrix(-0.000000000 -1.000000000 1.000000000 -0.000000000 1271.900000000 2334.500000000)"><text x="1770.45" y="543.51" font-size="14.00" font-weight="bold" textLength="32.75" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">Rfbn</text></g></g>
+<g data-id="#Rfbn::value"><g transform="matrix(-0.000000000 -1.000000000 1.000000000 -0.000000000 1292.200000000 2354.800000000)"><text x="1780.86" y="543.51" font-size="14.00" font-weight="bold" textLength="42.64" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">2400K</text></g></g>
+<g data-id="#C5::name"><g transform="matrix(0.000000000 -1.000000000 1.000000000 0.000000000 643.300000000 3129.700000000)"><text x="1886.50" y="1243.20" font-size="14.00" font-weight="bold" textLength="17.44" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">C5</text></g></g>
+<g data-id="#C5::value"><g transform="matrix(0.000000000 -1.000000000 1.000000000 0.000000000 663.600000000 3150.000000000)"><text x="1906.80" y="1243.20" font-size="14.00" font-weight="bold" textLength="51.06" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">180.18f</text></g></g>
+<g data-id="#Rz5::name"><g transform="matrix(0.000000000 -1.000000000 1.000000000 0.000000000 849.800000000 3343.200000000)"><text x="2096.50" y="1246.70" font-size="14.00" font-weight="bold" textLength="24.96" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">Rz5</text></g></g>
+<g data-id="#Rz5::value"><g transform="matrix(0.000000000 -1.000000000 1.000000000 0.000000000 870.100000000 3363.500000000)"><text x="2116.80" y="1246.70" font-size="14.00" font-weight="bold" textLength="38.93" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">0.84K</text></g></g>
+<g data-id="#M48::name"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="147.00" y="1693.30" font-size="14.00" font-weight="bold" textLength="28.46" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">M48</text></g></g>
+<g data-id="#M3::name"><g transform="matrix(1.000000000 0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="112.80" y="2043.30" font-size="14.00" font-weight="bold" textLength="20.20" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">M3</text></g></g>
+<g data-id="#M15::name"><g transform="matrix(1.000000000 0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="104.54" y="2323.30" font-size="14.00" font-weight="bold" textLength="28.46" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">M15</text></g></g>
+<g data-id="#M0::name"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="553.00" y="1791.30" font-size="14.00" font-weight="bold" textLength="20.20" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">M0</text></g></g>
+<g data-id="#M2::name"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="553.00" y="2099.30" font-size="14.00" font-weight="bold" textLength="20.20" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">M2</text></g></g>
+<g data-id="#M49::name"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="553.00" y="2477.30" font-size="14.00" font-weight="bold" textLength="28.46" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">M49</text></g></g>
+<g data-id="#R0::name"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="1007.30" y="1928.50" font-size="14.00" font-weight="bold" textLength="17.81" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">R0</text></g></g>
+<g data-id="#R0::value"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="1007.30" y="1948.80" font-size="14.00" font-weight="bold" textLength="34.38" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">120K</text></g></g>
+<g data-id="#R1::name"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="1007.30" y="2348.50" font-size="14.00" font-weight="bold" textLength="17.81" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">R1</text></g></g>
+<g data-id="#R1::value"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="1007.30" y="2368.80" font-size="14.00" font-weight="bold" textLength="34.38" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">120K</text></g></g>
+<g data-id="#Cf0::name"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="1220.80" y="1928.50" font-size="14.00" font-weight="bold" textLength="22.65" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">Cf0</text></g></g>
+<g data-id="#Cf0::value"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="1220.80" y="1948.80" font-size="14.00" font-weight="bold" textLength="38.35" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">0.08p</text></g></g>
+<g data-id="#Cf1::name"><g transform="matrix(1.000000000 0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="1164.55" y="2347.41" font-size="14.00" font-weight="bold" textLength="22.65" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">Cf1</text></g></g>
+<g data-id="#Cf1::value"><g transform="matrix(1.000000000 0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="1148.85" y="2367.71" font-size="14.00" font-weight="bold" textLength="38.35" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">0.08p</text></g></g>
+<g data-id="#M62::name"><g transform="matrix(1.000000000 0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="1616.54" y="1721.30" font-size="14.00" font-weight="bold" textLength="28.46" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">M62</text></g></g>
+<g data-id="#M63::name"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="2051.00" y="1721.30" font-size="14.00" font-weight="bold" textLength="28.46" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">M63</text></g></g>
+<g data-id="#M45::name"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="1659.00" y="2099.30" font-size="14.00" font-weight="bold" textLength="28.46" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">M45</text></g></g>
+<g data-id="#M46::name"><g transform="matrix(1.000000000 0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="2008.54" y="2099.30" font-size="14.00" font-weight="bold" textLength="28.46" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">M46</text></g></g>
+<g data-id="#M59::name"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="1855.00" y="2463.30" font-size="14.00" font-weight="bold" textLength="28.46" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">M59</text></g></g>
+<g data-id="#Cservo::name"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="2298.80" y="2320.50" font-size="14.00" font-weight="bold" textLength="47.18" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">Cservo</text></g></g>
+<g data-id="#Cservo::value"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="2298.80" y="2340.80" font-size="14.00" font-weight="bold" textLength="25.54" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">95p</text></g></g>
+<g data-id="#Coc0::name"><g transform="matrix(-0.000000000 -1.000000000 1.000000000 -0.000000000 582.400000000 4284.000000000)"><text x="2399.61" y="1863.01" font-size="14.00" font-weight="bold" textLength="33.59" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">Coc0</text></g></g>
+<g data-id="#Coc0::value"><g transform="matrix(-0.000000000 -1.000000000 1.000000000 -0.000000000 602.700000000 4304.300000000)"><text x="2415.15" y="1863.01" font-size="14.00" font-weight="bold" textLength="38.35" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">0.15p</text></g></g>
+<g data-id="#Coc1::name"><g transform="matrix(-0.000000000 -1.000000000 1.000000000 -0.000000000 386.400000000 4480.000000000)"><text x="2399.61" y="2059.01" font-size="14.00" font-weight="bold" textLength="33.59" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">Coc1</text></g></g>
+<g data-id="#Coc1::value"><g transform="matrix(-0.000000000 -1.000000000 1.000000000 -0.000000000 406.700000000 4500.300000000)"><text x="2415.15" y="2059.01" font-size="14.00" font-weight="bold" textLength="38.35" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">0.15p</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="70.00" y="-98.00" font-size="30.80" font-weight="bold" textLength="683.24" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">Class-AB output  |  VON1 to VOP, VOP1 to VON</text></g></g>
+<g data-id="a wire"><path d="M238.00,294.00 L238.00,413.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M238.00,294.00 L322.00,294.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M238.00,413.00 L238.00,434.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M238.00,413.00 L289.80,413.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M238.00,462.00 L289.80,462.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M289.80,413.00 L289.80,462.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M322.00,154.00 L322.00,224.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M322.00,224.00 L322.00,294.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M322.00,294.00 L392.00,294.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M392.00,294.00 L392.00,574.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M392.00,294.00 L462.00,294.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M462.00,294.00 L462.00,518.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M462.00,294.00 L504.00,294.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M462.00,518.00 L560.00,518.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M504.00,294.00 L504.00,392.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M504.00,294.00 L756.00,294.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M504.00,392.00 L532.00,392.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M238.00,490.00 L238.00,826.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M238.00,826.00 L322.00,826.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M322.00,826.00 L322.00,896.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M322.00,826.00 L392.00,826.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M322.00,896.00 L322.00,966.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M392.00,630.00 L392.00,826.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M392.00,826.00 L504.00,826.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M504.00,728.00 L504.00,826.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M504.00,728.00 L532.00,728.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M504.00,826.00 L756.00,826.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M616.00,518.00 L798.00,518.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M714.00,392.00 L798.00,392.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M714.00,728.00 L798.00,728.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M798.00,322.00 L798.00,392.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M798.00,392.00 L798.00,518.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M798.00,518.00 L798.00,546.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M798.00,546.00 L798.00,560.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M798.00,560.00 L798.00,728.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M798.00,560.00 L1008.00,560.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M798.00,728.00 L798.00,798.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M896.00,1260.00 L921.20,1260.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1008.00,322.00 L1008.00,560.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1008.00,560.00 L1008.00,798.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M588.00,392.00 L658.00,392.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M588.00,728.00 L658.00,728.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M254.80,126.00 L280.00,126.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1486.80,126.00 L1512.00,126.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M170.80,462.00 L196.00,462.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1402.80,462.00 L1428.00,462.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M434.00,602.00 L459.20,602.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1666.00,602.00 L1691.20,602.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M254.80,994.00 L280.00,994.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1486.80,994.00 L1512.00,994.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1050.00,294.00 L1075.20,294.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1050.00,826.00 L1075.20,826.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M2282.00,294.00 L2307.20,294.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M2282.00,826.00 L2307.20,826.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M604.80,1260.00 L630.00,1260.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M686.00,1260.00 L840.00,1260.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1470.00,294.00 L1470.00,413.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1470.00,294.00 L1554.00,294.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1470.00,413.00 L1470.00,434.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1470.00,413.00 L1521.80,413.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1470.00,462.00 L1521.80,462.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1521.80,413.00 L1521.80,462.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1554.00,154.00 L1554.00,224.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1554.00,224.00 L1554.00,294.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1554.00,294.00 L1624.00,294.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1624.00,294.00 L1624.00,574.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1624.00,294.00 L1694.00,294.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1694.00,294.00 L1694.00,518.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1694.00,294.00 L1736.00,294.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1694.00,518.00 L1792.00,518.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1736.00,294.00 L1736.00,392.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1736.00,294.00 L1988.00,294.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1736.00,392.00 L1764.00,392.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1470.00,490.00 L1470.00,826.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1470.00,826.00 L1554.00,826.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1554.00,826.00 L1554.00,896.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1554.00,826.00 L1624.00,826.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1554.00,896.00 L1554.00,966.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1624.00,630.00 L1624.00,826.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1624.00,826.00 L1736.00,826.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1736.00,728.00 L1736.00,826.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1736.00,728.00 L1764.00,728.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1736.00,826.00 L1988.00,826.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1848.00,518.00 L2030.00,518.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1946.00,392.00 L2030.00,392.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1946.00,728.00 L2030.00,728.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M2030.00,322.00 L2030.00,392.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M2030.00,392.00 L2030.00,518.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M2030.00,518.00 L2030.00,546.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M2030.00,546.00 L2030.00,560.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M2030.00,560.00 L2030.00,728.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M2030.00,560.00 L2240.00,560.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M2030.00,728.00 L2030.00,798.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M2128.00,1260.00 L2153.20,1260.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M2240.00,322.00 L2240.00,560.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M2240.00,560.00 L2240.00,798.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1820.00,392.00 L1890.00,392.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1820.00,728.00 L1890.00,728.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1836.80,1260.00 L1862.00,1260.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1918.00,1260.00 L2072.00,1260.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M322.00,-0.00 L322.00,98.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M322.00,-0.00 L798.00,-0.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M798.00,-0.00 L798.00,266.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M798.00,-0.00 L1008.00,-0.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1008.00,-0.00 L1008.00,266.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1008.00,-0.00 L1281.00,-0.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1281.00,-0.00 L1554.00,-0.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1554.00,-0.00 L1554.00,98.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1554.00,-0.00 L2030.00,-0.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M2030.00,-0.00 L2030.00,266.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M2030.00,-0.00 L2240.00,-0.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M2240.00,-0.00 L2240.00,266.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M322.00,1022.00 L322.00,1120.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M322.00,1120.00 L798.00,1120.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M798.00,854.00 L798.00,1120.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M798.00,1120.00 L1008.00,1120.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1008.00,854.00 L1008.00,1120.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1008.00,1120.00 L1281.00,1120.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1281.00,1120.00 L1554.00,1120.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1554.00,1022.00 L1554.00,1120.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1554.00,1120.00 L2030.00,1120.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M2030.00,854.00 L2030.00,1120.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M2030.00,1120.00 L2240.00,1120.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M2240.00,854.00 L2240.00,1120.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="333.20" y="214.90" font-size="14.70" font-weight="bold" textLength="40.10" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VON1</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="333.20" y="886.90" font-size="14.70" font-weight="bold" textLength="41.50" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">net17</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="809.20" y="536.90" font-size="14.70" font-weight="bold" textLength="30.22" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VOP</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="213.71" y="129.50" font-size="14.70" font-weight="bold" textLength="37.59" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VBP1</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="116.07" y="465.50" font-size="14.70" font-weight="bold" textLength="51.23" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VBIAS1</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="462.70" y="605.50" font-size="14.70" font-weight="bold" textLength="51.23" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VBIAS2</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="212.51" y="997.50" font-size="14.70" font-weight="bold" textLength="38.79" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VBN1</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="1078.70" y="297.50" font-size="14.70" font-weight="bold" textLength="49.89" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VCMFB</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="1078.70" y="829.50" font-size="14.70" font-weight="bold" textLength="49.89" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VCMFB</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="568.47" y="1263.50" font-size="14.70" font-weight="bold" textLength="32.83" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">net8</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="924.70" y="1263.50" font-size="14.70" font-weight="bold" textLength="30.22" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VOP</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="1565.20" y="214.90" font-size="14.70" font-weight="bold" textLength="38.90" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VOP1</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="1565.20" y="886.90" font-size="14.70" font-weight="bold" textLength="41.50" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">net18</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="2041.20" y="536.90" font-size="14.70" font-weight="bold" textLength="31.43" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VON</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="1445.71" y="129.50" font-size="14.70" font-weight="bold" textLength="37.59" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VBP1</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="1348.07" y="465.50" font-size="14.70" font-weight="bold" textLength="51.23" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VBIAS1</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="1694.70" y="605.50" font-size="14.70" font-weight="bold" textLength="51.23" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VBIAS2</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="1444.51" y="997.50" font-size="14.70" font-weight="bold" textLength="38.79" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VBN1</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="2310.70" y="297.50" font-size="14.70" font-weight="bold" textLength="49.89" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VCMFB</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="2310.70" y="829.50" font-size="14.70" font-weight="bold" textLength="49.89" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VCMFB</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="1800.47" y="1263.50" font-size="14.70" font-weight="bold" textLength="32.83" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">net9</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="2156.70" y="1263.50" font-size="14.70" font-weight="bold" textLength="31.43" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VON</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="1265.95" y="-8.40" font-size="14.70" font-weight="bold" textLength="30.09" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VDD</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="1267.28" y="1111.60" font-size="14.70" font-weight="bold" textLength="27.44" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VSS</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="0.00" y="1456.00" font-size="30.80" font-weight="bold" textLength="275.94" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">Second-stage bias</text></g></g>
+<g data-id="a wire"><path d="M140.00,1582.00 L140.00,1680.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M140.00,1582.00 L343.00,1582.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M343.00,1582.00 L546.00,1582.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M546.00,1582.00 L546.00,1778.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M140.00,2366.00 L140.00,2632.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M140.00,2632.00 L343.00,2632.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M343.00,2632.00 L546.00,2632.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M546.00,2520.00 L546.00,2632.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M140.00,1736.00 L140.00,1862.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M140.00,1862.00 L140.00,2002.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M140.00,2002.00 L140.00,2030.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M140.00,2002.00 L203.00,2002.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M182.00,2058.00 L203.00,2058.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M203.00,2002.00 L203.00,2058.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M140.00,2086.00 L140.00,2282.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M140.00,2282.00 L140.00,2310.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M140.00,2282.00 L203.00,2282.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M182.00,2338.00 L203.00,2338.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M203.00,2282.00 L203.00,2338.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M483.00,1806.00 L483.00,1862.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M483.00,1806.00 L504.00,1806.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M483.00,1862.00 L546.00,1862.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M546.00,1834.00 L546.00,1862.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M546.00,1862.00 L546.00,2065.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M546.00,2065.00 L546.00,2086.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M546.00,2065.00 L597.80,2065.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M546.00,2114.00 L597.80,2114.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M597.80,2065.00 L597.80,2114.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M483.00,2114.00 L483.00,2170.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M483.00,2114.00 L504.00,2114.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M483.00,2170.00 L546.00,2170.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M546.00,2142.00 L546.00,2170.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M546.00,2170.00 L546.00,2310.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M546.00,2310.00 L546.00,2464.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M72.80,1708.00 L98.00,1708.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M478.80,2492.00 L504.00,2492.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="327.95" y="1573.60" font-size="14.70" font-weight="bold" textLength="30.09" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VDD</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="329.28" y="2623.60" font-size="14.70" font-weight="bold" textLength="27.44" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VSS</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="31.71" y="1711.50" font-size="14.70" font-weight="bold" textLength="37.59" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VBP1</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="436.51" y="2495.50" font-size="14.70" font-weight="bold" textLength="38.79" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VBN1</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="151.20" y="1852.90" font-size="14.70" font-weight="bold" textLength="51.23" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VBIAS2</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="557.20" y="2300.90" font-size="14.70" font-weight="bold" textLength="51.23" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VBIAS1</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="896.00" y="1456.00" font-size="30.80" font-weight="bold" textLength="452.02" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">Output CMFB  |  VOC to VCMFB</text></g></g>
+<g data-id="a wire"><path d="M994.00,1960.00 L994.00,2114.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M994.00,2114.00 L994.00,2324.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M994.00,2114.00 L1204.00,2114.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1204.00,1960.00 L1204.00,2114.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1204.00,2114.00 L1204.00,2324.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1204.00,2114.00 L1344.00,2114.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1344.00,2114.00 L1610.00,2114.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M994.00,1806.00 L994.00,1904.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M994.00,1806.00 L1106.00,1806.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1106.00,1806.00 L1204.00,1806.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1204.00,1806.00 L1204.00,1904.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M2478.00,1834.00 L2503.20,1834.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M994.00,2380.00 L994.00,2492.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M994.00,2492.00 L1106.00,2492.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1106.00,2492.00 L1204.00,2492.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1204.00,2380.00 L1204.00,2492.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M2478.00,2030.00 L2503.20,2030.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1652.00,1582.00 L1652.00,1708.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1652.00,1582.00 L1848.00,1582.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1848.00,1582.00 L2044.00,1582.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M2044.00,1582.00 L2044.00,1708.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1652.00,1764.00 L1652.00,1792.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1652.00,1792.00 L1652.00,2086.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1652.00,1792.00 L1715.00,1792.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1694.00,1736.00 L1715.00,1736.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1715.00,1736.00 L1715.00,1792.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1715.00,1736.00 L2002.00,1736.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M2044.00,1764.00 L2044.00,1932.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M2044.00,1932.00 L2044.00,2086.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M2044.00,1932.00 L2086.00,1932.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M2086.00,1932.00 L2282.00,1932.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M2282.00,1834.00 L2282.00,1932.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M2282.00,1834.00 L2422.00,1834.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M2282.00,1932.00 L2282.00,2030.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M2282.00,2030.00 L2282.00,2296.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M2282.00,2030.00 L2422.00,2030.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1652.00,2142.00 L1652.00,2310.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1652.00,2310.00 L1848.00,2310.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1848.00,2310.00 L1848.00,2450.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1848.00,2310.00 L2044.00,2310.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M2044.00,2142.00 L2044.00,2310.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M2086.00,2114.00 L2111.20,2114.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1780.80,2478.00 L1806.00,2478.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1848.00,2506.00 L1848.00,2632.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1848.00,2632.00 L2065.00,2632.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M2065.00,2632.00 L2282.00,2632.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M2282.00,2352.00 L2282.00,2632.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="1117.20" y="1796.90" font-size="14.70" font-weight="bold" textLength="30.22" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VOP</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="1117.20" y="2482.90" font-size="14.70" font-weight="bold" textLength="31.43" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VON</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="1355.20" y="2104.90" font-size="14.70" font-weight="bold" textLength="30.06" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VOC</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="1832.95" y="1573.60" font-size="14.70" font-weight="bold" textLength="30.09" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VDD</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="2114.70" y="2117.50" font-size="14.70" font-weight="bold" textLength="57.73" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VOCREF</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="1738.51" y="2481.50" font-size="14.70" font-weight="bold" textLength="38.79" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VBN1</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="2097.20" y="1922.90" font-size="14.70" font-weight="bold" textLength="49.89" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VCMFB</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="2506.70" y="1837.50" font-size="14.70" font-weight="bold" textLength="30.22" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VOP</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="2506.70" y="2033.50" font-size="14.70" font-weight="bold" textLength="31.43" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VON</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="2051.28" y="2623.60" font-size="14.70" font-weight="bold" textLength="27.44" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VSS</text></g></g>
+</svg>

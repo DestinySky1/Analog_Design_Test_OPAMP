@@ -21,7 +21,10 @@ jobs:
           rnl check round3/schematics/ota.rnl.sp
           python3 sim/check_schematic.py
           python3 round5/tb/draw_stage.py "$RUNNER_TEMP/round5-drawing"
-          cmp round5/schematics/stage1.sp "$RUNNER_TEMP/round5-drawing/stage1.sp"
+          for sheet in stage1 stage2 ota; do
+            cmp "round5/schematics/$sheet.sp" "$RUNNER_TEMP/round5-drawing/$sheet.sp"
+            cmp "round5/schematics/$sheet.svg" "$RUNNER_TEMP/round5-drawing/$sheet.svg"
+          done
           rnl check round4/schematics/ota.rnl.sp
           python3 sim/check_schematic.py round4
   replay:
@@ -117,8 +120,22 @@ jobs:
           for key in ("low_V", "high_V"):
               assert abs(found[key] - saved[key]) < 0.002, (key, found[key], saved[key])
           PYTHON
-      - name: Compare the drawn rail-to-rail input stage with the simulation netlist at both rails and mid-supply
+      - name: Compare both extracted stages and the full drawing at both rails and mid-supply
         run: python3 round5/tb/check_stage.py /tmp/round5-schematic
+      - name: Replay the input balance and first-stage CMFB controls
+        run: |
+          python3 round5/tb/check_cm_bias.py /tmp/r5-bias --output /tmp/r5-bias/results.csv
+          python3 - <<'PYTHON'
+          import csv
+          import numpy as np
+          def read(path):
+              with open(path) as f:
+                  return [(row[0], list(map(float, row[1:]))) for row in list(csv.reader(f))[1:]]
+          data = read("/tmp/r5-bias/results.csv")
+          target = read("round5/results/cm_bias_check.csv")
+          assert [r[0] for r in data] == [r[0] for r in target]
+          np.testing.assert_allclose([r[1] for r in data], [r[1] for r in target], atol=2e-4, rtol=1e-4)
+          PYTHON
       - name: Characterize single transistors, size each stage, then test the integrated design
         run: |
           python3 round4/tb/devices.py round4-replay/scan

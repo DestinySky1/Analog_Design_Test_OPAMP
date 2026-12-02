@@ -69,6 +69,18 @@ class Panel:
         self.line(n,pin,end)
         self.mark(n,*end,"start" if direction>0 else "end",direction*.25,.25)
 
+    def gate_bus(self,n,x):
+        self.line(self.net(n+".g"),n+".g",(x,self.parts[n][1]))
+
+    def diode(self,n):
+        x,y,f=self.parts[n];side=1 if f=="R" else -1
+        px,py=self.pins[n+".d"][0];j=y+(4 if py>y else -4)
+        self.line(self.net(n+".g"),n+".g",(x+side*4.5,y),(x+side*4.5,j),(x,j))
+
+    def body(self,n):
+        x,y,f=self.parts[n];side=-1 if f=="R" else 1
+        self.line(self.net(n+".b"),n+".b",(x+side*3.7,y),(x+side*3.7,y-3.5),(x,y-3.5))
+
     def geometry(self, ports):
         """Split each conductor at every intended electrical junction and check all pin coverage."""
         pins={xy:(pin,net) for pin,(xy,net) in self.pins.items()}
@@ -109,28 +121,31 @@ class Panel:
         return drawn
 
 
-def emit(g, rows, title, ports):
+def emit(panels, rows, title, ports):
     circuit=["* 180 nm OTA. Hand-wired transistor schematic (RNL 0.4).",HEADER,
              ".subckt "+title+" "+" ".join(ports)]
-    circuit+=[" ".join(rows[n]) for n in g.parts]
+    circuit+=[" ".join(rows[n]) for g, _, _, _ in panels for n in g.parts]
     r=[f"&{p} @REMOVE-FROM $PORT_FILL_SET;" for p in ports]
-    def coord(x,y):return f"({x:g},{-y:g})"
-    for n,(x,y,face) in g.parts.items():
-        if n.startswith('M'):
-            sym=('PMOS' if rows[n][5]=='pch' else 'NMOS')+('_4TERM' if n+'.b' in g.pins else '')
-            r.append(f'#{n} @SET-SYMBOL ${sym};')
-        orient={"L":"R0","R":"MY","H":"R90","HR":"R270","D":"R180"}[face]
-        r.append(f'#{n} @PLACE{coord(x,y)} => @ORIENT("{orient}");')
-    for net,edges,graph in g.geometry(ports):
-        pin_names={xy:"#"+p.replace(".","::") for p,(xy,n) in g.pins.items() if n==net}
-        ids={}
-        for i,(xy,neighbors) in enumerate(sorted(graph.items())):
-            ids[xy]=pin_names.get(xy,f"%{g.key}_{net}_{i}")
-            if xy not in pin_names:r.append(f"{ids[xy]} = {coord(*xy)};")
-            if len(neighbors)+(xy in pin_names)>=3:
-                r.append(f"$JUNCTION @ATTACH {ids[xy]} => @PLACE{coord(*xy)};")
-        for a,b in edges:
-            r.append(f'&{net} @WIRE(mode="straight") {{{ids[a]} {ids[b]}}};')
-    for net,(x,y),align,dx,dy in g.labels:
-        r.append(f'{coord(x+dx,y+dy)} @TEXT("{net}",size=1.05,halign="{align}");')
+    for g, ox, oy, caption in panels:
+        def coord(x,y):return f"({x+ox:g},{-y-oy:g})"
+        if caption:
+            r.append(f'{coord(0,-7)} @TEXT("{caption}",size=2.2,halign="start");')
+        for n,(x,y,face) in g.parts.items():
+            if n.startswith('M'):
+                sym=('PMOS' if rows[n][5]=='pch' else 'NMOS')+('_4TERM' if n+'.b' in g.pins else '')
+                r.append(f'#{n} @SET-SYMBOL ${sym};')
+            orient={"L":"R0","R":"MY","H":"R90","HR":"R270","D":"R180"}[face]
+            r.append(f'#{n} @PLACE{coord(x,y)} => @ORIENT("{orient}");')
+        for net,edges,graph in g.geometry(ports):
+            pin_names={xy:"#"+p.replace(".","::") for p,(xy,n) in g.pins.items() if n==net}
+            ids={}
+            for i,(xy,neighbors) in enumerate(sorted(graph.items())):
+                ids[xy]=pin_names.get(xy,f"%{g.key}_{net}_{i}")
+                if xy not in pin_names:r.append(f"{ids[xy]} = {coord(*xy)};")
+                if len(neighbors)+(xy in pin_names)>=3:
+                    r.append(f"$JUNCTION @ATTACH {ids[xy]} => @PLACE{coord(*xy)};")
+            for a,b in edges:
+                r.append(f'&{net} @WIRE(mode="straight") {{{ids[a]} {ids[b]}}};')
+        for net,(x,y),align,dx,dy in g.labels:
+            r.append(f'{coord(x+dx,y+dy)} @TEXT("{net}",size=1.05,halign="{align}");')
     return "\n".join(circuit+["* @RNL {"]+["*   "+x for x in r]+["* }",".ends "+title,".end",""])
