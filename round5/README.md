@@ -1,6 +1,6 @@
 # 第五轮 · 28 nm 折叠共源共栅 / Class-AB OTA 的 180 nm 移植
 
-**轨到轨输入修订**使用互补差分对和上下折叠支路。标称输入共模覆盖 0–1.100 V，差分输出摆幅为 ±1.020 V。以下旧版的增益和 10 ns 建立结果仅对应旧网表。[新版双图与设计说明](rail_to_rail/README.md) · [新版 Spectre 网表](rail_to_rail/ota.scs) · [28 nm 参考网表](reference/OTA_schematic.scs)
+**轨到轨输入修订**使用互补差分对和上下折叠支路。标称输入共模覆盖 0–1.100 V，差分输出摆幅为 ±1.020 V。以下旧版的增益和 10 ns 建立结果仅对应旧网表。[新版双图与设计说明](rail_to_rail/README.md) · [新版 Spectre 网表](rail_to_rail/ota.scs) · [28 nm 参考网表](OTA_schematic.scs)
 
 在项目给定的 180 nm BSIM3v3 模型、1.1 V 电源、0.75 V 外部输入共模和 27 °C 下，适配版对 250 mV 差分阶跃的上升 / 下降 0.5% 建立时间为 **7.95 / 8.03 ns**。40 个 PVT 压力组合中的最慢边沿为 **9.934 ns**。标称开环增益相对第四轮提高 12.35 dB，代价是静态功耗从 0.499 mW 增至 0.905 mW，积分输出噪声从 481 µV 增至 597 µV rms。
 
@@ -64,7 +64,7 @@
 
 ## 复现
 
-电气测量在 Codex Cloud 中执行。完整压缩包解压后，网表、报告和结果在 `round5/`，附件在 `reference/`，模型在 `model/`。Spectre 子电路供 Virtuoso / Spectre 导入；测量使用 ngspice 44.2。Spectre 顶层先包含项目模型，再包含第五轮子电路，实例端序与附件一致。
+电气测量在 Codex Cloud 中执行。仓库的 `round5/` 目录包含网表、报告、结果和[原始 28 nm 参考网表](OTA_schematic.scs)，模型在 `model/`。Spectre 子电路供 Virtuoso / Spectre 导入；测量使用 ngspice 44.2。Spectre 顶层先包含项目模型，再包含第五轮子电路，实例端序与附件一致。
 
 ```spectre
 simulator lang=spectre
@@ -73,12 +73,12 @@ include "ota.scs"
 Xota (vdd vin vip von vop 0) OTA
 ```
 
-在仓库根目录运行以下命令。前两行直接从交付网表重建结果，不依赖 28 nm 文件。第三行从附件重新定尺（交付压缩包内为 `reference/OTA_schematic.scs`）；第四行重建 RNL 图纸，需要 RNL core 0.6.3。Graphical Viewer 中可用 File → Open File 打开本地 RNL 源文件并选择 OTA 层。
+在仓库根目录运行以下命令。前两行直接从交付网表重建结果，不依赖 28 nm 文件。第三行从参考网表重新定尺。第四行重建 RNL 图纸，需要 RNL core 0.6.3。Graphical Viewer 中可用 File → Open File 打开本地 RNL 源文件并选择 OTA 层。
 
 ```bash
 PYTHONPATH=sim python sim/round5/verify.py round5 /tmp/ota5/results /tmp/ota5/decks
 python sim/round5/figures.py /tmp/ota5/results
-PYTHONPATH=sim python sim/round5/size.py round5/reference/OTA_schematic.scs /tmp/ota5/sized
+PYTHONPATH=sim python sim/round5/size.py round5/OTA_schematic.scs /tmp/ota5/sized
 python sim/round5/schematic.py round5/ota.cir /tmp/ota5/drawings /tmp/ota5/rnl-work --rnl rnl
 ```
 

@@ -4,7 +4,7 @@
 
 ![左图为增益随差分输出电压变化，右图为直流增益随输入共模电压变化](input_output_ranges.png)
 
-[双图矢量 PDF](input_output_ranges.pdf) · [SPICE](ota.cir) · [Spectre](ota.scs) · [输入曲线数据](data/input_range.csv) · [输出曲线数据](data/output_swing.csv) · [28 nm 参考网表](../reference/OTA_schematic.scs)
+[双图矢量 PDF](input_output_ranges.pdf) · [SPICE](ota.cir) · [Spectre](ota.scs) · [输入曲线数据](data/input_range.csv) · [输出曲线数据](data/output_swing.csv) · [28 nm 参考网表](../OTA_schematic.scs)
 
 ## 两条曲线如何测量
 

@@ -1,9 +1,24 @@
 # Analog_Design_Test_OPAMP
-运放的前后仿测试仿真
+
+本项目记录全差分运放（OTA）的五轮设计与仿真。当前工作区最新设计是 Round5，将 28 nm 参考拓扑移植到 180 nm。
+
+## 轮次导航
+
+| 轮次 | 本轮做了什么 | 从哪里看 |
+|---|---|---|
+| Round1 | 独立设计并冻结初版，提交 `dca5841`，早于首次查阅答案 | [初版记录](round1/记录.md) · [冻结网表](round1/ota.cir) |
+| Round2 | 对照参考报告，记录指标与测量精度差异 | [对照记录](round2/对照.md) |
+| Round3 | 改进初版并完成前三轮对比、PVT 和失配验证 | [设计报告](round3/ota.pdf) · [改进记录](round3/改进记录.md) · [报告源文件](round3/ota.tex) · [绘图脚本](round3/figures.py) |
+| Round4 | 按 gm/ID 分级定尺，再验证组合后的整机 | [分级设计记录](round4/README.md) · [报告](round4/design.pdf) |
+| Round5 | 移植参考拓扑，对比直接移植版和重新定尺版 | [设计与复现步骤](round5/README.md) · [设计审阅报告](round5/review/design_review_zh.pdf) |
+
+当轮专用的参考网表、设计结果和报告放在对应的 `roundN/`。例如，第五轮的 [28 nm 参考输入](round5/OTA_schematic.scs)和 [180 nm 设计输出](round5/ota.scs)同目录保存。原始课程资料在 [REF/](REF/)，工艺模型在 [model/](model/)，仿真与复核脚本在 [sim/](sim/)，历轮审核原始数据在 [audit/](audit/)。
+
+查看在办事项和验收条件用 [Issues](https://github.com/DestinySky1/Analog_Design_Test_OPAMP/issues)，查看待审改动用 [Pull requests](https://github.com/DestinySky1/Analog_Design_Test_OPAMP/pulls)。实际检查结果见 [Actions](https://github.com/DestinySky1/Analog_Design_Test_OPAMP/actions)，已发布版本和附件见 [Releases](https://github.com/DestinySky1/Analog_Design_Test_OPAMP/releases)。
 
 ## 第五轮 · 180 nm 参考拓扑移植
 
-[第五轮轨到轨输入修订、输入／输出摆幅图和验证数据](round5/rail_to_rail/README.md) · [28 nm 参考网表](round5/reference/OTA_schematic.scs)
+[第五轮轨到轨输入修订、输入／输出摆幅图和验证数据](round5/rail_to_rail/README.md) · [28 nm 参考网表](round5/OTA_schematic.scs)
 
 依据 28 nm 折叠共源共栅 / Class-AB 网表重新定尺，保留直接移植对照，并验证适配版在 1.1 V、0.75 V 外部输入共模下的表现。标称 0.5% 建立为 7.95 / 8.03 ns，40 个 PVT 压力组合最慢为 9.93 ns。
 
@@ -19,7 +34,7 @@
 
 ## 前三轮 OTA 设计
 
-[五页设计报告](report/ota.pdf) · [三轮指标对照](round3/改进记录.md) · [原始附件](REF/) · [审核原始数据](audit/nominal.zip)
+[五页设计报告](round3/ota.pdf) · [三轮指标对照](round3/改进记录.md) · [原始附件](REF/) · [审核原始数据](audit/nominal.zip)
 
 ### 第三版网表与原理图
 
@@ -40,13 +55,7 @@ RNL 文件在原始 SPICE 网表中用注释保存符号、位置和布线。也
 
 [尾镜 gm/ID 定尺实验](audit/tail-sizing/README.md) 给出了一个候选的尺寸推导、单管表格和定向验证。
 
-### 三轮记录
-
-| 阶段 | 可复核的内容 |
-|---|---|
-| 第一遍 | [冻结网表与测量](round1/)，提交 dca5841，早于首次查阅答案 |
-| 第二遍 | [参考报告对照及精度差异](round2/对照.md) |
-| 第三遍 | [改进网表、测量和扫描](round3/)，[报告源文件与画图脚本](report/) |
+### 前三轮测量复核
 
 `audit/nominal.zip` 保存冻结初版、同台复测初版和最终版的 ngspice 测试网表、日志和原始数值。`round3/pvt.csv`、`mismatch.csv` 按行给出测量结果；同名 `_waves.npz` 用 `<case>_t`、`<case>_v` 保存每个样本的完整时间（秒）和差分输出（伏）。两份原始压缩包和 180 nm 模型的校验值在 `audit/inputs.sha256`。
 
