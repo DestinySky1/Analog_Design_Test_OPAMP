@@ -1,0 +1,404 @@
+simulator lang=spectre
+// Library name: OTA_Foldedcascode_ClassAB
+// Cell name: OTA
+// View name: schematic
+subckt OTA VDD VIN VIP VON VOP VSS
+    M59 (net23 VBN1 VSS VSS) nch_mac l=300n w=5u multi=2 nf=5 sd=120.0n \
+        ad=3.35e-13 as=3.35e-13 pd=6.67u ps=6.67u nrd=0.070900 \
+        nrs=0.070900 sa=500.112n sb=500.112n sa1=182.667n sa2=415.107n \
+        sa3=652.414n sa4=338.774n sb1=182.667n sb2=415.107n sb3=652.414n \
+        spa=120.0n spa1=120.0n spa2=120.0n spa3=120.0n sap=170.831n \
+        sapb=190.954n spba=185.185n spba1=202.13n dfm_flag=0 \
+        spmt=1.11111e+15 spomt=0 spomt1=1.11111e+60 spmb=1.11111e+15 \
+        spomb=0 spomb1=1.11111e+60
+    M49 (VBIAS1 VBN1 VSS VSS) nch_mac l=300n w=6u multi=1 nf=6 sd=120.0n \
+        ad=3.6e-13 as=4.3e-13 pd=6.72u ps=8.86u nrd=0.059713 nrs=0.059713 \
+        sa=589.151n sb=589.151n sa1=195.98n sa2=472.977n sa3=713.23n \
+        sa4=394.505n sb1=195.98n sb2=472.977n sb3=713.23n spa=120.0n \
+        spa1=120.0n spa2=120.0n spa3=120.0n sap=179.7n sapb=199.778n \
+        spba=189.891n spba1=206.864n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M57 (net18 VBN1 VSS VSS) nch_mac l=300n w=6u multi=1 nf=6 sd=120.0n \
+        ad=3.6e-13 as=4.3e-13 pd=6.72u ps=8.86u nrd=0.059713 nrs=0.059713 \
+        sa=589.151n sb=589.151n sa1=195.98n sa2=472.977n sa3=713.23n \
+        sa4=394.505n sb1=195.98n sb2=472.977n sb3=713.23n spa=120.0n \
+        spa1=120.0n spa2=120.0n spa3=120.0n sap=179.7n sapb=199.778n \
+        spba=189.891n spba1=206.864n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M55 (net17 VBN1 VSS VSS) nch_mac l=300n w=6u multi=1 nf=6 sd=120.0n \
+        ad=3.6e-13 as=4.3e-13 pd=6.72u ps=8.86u nrd=0.059713 nrs=0.059713 \
+        sa=589.151n sb=589.151n sa1=195.98n sa2=472.977n sa3=713.23n \
+        sa4=394.505n sb1=195.98n sb2=472.977n sb3=713.23n spa=120.0n \
+        spa1=120.0n spa2=120.0n spa3=120.0n sap=179.7n sapb=199.778n \
+        spba=189.891n spba1=206.864n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M29 (VBP2 VBN1 VSS VSS) nch_mac l=300n w=5u multi=1 nf=5 sd=120.0n \
+        ad=3.35e-13 as=3.35e-13 pd=6.67u ps=6.67u nrd=0.070900 \
+        nrs=0.070900 sa=500.112n sb=500.112n sa1=182.667n sa2=415.107n \
+        sa3=652.414n sa4=338.774n sb1=182.667n sb2=415.107n sb3=652.414n \
+        spa=120.0n spa1=120.0n spa2=120.0n spa3=120.0n sap=170.831n \
+        sapb=190.954n spba=185.185n spba1=202.13n dfm_flag=0 \
+        spmt=1.11111e+15 spomt=0 spomt1=1.11111e+60 spmb=1.11111e+15 \
+        spomb=0 spomb1=1.11111e+60
+    M25 (VBN2 VBN2 net6 VSS) nch_mac l=100n w=4.8u multi=1 nf=4 sd=120.0n \
+        ad=2.88e-13 as=3.72e-13 pd=5.28u ps=7.82u nrd=0.071254 \
+        nrs=0.071254 sa=267.765n sb=267.765n sa1=154.33n sa2=252.011n \
+        sa3=439.026n sa4=237.611n sb1=154.33n sb2=252.011n sb3=439.026n \
+        spa=120.0n spa1=120.0n spa2=120.0n spa3=120.0n sap=151.852n \
+        sapb=174.739n spba=154.498n spba1=159.05n dfm_flag=0 \
+        spmt=1.11111e+15 spomt=0 spomt1=1.11111e+60 spmb=1.11111e+15 \
+        spomb=0 spomb1=1.11111e+60
+    M26 (D VBN2 net7 VSS) nch_mac l=100n w=1.2u multi=1 nf=1 sd=120.0n \
+        ad=1.14e-13 as=1.14e-13 pd=2.59u ps=2.59u nrd=0.231097 \
+        nrs=0.231097 sa=95.0n sb=95.0n sa1=95.0n sa2=95.0n sa3=95.0n \
+        sa4=95.0n sb1=95.0n sb2=95.0n sb3=95.0n spa=120.0n spa1=120.0n \
+        spa2=120.0n spa3=120.0n sap=112.128n sapb=128.193n spba=134.907n \
+        spba1=139.642n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M27 (net7 VBN2 net12 VSS) nch_mac l=100n w=1.2u multi=1 nf=1 sd=120.0n \
+        ad=1.14e-13 as=1.14e-13 pd=2.59u ps=2.59u nrd=0.231097 \
+        nrs=0.231097 sa=95.0n sb=95.0n sa1=95.0n sa2=95.0n sa3=95.0n \
+        sa4=95.0n sb1=95.0n sb2=95.0n sb3=95.0n spa=120.0n spa1=120.0n \
+        spa2=120.0n spa3=120.0n sap=112.128n sapb=128.193n spba=134.907n \
+        spba1=139.642n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M19 (VBN1 VBN2 net5 VSS) nch_mac l=100n w=4.8u multi=1 nf=4 sd=120.0n \
+        ad=2.88e-13 as=3.72e-13 pd=5.28u ps=7.82u nrd=0.071254 \
+        nrs=0.071254 sa=267.765n sb=267.765n sa1=154.33n sa2=252.011n \
+        sa3=439.026n sa4=237.611n sb1=154.33n sb2=252.011n sb3=439.026n \
+        spa=120.0n spa1=120.0n spa2=120.0n spa3=120.0n sap=151.852n \
+        sapb=174.739n spba=154.498n spba1=159.05n dfm_flag=0 \
+        spmt=1.11111e+15 spomt=0 spomt1=1.11111e+60 spmb=1.11111e+15 \
+        spomb=0 spomb1=1.11111e+60
+    M28 (net12 VBN2 VSS VSS) nch_mac l=100n w=1.2u multi=1 nf=1 sd=120.0n \
+        ad=1.14e-13 as=1.14e-13 pd=2.59u ps=2.59u nrd=0.231097 \
+        nrs=0.231097 sa=95.0n sb=95.0n sa1=95.0n sa2=95.0n sa3=95.0n \
+        sa4=95.0n sb1=95.0n sb2=95.0n sb3=95.0n spa=120.0n spa1=120.0n \
+        spa2=120.0n spa3=120.0n sap=112.128n sapb=128.193n spba=134.907n \
+        spba1=139.642n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M18 (net5 VBN1 VSS VSS) nch_mac l=300n w=5u multi=1 nf=5 sd=120.0n \
+        ad=3.35e-13 as=3.35e-13 pd=6.67u ps=6.67u nrd=0.070900 \
+        nrs=0.070900 sa=500.112n sb=500.112n sa1=182.667n sa2=415.107n \
+        sa3=652.414n sa4=338.774n sb1=182.667n sb2=415.107n sb3=652.414n \
+        spa=120.0n spa1=120.0n spa2=120.0n spa3=120.0n sap=170.831n \
+        sapb=190.954n spba=185.185n spba1=202.13n dfm_flag=0 \
+        spmt=1.11111e+15 spomt=0 spomt1=1.11111e+60 spmb=1.11111e+15 \
+        spomb=0 spomb1=1.11111e+60
+    M21 (net10 VBN2 D VSS) nch_mac l=100n w=1.2u multi=1 nf=1 sd=120.0n \
+        ad=1.14e-13 as=1.14e-13 pd=2.59u ps=2.59u nrd=0.231097 \
+        nrs=0.231097 sa=95.0n sb=95.0n sa1=95.0n sa2=95.0n sa3=95.0n \
+        sa4=95.0n sb1=95.0n sb2=95.0n sb3=95.0n spa=120.0n spa1=120.0n \
+        spa2=120.0n spa3=120.0n sap=112.128n sapb=128.193n spba=134.907n \
+        spba1=139.642n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M20 (net6 VBN2 net10 VSS) nch_mac l=100n w=2.4u multi=1 nf=2 sd=120.0n \
+        ad=1.44e-13 as=2.28e-13 pd=2.64u ps=5.18u nrd=0.132225 \
+        nrs=0.132225 sa=157.549n sb=157.549n sa1=120.837n sa2=154.852n \
+        sa3=243.493n sa4=146.294n sb1=120.837n sb2=154.852n sb3=243.493n \
+        spa=120.0n spa1=120.0n spa2=120.0n spa3=120.0n sap=129.308n \
+        sapb=149.577n spba=145.751n spba1=150.476n dfm_flag=0 \
+        spmt=1.11111e+15 spomt=0 spomt1=1.11111e+60 spmb=1.11111e+15 \
+        spomb=0 spomb1=1.11111e+60
+    M8 (net3 VBN1 VSS VSS) nch_mac l=300n w=5u multi=8 nf=5 sd=120.0n \
+        ad=3.35e-13 as=3.35e-13 pd=6.67u ps=6.67u nrd=0.070900 \
+        nrs=0.070900 sa=500.112n sb=500.112n sa1=182.667n sa2=415.107n \
+        sa3=652.414n sa4=338.774n sb1=182.667n sb2=415.107n sb3=652.414n \
+        spa=120.0n spa1=120.0n spa2=120.0n spa3=120.0n sap=170.831n \
+        sapb=190.954n spba=185.185n spba1=202.13n dfm_flag=0 \
+        spmt=1.11111e+15 spomt=0 spomt1=1.11111e+60 spmb=1.11111e+15 \
+        spomb=0 spomb1=1.11111e+60
+    M10 (VOP1 VBN2 net3 VSS) nch_mac l=100n w=4.8u multi=1 nf=4 sd=120.0n \
+        ad=2.88e-13 as=3.72e-13 pd=5.28u ps=7.82u nrd=0.071254 \
+        nrs=0.071254 sa=267.765n sb=267.765n sa1=154.33n sa2=252.011n \
+        sa3=439.026n sa4=237.611n sb1=154.33n sb2=252.011n sb3=439.026n \
+        spa=120.0n spa1=120.0n spa2=120.0n spa3=120.0n sap=151.852n \
+        sapb=174.739n spba=154.498n spba1=159.05n dfm_flag=0 \
+        spmt=1.11111e+15 spomt=0 spomt1=1.11111e+60 spmb=1.11111e+15 \
+        spomb=0 spomb1=1.11111e+60
+    M1 (VON1 VBN2 net1 VSS) nch_mac l=100n w=4.8u multi=1 nf=4 sd=120.0n \
+        ad=2.88e-13 as=3.72e-13 pd=5.28u ps=7.82u nrd=0.071254 \
+        nrs=0.071254 sa=267.765n sb=267.765n sa1=154.33n sa2=252.011n \
+        sa3=439.026n sa4=237.611n sb1=154.33n sb2=252.011n sb3=439.026n \
+        spa=120.0n spa1=120.0n spa2=120.0n spa3=120.0n sap=151.852n \
+        sapb=174.739n spba=154.498n spba1=159.05n dfm_flag=0 \
+        spmt=1.11111e+15 spomt=0 spomt1=1.11111e+60 spmb=1.11111e+15 \
+        spomb=0 spomb1=1.11111e+60
+    M9 (net1 VBN1 VSS VSS) nch_mac l=300n w=5u multi=8 nf=5 sd=120.0n \
+        ad=3.35e-13 as=3.35e-13 pd=6.67u ps=6.67u nrd=0.070900 \
+        nrs=0.070900 sa=500.112n sb=500.112n sa1=182.667n sa2=415.107n \
+        sa3=652.414n sa4=338.774n sb1=182.667n sb2=415.107n sb3=652.414n \
+        spa=120.0n spa1=120.0n spa2=120.0n spa3=120.0n sap=170.831n \
+        sapb=190.954n spba=185.185n spba1=202.13n dfm_flag=0 \
+        spmt=1.11111e+15 spomt=0 spomt1=1.11111e+60 spmb=1.11111e+15 \
+        spomb=0 spomb1=1.11111e+60
+    M63 (VCMFB VCMFB VDD VDD) pch_mac l=300n w=6u multi=2 nf=6 sd=120.0n \
+        ad=3.6e-13 as=4.3e-13 pd=6.72u ps=8.86u nrd=0.020646 nrs=0.020646 \
+        sa=589.151n sb=589.151n sa1=195.98n sa2=472.977n sa3=713.23n \
+        sa4=394.505n sb1=195.98n sb2=472.977n sb3=713.23n spa=120.0n \
+        spa1=120.0n spa2=120.0n spa3=120.0n sap=179.7n sapb=199.778n \
+        spba=189.891n spba1=206.864n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M62 (net21 net21 VDD VDD) pch_mac l=300n w=6u multi=2 nf=6 sd=120.0n \
+        ad=3.6e-13 as=4.3e-13 pd=6.72u ps=8.86u nrd=0.020646 nrs=0.020646 \
+        sa=589.151n sb=589.151n sa1=195.98n sa2=472.977n sa3=713.23n \
+        sa4=394.505n sb1=195.98n sb2=472.977n sb3=713.23n spa=120.0n \
+        spa1=120.0n spa2=120.0n spa3=120.0n sap=179.7n sapb=199.778n \
+        spba=189.891n spba1=206.864n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M48 (VBIAS2 VBP1 VDD VDD) pch_mac l=300n w=6u multi=1 nf=6 sd=120.0n \
+        ad=3.6e-13 as=4.3e-13 pd=6.72u ps=8.86u nrd=0.020646 nrs=0.020646 \
+        sa=589.151n sb=589.151n sa1=195.98n sa2=472.977n sa3=713.23n \
+        sa4=394.505n sb1=195.98n sb2=472.977n sb3=713.23n spa=120.0n \
+        spa1=120.0n spa2=120.0n spa3=120.0n sap=179.7n sapb=199.778n \
+        spba=189.891n spba1=206.864n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M32 (VBP2 VBP2 net13 VDD) pch_mac l=100n w=4.8u multi=1 nf=4 sd=120.0n \
+        ad=2.88e-13 as=3.72e-13 pd=5.28u ps=7.82u nrd=0.024952 \
+        nrs=0.024952 sa=267.765n sb=267.765n sa1=154.33n sa2=252.011n \
+        sa3=439.026n sa4=237.611n sb1=154.33n sb2=252.011n sb3=439.026n \
+        spa=120.0n spa1=120.0n spa2=120.0n spa3=120.0n sap=151.852n \
+        sapb=174.739n spba=154.498n spba1=159.05n dfm_flag=0 \
+        spmt=1.11111e+15 spomt=0 spomt1=1.11111e+60 spmb=1.11111e+15 \
+        spomb=0 spomb1=1.11111e+60
+    M31 (net16 VBP2 VDD VDD) pch_mac l=100n w=600n multi=1 nf=1 sd=120.0n \
+        ad=5.7e-14 as=5.7e-14 pd=1.39u ps=1.39u nrd=0.202923 nrs=0.202923 \
+        sa=95.0n sb=95.0n sa1=95.0n sa2=95.0n sa3=95.0n sa4=95.0n \
+        sb1=95.0n sb2=95.0n sb3=95.0n spa=120.0n spa1=120.0n spa2=120.0n \
+        spa3=120.0n sap=112.128n sapb=128.193n spba=134.907n \
+        spba1=139.642n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M30 (net15 VBP2 net16 VDD) pch_mac l=100n w=600n multi=1 nf=1 \
+        sd=120.0n ad=5.7e-14 as=5.7e-14 pd=1.39u ps=1.39u nrd=0.202923 \
+        nrs=0.202923 sa=95.0n sb=95.0n sa1=95.0n sa2=95.0n sa3=95.0n \
+        sa4=95.0n sb1=95.0n sb2=95.0n sb3=95.0n spa=120.0n spa1=120.0n \
+        spa2=120.0n spa3=120.0n sap=112.128n sapb=128.193n spba=134.907n \
+        spba1=139.642n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M24 (net14 VBP2 net15 net15) pch_mac l=100n w=600n multi=1 nf=1 \
+        sd=120.0n ad=5.7e-14 as=5.7e-14 pd=1.39u ps=1.39u nrd=0.202923 \
+        nrs=0.202923 sa=95.0n sb=95.0n sa1=95.0n sa2=95.0n sa3=95.0n \
+        sa4=95.0n sb1=95.0n sb2=95.0n sb3=95.0n spa=120.0n spa1=120.0n \
+        spa2=120.0n spa3=120.0n sap=112.128n sapb=128.193n spba=134.907n \
+        spba1=139.642n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M23 (net4 VBP2 net14 VDD) pch_mac l=100n w=600n multi=1 nf=1 sd=120.0n \
+        ad=5.7e-14 as=5.7e-14 pd=1.39u ps=1.39u nrd=0.202923 nrs=0.202923 \
+        sa=95.0n sb=95.0n sa1=95.0n sa2=95.0n sa3=95.0n sa4=95.0n \
+        sb1=95.0n sb2=95.0n sb3=95.0n spa=120.0n spa1=120.0n spa2=120.0n \
+        spa3=120.0n sap=112.128n sapb=128.193n spba=134.907n \
+        spba1=139.642n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M16 (VBP1 VBP2 net2 VDD) pch_mac l=100n w=4.8u multi=1 nf=4 sd=120.0n \
+        ad=2.88e-13 as=3.72e-13 pd=5.28u ps=7.82u nrd=0.024952 \
+        nrs=0.024952 sa=267.765n sb=267.765n sa1=154.33n sa2=252.011n \
+        sa3=439.026n sa4=237.611n sb1=154.33n sb2=252.011n sb3=439.026n \
+        spa=120.0n spa1=120.0n spa2=120.0n spa3=120.0n sap=151.852n \
+        sapb=174.739n spba=154.498n spba1=159.05n dfm_flag=0 \
+        spmt=1.11111e+15 spomt=0 spomt1=1.11111e+60 spmb=1.11111e+15 \
+        spomb=0 spomb1=1.11111e+60
+    M64 (net11 VCMFB VDD VDD) pch_mac l=300n w=6u multi=2 nf=6 sd=120.0n \
+        ad=3.6e-13 as=4.3e-13 pd=6.72u ps=8.86u nrd=0.020646 nrs=0.020646 \
+        sa=589.151n sb=589.151n sa1=195.98n sa2=472.977n sa3=713.23n \
+        sa4=394.505n sb1=195.98n sb2=472.977n sb3=713.23n spa=120.0n \
+        spa1=120.0n spa2=120.0n spa3=120.0n sap=179.7n sapb=199.778n \
+        spba=189.891n spba1=206.864n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M22 (net13 VBP2 net4 VDD) pch_mac l=100n w=1.2u multi=1 nf=1 sd=120.0n \
+        ad=1.14e-13 as=1.14e-13 pd=2.59u ps=2.59u nrd=0.090670 \
+        nrs=0.090670 sa=95.0n sb=95.0n sa1=95.0n sa2=95.0n sa3=95.0n \
+        sa4=95.0n sb1=95.0n sb2=95.0n sb3=95.0n spa=120.0n spa1=120.0n \
+        spa2=120.0n spa3=120.0n sap=112.128n sapb=128.193n spba=134.907n \
+        spba1=139.642n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M17 (VBN2 VBP1 VDD VDD) pch_mac l=300n w=5u multi=1 nf=5 sd=120.0n \
+        ad=3.35e-13 as=3.35e-13 pd=6.67u ps=6.67u nrd=0.024663 \
+        nrs=0.024663 sa=500.112n sb=500.112n sa1=182.667n sa2=415.107n \
+        sa3=652.414n sa4=338.774n sb1=182.667n sb2=415.107n sb3=652.414n \
+        spa=120.0n spa1=120.0n spa2=120.0n spa3=120.0n sap=170.831n \
+        sapb=190.954n spba=185.185n spba1=202.13n dfm_flag=0 \
+        spmt=1.11111e+15 spomt=0 spomt1=1.11111e+60 spmb=1.11111e+15 \
+        spomb=0 spomb1=1.11111e+60
+    M14 (net2 VBP1 VDD VDD) pch_mac l=300n w=5u multi=1 nf=5 sd=120.0n \
+        ad=3.35e-13 as=3.35e-13 pd=6.67u ps=6.67u nrd=0.024663 \
+        nrs=0.024663 sa=500.112n sb=500.112n sa1=182.667n sa2=415.107n \
+        sa3=652.414n sa4=338.774n sb1=182.667n sb2=415.107n sb3=652.414n \
+        spa=120.0n spa1=120.0n spa2=120.0n spa3=120.0n sap=170.831n \
+        sapb=190.954n spba=185.185n spba1=202.13n dfm_flag=0 \
+        spmt=1.11111e+15 spomt=0 spomt1=1.11111e+60 spmb=1.11111e+15 \
+        spomb=0 spomb1=1.11111e+60
+    M54 (VON1 VBP1 VDD VDD) pch_mac l=300n w=6u multi=1 nf=6 sd=120.0n \
+        ad=3.6e-13 as=4.3e-13 pd=6.72u ps=8.86u nrd=0.020646 nrs=0.020646 \
+        sa=589.151n sb=589.151n sa1=195.98n sa2=472.977n sa3=713.23n \
+        sa4=394.505n sb1=195.98n sb2=472.977n sb3=713.23n spa=120.0n \
+        spa1=120.0n spa2=120.0n spa3=120.0n sap=179.7n sapb=199.778n \
+        spba=189.891n spba1=206.864n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M58 (VOP1 VBP1 VDD VDD) pch_mac l=300n w=6u multi=1 nf=6 sd=120.0n \
+        ad=3.6e-13 as=4.3e-13 pd=6.72u ps=8.86u nrd=0.020646 nrs=0.020646 \
+        sa=589.151n sb=589.151n sa1=195.98n sa2=472.977n sa3=713.23n \
+        sa4=394.505n sb1=195.98n sb2=472.977n sb3=713.23n spa=120.0n \
+        spa1=120.0n spa2=120.0n spa3=120.0n sap=179.7n sapb=199.778n \
+        spba=189.891n spba1=206.864n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M13 (net3 VIN net11 VDD) pch_mac l=80n w=8u multi=2 nf=4 sd=100n \
+        ad=4e-13 as=5e-13 pd=8.4u ps=12.5u nrd=0.024257 nrs=0.024257 \
+        sa=214.494n sb=214.494n sa1=122.027n sa2=204.925n sa3=380.75n \
+        sa4=189.735n sb1=122.027n sb2=204.925n sb3=380.75n spa=100n \
+        spa1=100n spa2=100n spa3=100n sap=124.957n sapb=160.737n \
+        spba=133.784n spba1=137.064n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M12 (net1 VIP net11 VDD) pch_mac l=80n w=8u multi=2 nf=4 sd=100n \
+        ad=4e-13 as=5e-13 pd=8.4u ps=12.5u nrd=0.024257 nrs=0.024257 \
+        sa=214.494n sb=214.494n sa1=122.027n sa2=204.925n sa3=380.75n \
+        sa4=189.735n sb1=122.027n sb2=204.925n sb3=380.75n spa=100n \
+        spa1=100n spa2=100n spa3=100n sap=124.957n sapb=160.737n \
+        spba=133.784n spba1=137.064n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M7 (net8 VBP1 VDD VDD) pch_mac l=300n w=6u multi=2 nf=6 sd=120.0n \
+        ad=3.6e-13 as=4.3e-13 pd=6.72u ps=8.86u nrd=0.020646 nrs=0.020646 \
+        sa=589.151n sb=589.151n sa1=195.98n sa2=472.977n sa3=713.23n \
+        sa4=394.505n sb1=195.98n sb2=472.977n sb3=713.23n spa=120.0n \
+        spa1=120.0n spa2=120.0n spa3=120.0n sap=179.7n sapb=199.778n \
+        spba=189.891n spba1=206.864n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M6 (net9 VBP1 VDD VDD) pch_mac l=300n w=6u multi=2 nf=6 sd=120.0n \
+        ad=3.6e-13 as=4.3e-13 pd=6.72u ps=8.86u nrd=0.020646 nrs=0.020646 \
+        sa=589.151n sb=589.151n sa1=195.98n sa2=472.977n sa3=713.23n \
+        sa4=394.505n sb1=195.98n sb2=472.977n sb3=713.23n spa=120.0n \
+        spa1=120.0n spa2=120.0n spa3=120.0n sap=179.7n sapb=199.778n \
+        spba=189.891n spba1=206.864n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M5 (VON1 VBP2 net8 VDD) pch_mac l=100n w=4.8u multi=1 nf=4 sd=120.0n \
+        ad=2.88e-13 as=3.72e-13 pd=5.28u ps=7.82u nrd=0.024952 \
+        nrs=0.024952 sa=267.765n sb=267.765n sa1=154.33n sa2=252.011n \
+        sa3=439.026n sa4=237.611n sb1=154.33n sb2=252.011n sb3=439.026n \
+        spa=120.0n spa1=120.0n spa2=120.0n spa3=120.0n sap=151.852n \
+        sapb=174.739n spba=154.498n spba1=159.05n dfm_flag=0 \
+        spmt=1.11111e+15 spomt=0 spomt1=1.11111e+60 spmb=1.11111e+15 \
+        spomb=0 spomb1=1.11111e+60
+    M4 (VOP1 VBP2 net9 VDD) pch_mac l=100n w=4.8u multi=1 nf=4 sd=120.0n \
+        ad=2.88e-13 as=3.72e-13 pd=5.28u ps=7.82u nrd=0.024952 \
+        nrs=0.024952 sa=267.765n sb=267.765n sa1=154.33n sa2=252.011n \
+        sa3=439.026n sa4=237.611n sb1=154.33n sb2=252.011n sb3=439.026n \
+        spa=120.0n spa1=120.0n spa2=120.0n spa3=120.0n sap=151.852n \
+        sapb=174.739n spba=154.498n spba1=159.05n dfm_flag=0 \
+        spmt=1.11111e+15 spomt=0 spomt1=1.11111e+60 spmb=1.11111e+15 \
+        spomb=0 spomb1=1.11111e+60
+    M11 (net11 VBP1 VDD VDD) pch_mac l=300n w=6u multi=8 nf=6 sd=120.0n \
+        ad=3.6e-13 as=4.3e-13 pd=6.72u ps=8.86u nrd=0.020646 nrs=0.020646 \
+        sa=589.151n sb=589.151n sa1=195.98n sa2=472.977n sa3=713.23n \
+        sa4=394.505n sb1=195.98n sb2=472.977n sb3=713.23n spa=120.0n \
+        spa1=120.0n spa2=120.0n spa3=120.0n sap=179.7n sapb=199.778n \
+        spba=189.891n spba1=206.864n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M45 (VCMFB VOC net23 VSS) nch_ulvt_mac l=80n w=6u multi=2 nf=6 sd=100n \
+        ad=3e-13 as=3.5e-13 pd=6.6u ps=8.7u nrd=0.076404 nrs=0.076404 \
+        sa=295.19n sb=295.19n sa1=140.763n sa2=271.882n sa3=502.23n \
+        sa4=257.066n sb1=140.763n sb2=271.882n sb3=502.23n spa=100n \
+        spa1=100n spa2=100n spa3=100n sap=138.199n sapb=175.144n \
+        spba=135.489n spba1=138.714n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M46 (net21 VOCREF net23 VSS) nch_ulvt_mac l=80n w=6u multi=2 nf=6 \
+        sd=100n ad=3e-13 as=3.5e-13 pd=6.6u ps=8.7u nrd=0.076404 \
+        nrs=0.076404 sa=295.19n sb=295.19n sa1=140.763n sa2=271.882n \
+        sa3=502.23n sa4=257.066n sb1=140.763n sb2=271.882n sb3=502.23n \
+        spa=100n spa1=100n spa2=100n spa3=100n sap=138.199n sapb=175.144n \
+        spba=135.489n spba1=138.714n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M15 (net19 net19 VSS VSS) nch_ulvt_mac l=80n w=1.2u multi=2 nf=1 \
+        sd=100n ad=9e-14 as=9e-14 pd=2.55u ps=2.55u nrd=0.236374 \
+        nrs=0.236374 sa=75.0n sb=75.0n sa1=75.0n sa2=75.0n sa3=75.0n \
+        sa4=75.0n sb1=75.0n sb2=75.0n sb3=75.0n spa=100n spa1=100n \
+        spa2=100n spa3=100n sap=91.9776n sapb=120.93n spba=122.963n \
+        spba1=126.428n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M3 (VBIAS2 VBIAS2 net19 VSS) nch_ulvt_mac l=80n w=1.2u multi=2 nf=1 \
+        sd=100n ad=9e-14 as=9e-14 pd=2.55u ps=2.55u nrd=0.236374 \
+        nrs=0.236374 sa=75.0n sb=75.0n sa1=75.0n sa2=75.0n sa3=75.0n \
+        sa4=75.0n sb1=75.0n sb2=75.0n sb3=75.0n spa=100n spa1=100n \
+        spa2=100n spa3=100n sap=91.9776n sapb=120.93n spba=122.963n \
+        spba1=126.428n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M42 (VON net18 VSS VSS) nch_ulvt_mac l=100n w=1.25u multi=12 nf=1 \
+        sd=120.0n ad=1.1875e-13 as=1.1875e-13 pd=2.69u ps=2.69u \
+        nrd=0.231965 nrs=0.231965 sa=95.0n sb=95.0n sa1=95.0n sa2=95.0n \
+        sa3=95.0n sa4=95.0n sb1=95.0n sb2=95.0n sb3=95.0n spa=120.0n \
+        spa1=120.0n spa2=120.0n spa3=120.0n sap=112.128n sapb=128.193n \
+        spba=134.907n spba1=139.642n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M36 (VOP net17 VSS VSS) nch_ulvt_mac l=100n w=1.25u multi=12 nf=1 \
+        sd=120.0n ad=1.1875e-13 as=1.1875e-13 pd=2.69u ps=2.69u \
+        nrd=0.231965 nrs=0.231965 sa=95.0n sb=95.0n sa1=95.0n sa2=95.0n \
+        sa3=95.0n sa4=95.0n sb1=95.0n sb2=95.0n sb3=95.0n spa=120.0n \
+        spa1=120.0n spa2=120.0n spa3=120.0n sap=112.128n sapb=128.193n \
+        spba=134.907n spba1=139.642n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M34 (VON1 VBIAS2 net17 VSS) nch_ulvt_mac l=80n w=1.5u multi=1 nf=1 \
+        sd=100n ad=1.125e-13 as=1.125e-13 pd=3.15u ps=3.15u nrd=0.201283 \
+        nrs=0.201283 sa=75.0n sb=75.0n sa1=75.0n sa2=75.0n sa3=75.0n \
+        sa4=75.0n sb1=75.0n sb2=75.0n sb3=75.0n spa=100n spa1=100n \
+        spa2=100n spa3=100n sap=91.9776n sapb=120.93n spba=122.963n \
+        spba1=126.428n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M40 (VOP1 VBIAS2 net18 VSS) nch_ulvt_mac l=80n w=1.5u multi=1 nf=1 \
+        sd=100n ad=1.125e-13 as=1.125e-13 pd=3.15u ps=3.15u nrd=0.201283 \
+        nrs=0.201283 sa=75.0n sb=75.0n sa1=75.0n sa2=75.0n sa3=75.0n \
+        sa4=75.0n sb1=75.0n sb2=75.0n sb3=75.0n spa=100n spa1=100n \
+        spa2=100n spa3=100n sap=91.9776n sapb=120.93n spba=122.963n \
+        spba1=126.428n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M0 (net22 net22 VDD VDD) pch_ulvt_mac l=80n w=1.2u multi=2 nf=1 \
+        sd=100n ad=9e-14 as=9e-14 pd=2.55u ps=2.55u nrd=0.135214 \
+        nrs=0.135214 sa=75.0n sb=75.0n sa1=75.0n sa2=75.0n sa3=75.0n \
+        sa4=75.0n sb1=75.0n sb2=75.0n sb3=75.0n spa=100n spa1=100n \
+        spa2=100n spa3=100n sap=91.9776n sapb=120.93n spba=122.963n \
+        spba1=126.428n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M2 (VBIAS1 VBIAS1 net22 VDD) pch_ulvt_mac l=80n w=1.2u multi=2 nf=1 \
+        sd=100n ad=9e-14 as=9e-14 pd=2.55u ps=2.55u nrd=0.135214 \
+        nrs=0.135214 sa=75.0n sb=75.0n sa1=75.0n sa2=75.0n sa3=75.0n \
+        sa4=75.0n sb1=75.0n sb2=75.0n sb3=75.0n spa=100n spa1=100n \
+        spa2=100n spa3=100n sap=91.9776n sapb=120.93n spba=122.963n \
+        spba1=126.428n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M43 (VON VOP1 VDD VDD) pch_ulvt_mac l=100n w=1.25u multi=12 nf=1 \
+        sd=120.0n ad=1.1875e-13 as=1.1875e-13 pd=2.69u ps=2.69u \
+        nrd=0.091245 nrs=0.091245 sa=95.0n sb=95.0n sa1=95.0n sa2=95.0n \
+        sa3=95.0n sa4=95.0n sb1=95.0n sb2=95.0n sb3=95.0n spa=120.0n \
+        spa1=120.0n spa2=120.0n spa3=120.0n sap=112.128n sapb=128.193n \
+        spba=134.907n spba1=139.642n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M44 (VOP VON1 VDD VDD) pch_ulvt_mac l=100n w=1.25u multi=12 nf=1 \
+        sd=120.0n ad=1.1875e-13 as=1.1875e-13 pd=2.69u ps=2.69u \
+        nrd=0.091245 nrs=0.091245 sa=95.0n sb=95.0n sa1=95.0n sa2=95.0n \
+        sa3=95.0n sa4=95.0n sb1=95.0n sb2=95.0n sb3=95.0n spa=120.0n \
+        spa1=120.0n spa2=120.0n spa3=120.0n sap=112.128n sapb=128.193n \
+        spba=134.907n spba1=139.642n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M33 (net17 VBIAS1 VON1 VDD) pch_ulvt_mac l=80n w=1.5u multi=1 nf=1 \
+        sd=100n ad=1.125e-13 as=1.125e-13 pd=3.15u ps=3.15u nrd=0.115534 \
+        nrs=0.115534 sa=75.0n sb=75.0n sa1=75.0n sa2=75.0n sa3=75.0n \
+        sa4=75.0n sb1=75.0n sb2=75.0n sb3=75.0n spa=100n spa1=100n \
+        spa2=100n spa3=100n sap=91.9776n sapb=120.93n spba=122.963n \
+        spba1=126.428n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    M41 (net18 VBIAS1 VOP1 VDD) pch_ulvt_mac l=80n w=1.5u multi=1 nf=1 \
+        sd=100n ad=1.125e-13 as=1.125e-13 pd=3.15u ps=3.15u nrd=0.115534 \
+        nrs=0.115534 sa=75.0n sb=75.0n sa1=75.0n sa2=75.0n sa3=75.0n \
+        sa4=75.0n sb1=75.0n sb2=75.0n sb3=75.0n spa=100n spa1=100n \
+        spa2=100n spa3=100n sap=91.9776n sapb=120.93n spba=122.963n \
+        spba1=126.428n dfm_flag=0 spmt=1.11111e+15 spomt=0 \
+        spomt1=1.11111e+60 spmb=1.11111e+15 spomb=0 spomb1=1.11111e+60
+    R3 (VOCREF VSS) resistor r=1G
+    R1 (VOC VON) resistor r=100K
+    R0 (VOP VOC) resistor r=100K
+    R2 (VDD VOCREF) resistor r=1G
+    R8 (VBP1 VBN1) resistor r=1K
+    C5 (net9 VON) capacitor c=180f
+    C4 (net8 VOP) capacitor c=180f
+    C3 (net18 VON) capacitor c=70f
+    C2 (VOP1 VON) capacitor c=70f
+    C1 (net17 VOP) capacitor c=70f
+    C0 (VON1 VOP) capacitor c=70f
+ends OTA

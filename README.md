@@ -1,6 +1,14 @@
 # Analog_Design_Test_OPAMP
 运放的前后仿测试仿真
 
+## 第五轮 · 180 nm 参考拓扑移植
+
+依据 28 nm 折叠共源共栅 / Class-AB 网表重新定尺，保留直接移植对照，并验证适配版在 1.1 V、0.75 V 外部输入共模下的表现。标称 0.5% 建立为 7.95 / 8.03 ns，40 个 PVT 压力组合最慢为 9.93 ns。
+
+[设计与验证记录](round5/README.md) · [Spectre 网表](round5/ota.scs) · [SPICE 网表](round5/ota.cir) · [性能曲线](round5/performance.pdf)
+
+[第五轮设计推导与扫描](round5/review/design_review_zh.pdf) · [RNL 原理图与直流工作点](round5/review/rnl_schematics_zh.pdf) · [共模与抑制比复核](round5/review/README.md)
+
 ## 第四版 OTA
 
 [分级设计记录与版本对照](round4/README.md) · [四页报告](round4/design.pdf) · [第一级](round4/stage1.cir) · [第二级](round4/stage2.cir) · [整机 SPICE 网表](round4/ota.cir) · [RNL](round4/ota.rnl.sp) · [矢量原理图](round4/ota.rnl.svg) · [完整仿真审核包](https://github.com/DestinySky1/Analog_Design_Test_OPAMP/releases/download/v0.2.0/round4-review.zip)
