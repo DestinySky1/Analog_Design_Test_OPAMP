@@ -16,7 +16,9 @@ def rows(name):
 def vec(data,key):
     return np.array([float(r[key]) for r in data])
 def save(fig,name):
-    fig.savefig(HERE/(name+".svg"),bbox_inches="tight",pad_inches=.05)
+    path=HERE/(name+".svg")
+    fig.savefig(path,bbox_inches="tight",pad_inches=.05,metadata={"Date":None})
+    path.write_text("\n".join(line.rstrip() for line in path.read_text().splitlines())+"\n")
     plt.close(fig)
 def line(ax,x,y,label=None,color="#164a68"):
     ax.plot(x,y,lw=1.65,label=label,color=color)
@@ -25,7 +27,7 @@ def limit(ax,y):
 def pair():
     return plt.subplots(1,2,figsize=(7.25,2.25),layout="constrained")
 plt.rcParams.update({"font.family":"DejaVu Sans","font.size":8,"axes.spines.right":False,
-                     "axes.spines.top":False,"axes.grid":True,"grid.alpha":.23,"svg.fonttype":"none"})
+                     "axes.spines.top":False,"axes.grid":True,"grid.alpha":.23,"svg.fonttype":"none","svg.hashsalt":"ota-round6"})
 n = np.load(DATA/"nominal.npz")
 dc=rows("input")
 swing=rows("swing")
