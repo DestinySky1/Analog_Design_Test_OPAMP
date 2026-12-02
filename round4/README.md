@@ -1,12 +1,12 @@
 # 第四版 OTA：从单管到整机
 
-[四页 IEEE 报告](design.pdf) · [第一级网表](stage1.cir) · [第二级网表](stage2.cir) · [整机网表](ota.cir) · [RNL 源文件](ota.rnl.sp) · [矢量原理图](ota.rnl.svg) · [在 Viewer 打开](https://rich-netlist.github.io/rnl/viewer/?url=https%3A%2F%2Fraw.githubusercontent.com%2FDestinySky1%2FAnalog_Design_Test_OPAMP%2Fv0.2.0%2Fround4%2Fota.rnl.sp&level=ota)
+[四页 IEEE 报告](reports/design.pdf) · [第一级网表](netlists/stage1.cir) · [第二级网表](netlists/stage2.cir) · [整机网表](netlists/ota.cir) · [RNL 源文件](schematics/ota.rnl.sp) · [矢量原理图](schematics/ota.rnl.svg) · [在 Viewer 打开](https://rich-netlist.github.io/rnl/viewer/?url=https%3A%2F%2Fraw.githubusercontent.com%2FDestinySky1%2FAnalog_Design_Test_OPAMP%2Fv0.2.0%2Fround4%2Fota.rnl.sp&level=ota)
 
 ## 单管先扫什么
 
 第五章第 13–15、19 页给出从跨导效率、速度和电流密度定尺的方法。参考答案的第一级为折叠共源共栅，第二级为 Hogervorst Class-AB，输入、输出管取 18、15 V⁻¹。第四版沿用第三版的 NMOS 差分输入对、PMOS 有源负载、两路共模检测，并从参考答案引入互补输出驱动的思路。M9/M10 与各自的 PMOS 接同一信号栅，额外的 M7/M8 用于调节输出共模。第一级用单层有源负载，避免在 1.1 V 电源下增加一层共源共栅管所需的压降；所需的直流增益由两级分担。参考答案使用 45 nm，以下数字均来自用户提供的 180 nm 模型。
 
-使用画宽 10 µm 的单管，扫描 7 个 L、12 个漏压和 67 个栅压。TT 27 °C 的 NMOS 还扫 4 个体偏，PMOS 源体短接。为给尾管和输出驱动支路定界，分别补了 SS 85 °C 的 NMOS、FF −25 °C 的 NMOS/PMOS。77 个偏置测试台共得到 61,908 个单管工作点。在每个点提取 ID、gm、gds、VDSAT 以及由 1 MHz 栅极交流电流求出的 Cgg。由此得到 gm/ID、ID/W、gm/gds 和近似 fT。长度由增益和速度预算约束，宽度按 W = ID/(ID/W) 算出，画宽取整到 0.1 µm。数组的轴为 L、体偏、漏压、栅压、测量量，电流使用幅值；字段和单位见脚本。[单管表](devices.npz) · [扫描脚本](../sim/round4/devices.py) · [选中工作点及分级增益图](sizing.pdf)
+使用画宽 10 µm 的单管，扫描 7 个 L、12 个漏压和 67 个栅压。TT 27 °C 的 NMOS 还扫 4 个体偏，PMOS 源体短接。为给尾管和输出驱动支路定界，分别补了 SS 85 °C 的 NMOS、FF −25 °C 的 NMOS/PMOS。77 个偏置测试台共得到 61,908 个单管工作点。在每个点提取 ID、gm、gds、VDSAT 以及由 1 MHz 栅极交流电流求出的 Cgg。由此得到 gm/ID、ID/W、gm/gds 和近似 fT。长度由增益和速度预算约束，宽度按 W = ID/(ID/W) 算出，画宽取整到 0.1 µm。数组的轴为 L、体偏、漏压、栅压、测量量，电流使用幅值；字段和单位见脚本。[单管表](results/devices.npz) · [扫描脚本](tb/devices.py) · [选中工作点及分级增益图](figures/sizing.pdf)
 
 ## 两级如何独立定尺
 
@@ -25,7 +25,7 @@
 | Mref 参考管 | 14.1/0.60 | 15.22（热慢） | 1.474（热慢） | 20.78 |
 | Mtail 尾管 | 94.8/0.60 | 14.89（热慢） | 1.315（热慢） | 126.97 |
 
-[完整计算参数与单级实测](stages.json) · [第一级复数频响](stage1_gain.txt) · [第二级复数频响](stage2_gain.txt) · [分级定尺脚本](../sim/round4/stages.py)
+[完整计算参数与单级实测](design/stages.json) · [第一级复数频响](results/stage1_gain.txt) · [第二级复数频响](results/stage2_gain.txt) · [分级定尺脚本](tb/stages.py)
 
 ## 合并后发现了什么
 
@@ -35,7 +35,7 @@
 | 直驱初版标称已能建立，SS 85 °C 静差约 0.554%。增益预算提高后，1.2 V、FF、−25 °C 的输出共模跌至 0.044 V。 | 在两个局部级间重新分配增益，并用快角查表限制直驱管静态电流。最终 40 个组合下的输出共模为 0.502–0.657 V。 |
 | 限流后加重了第二级的栅负载，原跨导及补偿在标称只有 59.04° 相位裕度。提高输出跨导、改用 270 fF 后裕度充足，但热角最慢上升仍为 10.74 ns。 | 保持两个局部级的尺寸，缩小 Cc 至 245 fF，提高零点至约 274 MHz。按 Rz = 1/gm2 + 1/(2π Cc fz) 得 2.81 kΩ，随后重新执行完整整机验证。 |
 
-[五个中间方案的网表与分级参数](history/) · [五次迭代的整机测量、原始测试网表、频响、阶跃与日志](../audit/round4-history.zip) · [最终整机指标](metrics.json)
+[五个中间方案的网表与分级参数](design/history/) · [五次迭代的整机测量、原始测试网表、频响、阶跃与日志](design/history/round4-history.zip) · [最终整机指标](results/metrics.json)
 
 ## 与第三版对照
 
@@ -53,7 +53,7 @@
 
 第四版标称较差边沿静差 0.3931%，10 ns 动差 0.0310%。五种工艺条件 × 两档电源 × 四个温度共 40 组的最小差模相位裕度 68.11°，最慢建立 8.76 ns；10 ns 相对理想阶跃的总误差最大 0.463%。20 个失配样本的最慢建立 6.30 ns。整机附加测试覆盖各管饱和余量、连续温度/电源/输入共模扫描、大信号输出级电流和输出共模、失配电流及共模环路。两个内部共模环路最差裕度分别为 72.11° 和 75.96°。外部共模探针在 1 Hz–10 GHz 没有 0 dB 交越。供电电压扫描 1.1–1.2 V，温度 −25 至 85 °C，输入共模 0–1.1 V。标称测了全部手册项目，PVT 和失配逐例测差模环路、偏置及阶跃。工艺角使用迁移率 ±12%、阈值 ±25 mV，失配仅含独立阈值扰动。统计结果以这些假设为限。
 
-[40 点 PVT](pvt.csv) · [逐管偏置](pvt_dc.csv) · [20 个失配样本](mismatch.csv) · [失配电流和输出失调](monte_carlo.csv) · [共模探针](cm_loops.csv) · [大信号电流波形](large_signal.npz) · [发布页与原始仿真包](https://github.com/DestinySky1/Analog_Design_Test_OPAMP/releases/tag/v0.2.0)
+[40 点 PVT](results/pvt.csv) · [逐管偏置](results/pvt_dc.csv) · [20 个失配样本](results/mismatch.csv) · [失配电流和输出失调](results/monte_carlo.csv) · [共模探针](results/cm_loops.csv) · [大信号电流波形](results/large_signal.npz) · [发布页与原始仿真包](https://github.com/DestinySky1/Analog_Design_Test_OPAMP/releases/tag/v0.2.0)
 
 独立网表的子电路名称分别为 `stage1` 和 `stage2`，可在同一个测试台中同时引用。整机子电路名为 `ota`，其内部含两个级的元件以及两条串联 RC 补偿支路。复核时还用两个独立子电路和相同的补偿支路搭了分层网表；在标称 200 ns 瞬态中，分层与展开网表导出的差分输出逐点一致。该测试在历史数据包的 hierarchical 目录中。
 
@@ -62,9 +62,9 @@
 在仓库根目录使用 ngspice、Python、NumPy、Matplotlib。下面的命令从原模型开始，第三条命令的输出包含所有生成的测试网表、模型、原始数值和仿真日志。发布附件 round4-review.zip 采用相同目录结构。
 
 ```sh
-export PYTHONPATH=sim
-python3 sim/round4/devices.py round4-replay/scan
-python3 sim/round4/stages.py round4-replay/scan/devices.npz round4-replay/stages
-python3 sim/round4/verify.py round4-replay/stages/ota.cir round4-replay/review
-python3 sim/round4/check.py round4-replay
+export PYTHONPATH=sim:round3/tb
+python3 round4/tb/devices.py round4-replay/scan
+python3 round4/tb/stages.py round4-replay/scan/devices.npz round4-replay/stages
+python3 round4/tb/verify.py round4-replay/stages/ota.cir round4-replay/review
+python3 round4/tb/check.py round4-replay
 ```

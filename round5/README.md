@@ -2,9 +2,9 @@
 
 在项目给定的 180 nm BSIM3v3 模型、1.1 V 电源、0.75 V 外部输入共模和 27 °C 下，适配版对 250 mV 差分阶跃的上升 / 下降 0.5% 建立时间为 **7.95 / 8.03 ns**。40 个 PVT 压力组合中的最慢边沿为 **9.934 ns**。标称开环增益相对第四轮提高 12.35 dB，代价是静态功耗从 0.499 mW 增至 0.905 mW，积分输出噪声从 481 µV 增至 597 µV rms。
 
-[180 nm Spectre 子电路](ota.scs) · [仿真用 SPICE 子电路](ota.cir) · [晶体管级总图](schematics/ota.svg) · [性能曲线 PDF](performance.pdf) · [标称数据](metrics.json) · [仿真证据 ZIP](evidence.zip)
+[180 nm Spectre 子电路](netlists/ota.scs) · [仿真用 SPICE 子电路](netlists/ota.cir) · [晶体管级总图](schematics/ota.svg) · [性能曲线 PDF](figures/performance.pdf) · [标称数据](results/metrics.json) · [仿真证据 ZIP](results/evidence.zip)
 
-[中文设计推导、单管扫描与四版迭代](review/design_review_zh.pdf) · [按参考报告重绘的 RNL 参数和工作点图册](review/rnl_schematics_zh.pdf) · [输入／输出共模与双电源轨抑制的完整复核](review/README.md)
+[中文设计推导、单管扫描与四版迭代](reports/design_review_zh.pdf) · [按参考报告重绘的 RNL 参数和工作点图册](reports/rnl_schematics_zh.pdf) · [输入／输出共模与双电源轨抑制的完整复核](reports/review.md)
 
 ## 同一测试台下的三版比较
 
@@ -17,13 +17,13 @@
 | 输出噪声，100 kHz–100 GHz | 480.8 µV rms | 1848.3 µV rms | 597.0 µV rms |
 | 静态功耗，含偏置和 CMFB | 498.9 µW | 411.3 µW | 904.9 µW |
 
-第四轮取自仓库已有结果。第五轮两列均为本次 ngspice 44.2 前仿真。每端 Cs = 1 pF、Cf = 250 fF、CL = 250 fF；开环独立加载 450 fF。静态误差相对理想 250 mV 阶跃，建立时间要求进入并保持在实际终值 ±1.25 mV 内。直接移植版另用 2.5 µs 平台取得稳定终值，其真实静差为 1.16%。[第四轮数据](../round4/metrics.json) · [直接移植网表](direct_port/ota.cir) · [长短阶跃结果](direct_port/metrics.json)
+第四轮取自仓库已有结果。第五轮两列均为本次 ngspice 44.2 前仿真。每端 Cs = 1 pF、Cf = 250 fF、CL = 250 fF；开环独立加载 450 fF。静态误差相对理想 250 mV 阶跃，建立时间要求进入并保持在实际终值 ±1.25 mV 内。直接移植版另用 2.5 µs 平台取得稳定终值，其真实静差为 1.16%。[第四轮数据](../round4/results/metrics.json) · [直接移植网表](netlists/direct_port/ota.cir) · [长短阶跃结果](results/direct_port/metrics.json)
 
 ## 参考设计保留了什么
 
 附件的六个引脚依次为 `VDD VIN VIP VON VOP VSS`，内部有 53 只 MOS、5 只电阻和 6 只电容。M12/M13 是唯一的输入差分对，M1/M10 与上下级联支路汇合折叠电流。M33/M34 和 M41/M40 构成两组浮动电平移位，驱动漏极相连的互补共源输出管。R0/R1 取两端平均，M45/M46 与半电源参考比较，M64 注入输入级尾电流。附件中的 14 只 ULVT MOS 在目标模型中均按极性映射为标准阈值器件。
 
-直接移植版逐只保留附件的 D/G/S/B 和无源端点，包括 M24 的局部体端。所有 MOS 按 180 nm 单管工作点重新定尺。在 0.75 V 外部输入共模下，直接移植的 M12/M13 源极目标为 1.065 V，只有 0.315 V 的栅源电压幅值。每只输入管要承载 32 µA，单管总画宽达到 10,076.51 µm。如此大的输入电容使低频差模环路增益降至 38.65 dB。[直接移植定尺记录](direct_port/sizing.csv)
+直接移植版逐只保留附件的 D/G/S/B 和无源端点，包括 M24 的局部体端。所有 MOS 按 180 nm 单管工作点重新定尺。在 0.75 V 外部输入共模下，直接移植的 M12/M13 源极目标为 1.065 V，只有 0.315 V 的栅源电压幅值。每只输入管要承载 32 µA，单管总画宽达到 10,076.51 µm。如此大的输入电容使低频差模环路增益降至 38.65 dB。[直接移植定尺记录](results/direct_port/sizing.csv)
 
 适配版保留原有 53 只 MOS、偏置支路、两条浮动驱动和六条补偿路径，做了以下电路改动。
 
@@ -34,11 +34,11 @@
 
 新版按参考报告图 1、图 2 手工布置晶体管、电源轨、局部连线和结点。第一级偏置的三列器件与参考分压共页，M54/M58 与浮动驱动和推挽管共页，六条补偿支路接回相应的折叠或输出节点。五个原有功能区在总图中保留原报告的阅读顺序，新增的四管输入移位级另列。原网表和 180 nm 版的差异详见上文。
 
-[RNL 0.4 可编辑整机网表](schematics/ota.sp) · [偏置](schematics/cascode_bias.svg) · [第一级](schematics/folded_stage.svg) · [推挽第二级](schematics/push_pull.svg) · [共模反馈](schematics/cm_feedback.svg) · [驱动偏置](schematics/driver_bias.svg) · [新增输入移位](schematics/input_shift.svg) · [尺寸和工作点图册](review/rnl_schematics_zh.pdf)
+[RNL 0.4 可编辑整机网表](schematics/ota.sp) · [偏置](schematics/cascode_bias.svg) · [第一级](schematics/folded_stage.svg) · [推挽第二级](schematics/push_pull.svg) · [共模反馈](schematics/cm_feedback.svg) · [驱动偏置](schematics/driver_bias.svg) · [新增输入移位](schematics/input_shift.svg) · [尺寸和工作点图册](reports/rnl_schematics_zh.pdf)
 
 ## 从器件工作点到整机
 
-按指定 Skill v1.3.0 的规格分解、gm/Id 定尺、分级测量、补偿、CMFB 和整机验证流程执行。原网表的体偏以及偏置梯形支路的低 VDS 超出了第四轮查找表的部分轴范围，因此直接在目标模型上补测每只器件设计点的 D/G/S/B。以 10 µm 单管测 ID/W、gm/Id、gds 与 VDSAT，按 W = I目标 / (ID/W) 起算，再用实际宽度迭代。表中的 W 是总画宽；BSIM3 原生 Spectre 卡处理 XW，ngspice 方言转换在实例宽度扣除 10 nm。结面积按 0.25 µm 扩散长度估算。[指定 Skill 的固定版本](https://github.com/DestinySky1/OPAMP__SKILL/tree/83059664b25b345b42d6d628caa07f822d65b3ac) · [器件尺寸与查表](sizing.csv) · [整机工作点](devices.csv)
+按指定 Skill v1.3.0 的规格分解、gm/Id 定尺、分级测量、补偿、CMFB 和整机验证流程执行。原网表的体偏以及偏置梯形支路的低 VDS 超出了第四轮查找表的部分轴范围，因此直接在目标模型上补测每只器件设计点的 D/G/S/B。以 10 µm 单管测 ID/W、gm/Id、gds 与 VDSAT，按 W = I目标 / (ID/W) 起算，再用实际宽度迭代。表中的 W 是总画宽；BSIM3 原生 Spectre 卡处理 XW，ngspice 方言转换在实例宽度扣除 10 nm。结面积按 0.25 µm 扩散长度估算。[指定 Skill 的固定版本](https://github.com/DestinySky1/OPAMP__SKILL/tree/83059664b25b345b42d6d628caa07f822d65b3ac) · [器件尺寸与查表](results/sizing.csv) · [整机工作点](results/devices.csv)
 
 | 设计量 | 工作点或推导 |
 |---|---|
@@ -58,15 +58,15 @@
 - **启动与扰动**。标称电源和输入共模同步从零爬升。10 ns 和 1 µs 两种电源上升沿分别在上电后 2.43 / 3.34 µs 进入输出共模 ±2 mV、供电电流 ±2% 的双重窗口。另在标称、最慢建立角、最低共模裕度角及最慢失配样本，向每个输出同时注入 30 µA、5 ns 的负载脉冲，并记录恢复波形。
 - **剩余余量**。噪声积分从每十倍频程 80 点加密到 320 点，标称结果从 597.05 变为 597.08 µV rms，距 600 µV 上限仅约 2.9 µV。最大两项来自折叠节点电流沉 M8/M9，各贡献约 240 µV rms；各独立源按均方合成。最坏建立距 10 ns 上限约 66 ps。部分偏置管进入线性区，尤其 M48 的标称饱和余量约 −5.1 mV，跨 40 点最低 −38.8 mV；M49 和共模检测尾管 M59 的最低值分别为 −24.0 / −27.3 mV。40 点功耗为 0.532–2.273 mW。项目只提供一套标称模型，快慢角沿用迁移率 ±12%、阈值偏移幅值 25 mV 的假设。噪声为标称模型前仿真结果，统计样本量和应力角不能给出代工厂良率。版图布线、隔离阱与指分割寄生尚未提取。
 
-[PVT 逐例数据](pvt.csv) · [失配逐例数据](mismatch.csv) · [独立步长与共模扰动复核](crosschecks.csv) · [原始标称波形](nominal.npz)
+[PVT 逐例数据](results/pvt.csv) · [失配逐例数据](results/mismatch.csv) · [独立步长与共模扰动复核](results/crosschecks.csv) · [原始标称波形](results/nominal.npz)
 
 ## 复现
 
-电气测量在 Codex Cloud 中执行。仓库的 `round5/` 目录包含网表、报告、结果和[原始 28 nm 参考网表](OTA_schematic.scs)，模型在 `model/`。Spectre 子电路供 Virtuoso / Spectre 导入；测量使用 ngspice 44.2。Spectre 顶层先包含项目模型，再包含第五轮子电路，实例端序与附件一致。
+电气测量在 Codex Cloud 中执行。仓库的 `round5/` 目录包含网表、报告、结果和[原始 28 nm 参考网表](netlists/OTA_schematic.scs)，模型在 `model/`。Spectre 子电路供 Virtuoso / Spectre 导入；测量使用 ngspice 44.2。Spectre 顶层先包含项目模型，再包含第五轮子电路，实例端序与附件一致。
 
 ```spectre
 simulator lang=spectre
-include "../model/Modelfile_180n.scs"
+include "../../model/Modelfile_180n.scs"
 include "ota.scs"
 Xota (vdd vin vip von vop 0) OTA
 ```
@@ -74,10 +74,10 @@ Xota (vdd vin vip von vop 0) OTA
 在仓库根目录运行以下命令。前两行直接从交付网表重建结果，不依赖 28 nm 文件。第三行从参考网表重新定尺。第四行重建 RNL 图纸，需要 RNL core 0.6.3。Graphical Viewer 中可用 File → Open File 打开本地 RNL 源文件并选择 OTA 层。
 
 ```bash
-PYTHONPATH=sim python sim/round5/verify.py round5 /tmp/ota5/results /tmp/ota5/decks
-python sim/round5/figures.py /tmp/ota5/results
-PYTHONPATH=sim python sim/round5/size.py round5/OTA_schematic.scs /tmp/ota5/sized
-python sim/round5/schematic.py round5/ota.cir /tmp/ota5/drawings /tmp/ota5/rnl-work --rnl rnl
+PYTHONPATH=sim python round5/tb/verify.py round5 /tmp/ota5/results /tmp/ota5/decks
+python round5/tb/figures.py /tmp/ota5/results
+PYTHONPATH=sim python round5/tb/size.py round5/netlists/OTA_schematic.scs /tmp/ota5/sized
+python round5/tb/schematic.py round5/netlists/ota.cir /tmp/ota5/drawings /tmp/ota5/rnl-work --rnl rnl
 ```
 
-参考附件 SHA-256 为 `c75bf8c1061dfd01be69ef4eea3c8e92468e1e0cccb6246802de75307ee55f58`，目标 180 nm 模型文件的 SHA-256 为 `604bfd91088f04aad4bbf7be5fd4b68add942afdf3f401a4a8999c13ea2bf3da`。证据包内含标称和直接移植测试台、模型、仿真日志、原始输出，以及 40 个应力角和 20 个失配样本的复数频响、阶跃波形与器件工作点。[目标模型](../model/Modelfile_180n.scs) · [验证脚本](../sim/round5/verify.py) · [原理图 Viewer](https://rich-netlist.github.io/rnl/viewer/)
+参考附件 SHA-256 为 `c75bf8c1061dfd01be69ef4eea3c8e92468e1e0cccb6246802de75307ee55f58`，目标 180 nm 模型文件的 SHA-256 为 `604bfd91088f04aad4bbf7be5fd4b68add942afdf3f401a4a8999c13ea2bf3da`。证据包内含标称和直接移植测试台、模型、仿真日志、原始输出，以及 40 个应力角和 20 个失配样本的复数频响、阶跃波形与器件工作点。[目标模型](../model/Modelfile_180n.scs) · [验证脚本](tb/verify.py) · [原理图 Viewer](https://rich-netlist.github.io/rnl/viewer/)
