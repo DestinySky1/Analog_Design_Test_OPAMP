@@ -3,6 +3,8 @@
 
 ## 第五轮 · 180 nm 参考拓扑移植
 
+[第五轮轨到轨输入修订、输入／输出摆幅图和验证数据](round5/rail_to_rail/README.md) · [28 nm 参考网表](round5/reference/OTA_schematic.scs)
+
 依据 28 nm 折叠共源共栅 / Class-AB 网表重新定尺，保留直接移植对照，并验证适配版在 1.1 V、0.75 V 外部输入共模下的表现。标称 0.5% 建立为 7.95 / 8.03 ns，40 个 PVT 压力组合最慢为 9.93 ns。
 
 [设计与验证记录](round5/README.md) · [Spectre 网表](round5/ota.scs) · [SPICE 网表](round5/ota.cir) · [性能曲线](round5/performance.pdf)

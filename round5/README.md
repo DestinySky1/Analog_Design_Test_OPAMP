@@ -1,5 +1,7 @@
 # 第五轮 · 28 nm 折叠共源共栅 / Class-AB OTA 的 180 nm 移植
 
+**轨到轨输入修订**使用互补差分对和上下折叠支路。标称输入共模覆盖 0–1.100 V，差分输出摆幅为 ±1.020 V。以下旧版的增益和 10 ns 建立结果仅对应旧网表。[新版双图与设计说明](rail_to_rail/README.md) · [新版 Spectre 网表](rail_to_rail/ota.scs) · [28 nm 参考网表](reference/OTA_schematic.scs)
+
 在项目给定的 180 nm BSIM3v3 模型、1.1 V 电源、0.75 V 外部输入共模和 27 °C 下，适配版对 250 mV 差分阶跃的上升 / 下降 0.5% 建立时间为 **7.95 / 8.03 ns**。40 个 PVT 压力组合中的最慢边沿为 **9.934 ns**。标称开环增益相对第四轮提高 12.35 dB，代价是静态功耗从 0.499 mW 增至 0.905 mW，积分输出噪声从 481 µV 增至 597 µV rms。
 
 [180 nm Spectre 子电路](ota.scs) · [仿真用 SPICE 子电路](ota.cir) · [晶体管级总图](schematics/ota.svg) · [性能曲线 PDF](performance.pdf) · [标称数据](metrics.json) · [仿真证据 ZIP](evidence.zip)
@@ -76,7 +78,7 @@ Xota (vdd vin vip von vop 0) OTA
 ```bash
 PYTHONPATH=sim python sim/round5/verify.py round5 /tmp/ota5/results /tmp/ota5/decks
 python sim/round5/figures.py /tmp/ota5/results
-PYTHONPATH=sim python sim/round5/size.py /path/to/OTA_schematic.scs /tmp/ota5/sized
+PYTHONPATH=sim python sim/round5/size.py round5/reference/OTA_schematic.scs /tmp/ota5/sized
 python sim/round5/schematic.py round5/ota.cir /tmp/ota5/drawings /tmp/ota5/rnl-work --rnl rnl
 ```
 
