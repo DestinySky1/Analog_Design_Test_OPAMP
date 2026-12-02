@@ -72,8 +72,8 @@ jobs:
           PY
       - name: Rebuild report
         run: |
-          python3 report/figures.py
-          cd report
+          python3 round3/figures.py
+          cd round3
           rm -f ota.pdf
           pdflatex -halt-on-error -interaction=batchmode ota.tex
           pdflatex -halt-on-error -interaction=batchmode ota.tex
@@ -86,8 +86,8 @@ jobs:
           name: ota-review
           path: |
             replay/
-            report/ota.pdf
-            report/ota.log
+            round3/ota.pdf
+            round3/ota.log
   staged:
     runs-on: ubuntu-24.04
     container: debian:trixie
@@ -164,9 +164,9 @@ jobs:
               title="v0.1.2 · OTA 七项偏置与共模复核"
               notes="补测第三版 OTA 的 40 组逐管工作点、20 个失配样本、大信号与共模环路。四个假设 SS/SF、85 °C 工作点的尾管饱和余量为负，最低 −3.28 mV。bias-review.zip 含测试网表、模型假设、频响、瞬态和日志。原设计可按 v0.1.1 复现。见 [测量定义及边界](https://github.com/DestinySky1/Analog_Design_Test_OPAMP/blob/v0.1.2/audit/bias/README.md)。"
             fi
-            gh release create "$GITHUB_REF_NAME" --verify-tag --title "$title" --generate-notes --notes "$notes" bias-review.zip round3/ota.rnl.sp round3/ota.rnl.svg round3/ota.rnl.png verified-replay/report/ota.pdf audit/nominal.zip actions-replay.zip
+            gh release create "$GITHUB_REF_NAME" --verify-tag --title "$title" --generate-notes --notes "$notes" bias-review.zip round3/ota.rnl.sp round3/ota.rnl.svg round3/ota.rnl.png verified-replay/round3/ota.pdf audit/nominal.zip actions-replay.zip
           elif [ "$GITHUB_REF_NAME" = v0.1.1 ]; then
-            gh release create "$GITHUB_REF_NAME" --verify-tag --title "v0.1.1 · 最终 OTA 网表与原理图" --generate-notes --notes-file audit/schematic-release.md round3/ota.rnl.sp round3/ota.rnl.svg round3/ota.rnl.png verified-replay/report/ota.pdf audit/nominal.zip actions-replay.zip
+            gh release create "$GITHUB_REF_NAME" --verify-tag --title "v0.1.1 · 最终 OTA 网表与原理图" --generate-notes --notes-file audit/schematic-release.md round3/ota.rnl.sp round3/ota.rnl.svg round3/ota.rnl.png verified-replay/round3/ota.pdf audit/nominal.zip actions-replay.zip
           else
-            gh release create "$GITHUB_REF_NAME" --verify-tag --title "v0.1.0 · 180 nm 全差分 OTA 三轮设计" --notes-file audit/release-notes.md verified-replay/report/ota.pdf audit/nominal.zip actions-replay.zip
+            gh release create "$GITHUB_REF_NAME" --verify-tag --title "v0.1.0 · 180 nm 全差分 OTA 三轮设计" --notes-file audit/release-notes.md verified-replay/round3/ota.pdf audit/nominal.zip actions-replay.zip
           fi
