@@ -1,8 +1,8 @@
 # Analog_Design_Test_OPAMP
 
-本项目记录全差分运放（OTA）的六轮设计与仿真。Round6 在 180 nm 互补输入 OTA 上采用单个全局输出共模反馈，驱动两组并联尾管。
+本项目记录全差分运放（OTA）的七轮设计与仿真。Round7 在 180 nm 全差分 Class-AB OTA 上比较跨尾电流镜和折叠节点辅助支路，并复测全轨输入与闭环动态。
 
-[第六轮设计报告](round6/reports/ota.pdf) · [原理图](round6/schematics/ota.svg) · [测量与复现](round6/README.md)
+[第七轮设计报告](round7/reports/bias_steering/ota.pdf) · [原理图](round7/schematics/bias_steering/ota.svg) · [测量与复现](round7/README.md)
 
 ## 轮次导航
 
@@ -14,6 +14,7 @@
 | Round4 | 按 gm/ID 分级定尺，再验证组合后的整机 | [分级设计记录](round4/README.md) · [报告](round4/reports/design.pdf) |
 | Round5 | 在 180 nm 实现互补折叠轨到轨输入，验证输入共模范围与差分输出摆幅 | [本轮入口](round5/README.md) · [轨到轨设计报告](round5/reports/rail_to_rail_design_zh.pdf) |
 | Round6 | 单环尾电流共模反馈、五管偏置与 VOCREF 辅助管对照 | [本轮入口](round6/README.md) · [中文报告](round6/reports/ota.pdf) |
+| Round7 | 单环 Class-AB、MOS 偏压辅助管、全轨与共模稳定性实验 | [本轮入口](round7/README.md) · [中文报告](round7/reports/bias_steering/ota.pdf) |
 
 ## 文件放在哪里
 

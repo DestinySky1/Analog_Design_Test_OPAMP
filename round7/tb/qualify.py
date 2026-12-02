@@ -64,12 +64,13 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("work",type=Path)
     parser.add_argument("--results",type=Path,required=True)
+    parser.add_argument("--netlist",type=Path,default=ROUND/"netlists/ota.cir")
     parser.add_argument("--jobs",type=int,default=4)
     parser.add_argument("--suite",choices=("all","controls","range","dynamic","mismatch"),default="all")
     args=parser.parse_args()
     out=args.results
     out.mkdir(parents=True,exist_ok=True)
-    source=(ROUND/"netlists/ota.cir").read_text()
+    source=args.netlist.read_text()
     with ThreadPoolExecutor(args.jobs) as pool:
         if args.suite in ("all","controls"):
             def compare(key):
