@@ -130,7 +130,6 @@
 <g data-id="a usage of $JUNCTION"><circle cx="1274.00" cy="868.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
 <g data-id="a usage of $JUNCTION"><circle cx="854.00" cy="574.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
 <g data-id="a usage of $JUNCTION"><circle cx="1862.00" cy="966.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
-<g data-id="a usage of $JUNCTION"><circle cx="1274.00" cy="266.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
 <g data-id="a usage of $JUNCTION"><circle cx="1274.00" cy="308.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
 <g data-id="a usage of $JUNCTION"><circle cx="1456.00" cy="266.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
 <g data-id="a usage of $JUNCTION"><circle cx="2324.00" cy="602.00" r="5.29" fill="#1d1d1f" stroke="none"/></g>
@@ -218,9 +217,7 @@
 <g data-id="a wire"><path d="M2564.80,1064.00 L2590.00,1064.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
 <g data-id="a wire"><path d="M1498.00,140.00 L1523.20,140.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
 <g data-id="a wire"><path d="M1612.80,140.00 L1638.00,140.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
-<g data-id="a wire"><path d="M1274.00,168.00 L1274.00,266.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
-<g data-id="a wire"><path d="M1274.00,266.00 L1274.00,308.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
-<g data-id="a wire"><path d="M1274.00,266.00 L1456.00,266.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
+<g data-id="a wire"><path d="M1274.00,168.00 L1274.00,308.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
 <g data-id="a wire"><path d="M1274.00,308.00 L1274.00,378.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
 <g data-id="a wire"><path d="M1274.00,308.00 L1456.00,308.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
 <g data-id="a wire"><path d="M1274.00,378.00 L1274.00,420.00" fill="none" stroke="#1d1d1f" stroke-width="2.24"/></g>
