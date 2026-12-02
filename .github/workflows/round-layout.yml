@@ -1,0 +1,17 @@
+name: Round directory convention
+on:
+  pull_request:
+  merge_group:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  layout:
+    name: round-layout
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the directory convention
+        run: python3 .github/scripts/check_round_layout.py
+      - name: Verify accepted and rejected layouts
+        run: python3 -m unittest discover -s .github/scripts -p 'test_round_layout.py'
