@@ -1,8 +1,8 @@
 # 第五轮设计与共模复核
 
-[设计说明（7 页 PDF）](design_review_zh.pdf) · [RNL 尺寸与工作点图册（11 页 PDF）](rnl_schematics_zh.pdf) · [五区总图 PNG](rnl_overview.png) · [RNL 可编辑源文件](../schematics/ota.sp)
+[设计说明（7 页 PDF）](design_review_zh.pdf) · [RNL 尺寸与工作点图册（14 页 PDF）](rnl_schematics_zh.pdf) · [五区总图 PNG](rnl_overview.png) · [RNL 可编辑源文件](../schematics/ota.sp)
 
-设计说明从反馈和建立误差推导到电流预算、真实体偏下的 180 nm 单管扫描、宽度回代、两级和补偿，再列出四版电路的同台复跑。图册按用户所附报告的图 1、图 2 排列第一级偏置、第一级放大、第二级偏置、第二级放大和共模反馈。芯片的输入跟随器和六条补偿支路另有分图。MOS 体端以 RNL 源文件中 D/G/S/B 的第四端为准。
+设计说明从反馈和建立误差推导到电流预算、真实体偏下的 180 nm 单管扫描、宽度回代、两级和补偿，再列出四版电路的同台复跑。图册按用户所附报告的图 1、图 2 排列第一级偏置、第一级放大、第二级偏置、第二级放大和共模反馈。第 1、2 页的尺寸图、工作点图共用相同布局。C4/C5 及其串联电阻在第一级，C0–C3 及其串联电阻在第二级。第 3–12 页按五区逐一放大，第 13–14 页为适配版新增的四管输入移位级。MOS 体端以 RNL 源文件中 D/G/S/B 的第四端为准。
 
 ## 测量条件与数据
 
@@ -14,15 +14,16 @@
 | 交叉范围与动态 | [标称二维 DC](joint_dc.npz)，10 mV 网格，键为 vic_V、vref_V、voc_V、gain_VV、qualified。[标称 46 个动态工作点](operating_points.csv)分别沿原始参考和原始输入的两条轴向切线测量。 |
 | CMRR / PSRR | [40 个匹配压力角和 20 个失配样本](rejection.csv)。每例给出 7 个频点。cm、plus、minus 分别激励两输入共模、VDD、VSS。diff 表示信号和干扰均看 VOP−VON，vop 表示均看 VOP，legacy 是原报告的差分信号／单端干扰定义。匹配电路的差分干扰理想抵消，差分抑制列留空。20 个独立阈值失配样本按各自直流失调校正。 |
 | 仿真底稿 | [复数频响、扫描、阶跃与测试台](review_waveforms.zip)。common_mode/ 每个 AC 文件保存频率和四次激励的复数输出，数组两行依次为 VOP、VON；DC 文件含正扫工作点和反扫共模。design_trace/ 含单管测试台、四版整机波形与逐例指标。 |
-| 图纸核对 | [RNL 规则检查和连接核对](rnl_check.txt)。八个子电路展开后的六端引脚顺序、所有器件的模型、D/G/S/B、R/C 端点与数值、W/L 均与整机仿真网表一致。[尺寸覆盖图](annotated/size)和[工作点覆盖图](annotated/op)保留矢量。 |
+| 图纸核对 | [RNL 规则检查和连接核对](rnl_check.txt)。平铺 RNL 的六端引脚顺序及全部 80 个器件参数与整机网表一致。逐线核对了引脚、网名和结点。分别运行两份网表，比较了 42 个节点、57 个器件工作点及 271 个交流频点。[标称直流标注数据](schematic_op.csv)给出端口有符号 VGS、VDS 以及阈值和饱和电压的绝对值。[尺寸覆盖图](annotated/size)和[工作点覆盖图](annotated/op)保留矢量。 |
 
 ## 复现
 
-在审阅包根目录运行。ngspice 44.2 和 Python / NumPy 用于电气仿真，RNL core 0.6.3 用于生成图纸。参考报告 PDF 的 SHA-256 是 `c193b63de6f78e89dcafda88d35b5b4c820319f71407fb8df97e552ea190cb8b`。原始 28 nm 输入网表在包内的 `reference/` 目录。若重建到自选目录，先将两份中间版本网表复制到该目录的 `iterations/` 下。
+在审阅包根目录运行。ngspice 44.2 和 Python / NumPy 用于电气仿真，RNL core 0.6.3 用于生成图纸。图册使用 Inkscape、Ghostscript、PyMuPDF、fontTools 和 Noto Sans CJK SC。参考报告 PDF 的 SHA-256 是 `c193b63de6f78e89dcafda88d35b5b4c820319f71407fb8df97e552ea190cb8b`。原始 28 nm 输入网表在包内的 `reference/` 目录。若重建到自选目录，先将两份中间版本网表复制到该目录的 `iterations/` 下。
 
 ```bash
 PYTHONPATH=sim python sim/round5/design_trace.py round5 round5/review /tmp/ota5-trace reference/OTA_schematic.scs
 PYTHONPATH=sim python sim/round5/common_mode_review.py round5 round5/review /tmp/ota5-cm
 python sim/round5/schematic.py round5/ota.cir /tmp/ota5-sheets /tmp/ota5-rnl-work --rnl rnl
-python sim/round5/review_sheets.py /tmp/ota5-sheets round5/devices.csv /tmp/ota5-labelled
+PYTHONPATH=sim python sim/round5/schematic_op.py round5 /tmp/ota5-drawing-check
+PYTHONPATH=sim python sim/round5/reference_atlas.py round5 /tmp/ota5-atlas --rnl rnl
 ```

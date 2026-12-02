@@ -1,105 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1046" height="756" viewBox="-231.89 -441.87 1045.98 756.01" font-family="Noto Sans SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" style="font-kerning:none;font-variant-ligatures:none;text-spacing-trim:space-all;text-autospace:no-autospace">
-<rect class="backdrop" x="-186.89" y="-396.87" width="955.98" height="666.01" fill="#ffffff" />
-<g data-id="#M65"><path d="M-19.94,-261.77 L0.00,-261.77 L0.00,-280.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="#M65"><path d="M-30.52,-265.43 L-30.52,-238.57 L-26.45,-238.57 L-26.45,-265.43 L-30.52,-265.43 Z" fill="#1d1d1f" stroke="none" /></g>
-<g data-id="#M65"><path d="M-23.20,-269.50 L-23.20,-234.50 L-19.13,-234.50 L-19.13,-269.50 L-23.20,-269.50 Z" fill="#1d1d1f" stroke="none" /></g>
-<g data-id="#M65"><path d="M-28.49,-252.00 L-42.00,-252.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="#M65"><path d="M-21.16,-242.23 L0.00,-242.23 L0.00,-224.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="#M65"><path d="M0.81,-242.23 L-12.21,-247.93 L-12.21,-236.53 L0.81,-242.23 Z" fill="#1d1d1f" stroke="none" /></g>
-<g data-id="#M66"><path d="M383.94,-261.77 L364.00,-261.77 L364.00,-280.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="#M66"><path d="M394.52,-265.43 L394.52,-238.57 L390.45,-238.57 L390.45,-265.43 L394.52,-265.43 Z" fill="#1d1d1f" stroke="none" /></g>
-<g data-id="#M66"><path d="M387.20,-269.50 L387.20,-234.50 L383.13,-234.50 L383.13,-269.50 L387.20,-269.50 Z" fill="#1d1d1f" stroke="none" /></g>
-<g data-id="#M66"><path d="M392.49,-252.00 L406.00,-252.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="#M66"><path d="M385.16,-242.23 L364.00,-242.23 L364.00,-224.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="#M66"><path d="M363.19,-242.23 L376.21,-247.93 L376.21,-236.53 L363.19,-242.23 Z" fill="#1d1d1f" stroke="none" /></g>
-<g data-id="#M67"><path d="M-19.94,-9.77 L0.00,-9.77 L0.00,-28.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="#M67"><path d="M-30.52,-13.43 L-30.52,13.43 L-26.45,13.43 L-26.45,-13.43 L-30.52,-13.43 Z" fill="#1d1d1f" stroke="none" /></g>
-<g data-id="#M67"><path d="M-23.20,-17.50 L-23.20,17.50 L-19.13,17.50 L-19.13,-17.50 L-23.20,-17.50 Z" fill="#1d1d1f" stroke="none" /></g>
-<g data-id="#M67"><path d="M-28.49,-0.00 L-42.00,-0.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="#M67"><path d="M-21.16,9.77 L0.00,9.77 L0.00,28.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="#M67"><path d="M0.81,9.77 L-12.21,4.07 L-12.21,15.47 L0.81,9.77 Z" fill="#1d1d1f" stroke="none" /></g>
-<g data-id="#M68"><path d="M383.94,-9.77 L364.00,-9.77 L364.00,-28.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="#M68"><path d="M394.52,-13.43 L394.52,13.43 L390.45,13.43 L390.45,-13.43 L394.52,-13.43 Z" fill="#1d1d1f" stroke="none" /></g>
-<g data-id="#M68"><path d="M387.20,-17.50 L387.20,17.50 L383.13,17.50 L383.13,-17.50 L387.20,-17.50 Z" fill="#1d1d1f" stroke="none" /></g>
-<g data-id="#M68"><path d="M392.49,-0.00 L406.00,-0.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="#M68"><path d="M385.16,9.77 L364.00,9.77 L364.00,28.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="#M68"><path d="M363.19,9.77 L376.21,4.07 L376.21,15.47 L363.19,9.77 Z" fill="#1d1d1f" stroke="none" /></g>
-<g data-id="#Rtrack"><path d="M672.00,-28.00 L672.00,-12.21 L679.52,-8.95 L665.55,-5.70 L679.52,-1.63 L665.02,2.44 L679.52,6.51 L665.55,10.58 L672.00,12.21 L672.00,28.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="#Ctrack"><path d="M683.27,-256.53 L660.73,-256.53" fill="none" stroke="#1d1d1f" stroke-width="3.36" /></g>
-<g data-id="#Ctrack"><path d="M683.27,-247.47 L660.73,-247.47" fill="none" stroke="#1d1d1f" stroke-width="3.36" /></g>
-<g data-id="#Ctrack"><path d="M672.00,-256.53 L672.00,-280.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="#Ctrack"><path d="M672.00,-247.47 L672.00,-224.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="%g"><path d="M0.00,56.00 L0.00,70.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="%g"><path d="M-8.95,70.00 L8.95,70.00" fill="none" stroke="#1d1d1f" stroke-width="4.07" /></g>
-<g data-id="%g"><path d="M-5.70,78.14 L5.70,78.14" fill="none" stroke="#1d1d1f" stroke-width="4.07" /></g>
-<g data-id="%g"><path d="M-3.26,85.47 L3.26,85.47" fill="none" stroke="#1d1d1f" stroke-width="4.07" /></g>
-<g data-id="%g"><path d="M364.00,56.00 L364.00,70.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="%g"><path d="M355.05,70.00 L372.95,70.00" fill="none" stroke="#1d1d1f" stroke-width="4.07" /></g>
-<g data-id="%g"><path d="M358.30,78.14 L369.70,78.14" fill="none" stroke="#1d1d1f" stroke-width="4.07" /></g>
-<g data-id="%g"><path d="M360.74,85.47 L367.26,85.47" fill="none" stroke="#1d1d1f" stroke-width="4.07" /></g>
-<g data-id="%s"><path d="M0.00,-308.00 L0.00,-333.90" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="%s"><path d="M-14.00,-337.23 L14.00,-337.23 L14.00,-332.70 L-14.00,-332.70 L-14.00,-337.23 Z" fill="#1d1d1f" stroke="none" /></g>
-<g data-id="%s"><path d="M364.00,-308.00 L364.00,-333.90" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="%s"><path d="M350.00,-337.23 L378.00,-337.23 L378.00,-332.70 L350.00,-332.70 L350.00,-337.23 Z" fill="#1d1d1f" stroke="none" /></g>
-<g data-id="%io_port_VBN1"><circle cx="-93.92" cy="-224.00" r="3.47" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="%io_port_VBN1"><path d="M-84.00,-224.00 L-90.45,-224.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="%io_port_VDD"><circle cx="-93.92" cy="-168.00" r="3.47" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="%io_port_VDD"><path d="M-84.00,-168.00 L-90.45,-168.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="%io_port_VIN"><circle cx="-93.92" cy="-112.00" r="3.47" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="%io_port_VIN"><path d="M-84.00,-112.00 L-90.45,-112.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="%io_port_VIP"><circle cx="-93.92" cy="-0.00" r="3.47" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="%io_port_VIP"><path d="M-84.00,-0.00 L-90.45,-0.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="%io_port_VOC"><circle cx="-93.92" cy="56.00" r="3.47" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="%io_port_VOC"><path d="M-84.00,56.00 L-90.45,56.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="%io_port_VSS"><circle cx="-93.92" cy="112.00" r="3.47" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="%io_port_VSS"><path d="M-84.00,112.00 L-90.45,112.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="%io_port_vi_lo_n"><circle cx="-93.92" cy="168.00" r="3.47" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="%io_port_vi_lo_n"><path d="M-84.00,168.00 L-90.45,168.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="%io_port_vi_lo_p"><circle cx="-93.92" cy="224.00" r="3.47" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="%io_port_vi_lo_p"><path d="M-84.00,224.00 L-90.45,224.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="%l"><path d="M672.00,28.00 L672.00,42.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="%l"><path d="M406.00,-252.00 L420.00,-252.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="%l"><path d="M-42.00,-252.00 L-56.00,-252.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="%l"><path d="M672.00,-280.00 L672.00,-294.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="%l"><path d="M364.00,-224.00 L364.00,-210.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="%l"><path d="M364.00,-28.00 L364.00,-42.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="%l"><path d="M0.00,-224.00 L0.00,-210.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="%l"><path d="M0.00,-28.00 L0.00,-42.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="a usage of $JUNCTION"><circle cx="672.00" cy="-56.00" r="5.29" fill="#1d1d1f" stroke="none" /></g>
-<g data-id="a usage of $JUNCTION"><circle cx="672.00" cy="-70.00" r="5.29" fill="#1d1d1f" stroke="none" /></g>
-<g data-id="#M65::name"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="7.00" y="-266.70" font-size="14.00" font-weight="bold" textLength="28.46" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">M65</text></g></g>
-<g data-id="#M66::name"><g transform="matrix(1.000000000 0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="328.54" y="-266.70" font-size="14.00" font-weight="bold" textLength="28.46" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">M66</text></g></g>
-<g data-id="#M67::name"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="7.00" y="-14.70" font-size="14.00" font-weight="bold" textLength="28.46" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">M67</text></g></g>
-<g data-id="#M68::name"><g transform="matrix(1.000000000 0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="328.54" y="-14.70" font-size="14.00" font-weight="bold" textLength="28.46" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">M68</text></g></g>
-<g data-id="#Rtrack::name"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="685.30" y="-3.50" font-size="14.00" font-weight="bold" textLength="45.65" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">Rtrack</text></g></g>
-<g data-id="#Rtrack::value"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="685.30" y="16.80" font-size="14.00" font-weight="bold" textLength="34.38" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">550K</text></g></g>
-<g data-id="#Ctrack::name"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="688.80" y="-255.50" font-size="14.00" font-weight="bold" textLength="45.29" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">Ctrack</text></g></g>
-<g data-id="#Ctrack::value"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="688.80" y="-235.20" font-size="14.00" font-weight="bold" textLength="21.73" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">70f</text></g></g>
-<g data-id="a wire"><path d="M0.00,28.00 L0.00,56.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="a wire"><path d="M364.00,28.00 L364.00,56.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="%s::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="-14.33" y="-345.63" font-size="14.00" font-weight="bold" textLength="28.66" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VDD</text></g></g>
-<g data-id="a wire"><path d="M0.00,-280.00 L0.00,-308.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="%s::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="349.67" y="-345.63" font-size="14.00" font-weight="bold" textLength="28.66" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VDD</text></g></g>
-<g data-id="a wire"><path d="M364.00,-280.00 L364.00,-308.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="653.53" y="62.44" font-size="14.00" font-weight="bold" textLength="36.95" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VBN1</text></g></g>
-<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="424.20" y="-245.90" font-size="14.00" font-weight="bold" textLength="23.77" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VIN</text></g></g>
-<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="-82.82" y="-245.90" font-size="14.00" font-weight="bold" textLength="22.62" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VIP</text></g></g>
-<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="657.68" y="-302.23" font-size="14.00" font-weight="bold" textLength="28.63" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VOC</text></g></g>
-<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="338.83" y="-189.56" font-size="14.00" font-weight="bold" textLength="50.34" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">vi_lo_n</text></g></g>
-<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="338.83" y="-50.23" font-size="14.00" font-weight="bold" textLength="50.34" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">vi_lo_n</text></g></g>
-<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="-25.19" y="-189.56" font-size="14.00" font-weight="bold" textLength="50.39" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">vi_lo_p</text></g></g>
-<g data-id="%l::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="-25.19" y="-50.23" font-size="14.00" font-weight="bold" textLength="50.39" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">vi_lo_p</text></g></g>
-<g data-id="%io_port_VBN1::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="-138.45" y="-217.90" font-size="14.00" font-weight="bold" textLength="36.95" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VBN1</text></g></g>
-<g data-id="%io_port_VDD::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="-130.16" y="-161.90" font-size="14.00" font-weight="bold" textLength="28.66" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VDD</text></g></g>
-<g data-id="%io_port_VIN::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="-125.27" y="-105.90" font-size="14.00" font-weight="bold" textLength="23.77" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VIN</text></g></g>
-<g data-id="%io_port_VIP::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="-124.12" y="6.10" font-size="14.00" font-weight="bold" textLength="22.62" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VIP</text></g></g>
-<g data-id="%io_port_VOC::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="-130.13" y="62.10" font-size="14.00" font-weight="bold" textLength="28.63" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VOC</text></g></g>
-<g data-id="%io_port_VSS::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="-127.64" y="118.10" font-size="14.00" font-weight="bold" textLength="26.14" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">VSS</text></g></g>
-<g data-id="%io_port_vi_lo_n::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="-151.84" y="174.10" font-size="14.00" font-weight="bold" textLength="50.34" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">vi_lo_n</text></g></g>
-<g data-id="%io_port_vi_lo_p::netname"><g transform="matrix(1.000000000 -0.000000000 0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="-151.89" y="230.10" font-size="14.00" font-weight="bold" textLength="50.39" lengthAdjust="spacingAndGlyphs" fill="#1d1d1f" xml:space="preserve">vi_lo_p</text></g></g>
-<g data-id="a wire"><path d="M-42.00,-0.00 L-56.00,-0.00 L-56.00,-70.00 L672.00,-70.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="a wire"><path d="M406.00,-0.00 L420.00,-0.00 L420.00,-56.00 L672.00,-56.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="a wire"><path d="M672.00,-28.00 L672.00,-56.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="a wire"><path d="M672.00,-56.00 L672.00,-70.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g data-id="a wire"><path d="M672.00,-70.00 L672.00,-224.00" fill="none" stroke="#1d1d1f" stroke-width="2.24" /></g>
-<g font-family="DejaVu Sans, sans-serif" fill="#9b491c"><text x="7.00" y="-250.70" text-anchor="start" font-size="12" style="paint-order:stroke;stroke:#ffffff;stroke-width:2.2px;stroke-linejoin:round">110.0 µA</text><text x="7.00" y="-236.70" text-anchor="start" font-size="12" style="paint-order:stroke;stroke:#ffffff;stroke-width:2.2px;stroke-linejoin:round">2.173 mS</text><text x="357.00" y="-250.70" text-anchor="end" font-size="12" style="paint-order:stroke;stroke:#ffffff;stroke-width:2.2px;stroke-linejoin:round">110.0 µA</text><text x="357.00" y="-236.70" text-anchor="end" font-size="12" style="paint-order:stroke;stroke:#ffffff;stroke-width:2.2px;stroke-linejoin:round">2.173 mS</text><text x="7.00" y="1.30" text-anchor="start" font-size="12" style="paint-order:stroke;stroke:#ffffff;stroke-width:2.2px;stroke-linejoin:round">110.0 µA</text><text x="7.00" y="15.30" text-anchor="start" font-size="12" style="paint-order:stroke;stroke:#ffffff;stroke-width:2.2px;stroke-linejoin:round">2.367 mS</text><text x="357.00" y="1.30" text-anchor="end" font-size="12" style="paint-order:stroke;stroke:#ffffff;stroke-width:2.2px;stroke-linejoin:round">110.0 µA</text><text x="357.00" y="15.30" text-anchor="end" font-size="12" style="paint-order:stroke;stroke:#ffffff;stroke-width:2.2px;stroke-linejoin:round">2.367 mS</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="971" height="895" viewBox="63.82 -54.45 970.67 895.45" font-family="Noto Sans SC, Noto Sans CJK SC, Source Han Sans SC, sans-serif" style="font-kerning:none;font-variant-ligatures:none;text-spacing-trim:space-all;text-autospace:no-autospace">
+<rect class="backdrop" x="80.54" y="-46.45" width="945.95" height="879.45" fill="#ffffff" />
+<g data-id="#M65"><path d="M190.06,130.23 L210.00,130.23 L210.00,112.00" fill="none" stroke="#126554" stroke-width="2.24" /></g>
+<g data-id="#M65"><path d="M179.48,126.57 L179.48,153.43 L183.55,153.43 L183.55,126.57 L179.48,126.57 Z" fill="#126554" stroke="none" /></g>
+<g data-id="#M65"><path d="M186.80,122.50 L186.80,157.50 L190.87,157.50 L190.87,122.50 L186.80,122.50 Z" fill="#126554" stroke="none" /></g>
+<g data-id="#M65"><path d="M181.51,140.00 L168.00,140.00" fill="none" stroke="#126554" stroke-width="2.24" /></g>
+<g data-id="#M65"><path d="M188.84,149.77 L210.00,149.77 L210.00,168.00" fill="none" stroke="#126554" stroke-width="2.24" /></g>
+<g data-id="#M65"><path d="M210.81,149.77 L197.79,144.07 L197.79,155.47 L210.81,149.77 Z" fill="#126554" stroke="none" /></g>
+<g data-id="#M66"><path d="M663.94,130.23 L644.00,130.23 L644.00,112.00" fill="none" stroke="#126554" stroke-width="2.24" /></g>
+<g data-id="#M66"><path d="M674.52,126.57 L674.52,153.43 L670.45,153.43 L670.45,126.57 L674.52,126.57 Z" fill="#126554" stroke="none" /></g>
+<g data-id="#M66"><path d="M667.20,122.50 L667.20,157.50 L663.13,157.50 L663.13,122.50 L667.20,122.50 Z" fill="#126554" stroke="none" /></g>
+<g data-id="#M66"><path d="M672.49,140.00 L686.00,140.00" fill="none" stroke="#126554" stroke-width="2.24" /></g>
+<g data-id="#M66"><path d="M665.16,149.77 L644.00,149.77 L644.00,168.00" fill="none" stroke="#126554" stroke-width="2.24" /></g>
+<g data-id="#M66"><path d="M643.19,149.77 L656.21,144.07 L656.21,155.47 L643.19,149.77 Z" fill="#126554" stroke="none" /></g>
+<g data-id="#M67"><path d="M229.94,522.23 L210.00,522.23 L210.00,504.00" fill="none" stroke="#126554" stroke-width="2.24" /></g>
+<g data-id="#M67"><path d="M240.52,518.57 L240.52,545.43 L236.45,545.43 L236.45,518.57 L240.52,518.57 Z" fill="#126554" stroke="none" /></g>
+<g data-id="#M67"><path d="M233.20,514.50 L233.20,549.50 L229.13,549.50 L229.13,514.50 L233.20,514.50 Z" fill="#126554" stroke="none" /></g>
+<g data-id="#M67"><path d="M238.49,532.00 L252.00,532.00" fill="none" stroke="#126554" stroke-width="2.24" /></g>
+<g data-id="#M67"><path d="M231.16,541.77 L210.00,541.77 L210.00,560.00" fill="none" stroke="#126554" stroke-width="2.24" /></g>
+<g data-id="#M67"><path d="M209.19,541.77 L222.21,536.07 L222.21,547.47 L209.19,541.77 Z" fill="#126554" stroke="none" /></g>
+<g data-id="#M68"><path d="M624.06,522.23 L644.00,522.23 L644.00,504.00" fill="none" stroke="#126554" stroke-width="2.24" /></g>
+<g data-id="#M68"><path d="M613.48,518.57 L613.48,545.43 L617.55,545.43 L617.55,518.57 L613.48,518.57 Z" fill="#126554" stroke="none" /></g>
+<g data-id="#M68"><path d="M620.80,514.50 L620.80,549.50 L624.87,549.50 L624.87,514.50 L620.80,514.50 Z" fill="#126554" stroke="none" /></g>
+<g data-id="#M68"><path d="M615.51,532.00 L602.00,532.00" fill="none" stroke="#126554" stroke-width="2.24" /></g>
+<g data-id="#M68"><path d="M622.84,541.77 L644.00,541.77 L644.00,560.00" fill="none" stroke="#126554" stroke-width="2.24" /></g>
+<g data-id="#M68"><path d="M644.81,541.77 L631.79,536.07 L631.79,547.47 L644.81,541.77 Z" fill="#126554" stroke="none" /></g>
+<g data-id="#Ctrack"><path d="M900.53,403.27 L900.53,380.73" fill="none" stroke="#126554" stroke-width="3.36" /></g>
+<g data-id="#Ctrack"><path d="M891.47,403.27 L891.47,380.73" fill="none" stroke="#126554" stroke-width="3.36" /></g>
+<g data-id="#Ctrack"><path d="M900.53,392.00 L924.00,392.00" fill="none" stroke="#126554" stroke-width="2.24" /></g>
+<g data-id="#Ctrack"><path d="M891.47,392.00 L868.00,392.00" fill="none" stroke="#126554" stroke-width="2.24" /></g>
+<g data-id="#Rtrack"><path d="M868.00,686.00 L883.79,686.00 L887.05,678.48 L890.30,692.45 L894.37,678.48 L898.44,692.98 L902.51,678.48 L906.58,692.45 L908.21,686.00 L924.00,686.00" fill="none" stroke="#126554" stroke-width="2.24" /></g>
+<g data-id="a usage of $JUNCTION"><circle cx="420.00" cy="532.00" r="5.29" fill="#425866" stroke="none" /></g>
+<g data-id="a usage of $JUNCTION"><circle cx="798.00" cy="686.00" r="5.29" fill="#425866" stroke="none" /></g>
+<g data-id="#Ctrack::name"><g transform="matrix(-0.000000000 -1.000000000 1.000000000 -0.000000000 470.400000000 1288.000000000)"><text x="833.91" y="421.01" font-size="14.00" font-weight="bold" textLength="45.29" lengthAdjust="spacingAndGlyphs" fill="#902c32" xml:space="preserve">Ctrack</text></g></g>
+<g data-id="#Ctrack::value"><g transform="matrix(-0.000000000 -1.000000000 1.000000000 -0.000000000 490.700000000 1308.300000000)"><text x="877.77" y="421.01" font-size="14.00" font-weight="bold" textLength="21.73" lengthAdjust="spacingAndGlyphs" fill="#904706" xml:space="preserve">70f</text></g></g>
+<g data-id="#Rtrack::name"><g transform="matrix(0.000000000 -1.000000000 1.000000000 0.000000000 219.800000000 1565.200000000)"><text x="892.50" y="672.70" font-size="14.00" font-weight="bold" textLength="45.65" lengthAdjust="spacingAndGlyphs" fill="#902c32" xml:space="preserve">Rtrack</text></g></g>
+<g data-id="#Rtrack::value"><g transform="matrix(0.000000000 -1.000000000 1.000000000 0.000000000 240.100000000 1585.500000000)"><text x="912.80" y="672.70" font-size="14.00" font-weight="bold" textLength="34.38" lengthAdjust="spacingAndGlyphs" fill="#904706" xml:space="preserve">550K</text></g></g>
+<g data-id="a wire"><path d="M210.00,14.00 L210.00,112.00" fill="none" stroke="#425866" stroke-width="2.24" /></g>
+<g data-id="a wire"><path d="M210.00,14.00 L427.00,14.00" fill="none" stroke="#425866" stroke-width="2.24" /></g>
+<g data-id="a wire"><path d="M427.00,14.00 L644.00,14.00" fill="none" stroke="#425866" stroke-width="2.24" /></g>
+<g data-id="a wire"><path d="M644.00,14.00 L644.00,112.00" fill="none" stroke="#425866" stroke-width="2.24" /></g>
+<g data-id="a wire"><path d="M210.00,560.00 L210.00,798.00" fill="none" stroke="#425866" stroke-width="2.24" /></g>
+<g data-id="a wire"><path d="M210.00,798.00 L427.00,798.00" fill="none" stroke="#425866" stroke-width="2.24" /></g>
+<g data-id="a wire"><path d="M427.00,798.00 L644.00,798.00" fill="none" stroke="#425866" stroke-width="2.24" /></g>
+<g data-id="a wire"><path d="M644.00,560.00 L644.00,798.00" fill="none" stroke="#425866" stroke-width="2.24" /></g>
+<g data-id="a wire"><path d="M210.00,168.00 L210.00,336.00" fill="none" stroke="#425866" stroke-width="2.24" /></g>
+<g data-id="a wire"><path d="M210.00,336.00 L210.00,504.00" fill="none" stroke="#425866" stroke-width="2.24" /></g>
+<g data-id="a wire"><path d="M644.00,168.00 L644.00,336.00" fill="none" stroke="#425866" stroke-width="2.24" /></g>
+<g data-id="a wire"><path d="M644.00,336.00 L644.00,504.00" fill="none" stroke="#425866" stroke-width="2.24" /></g>
+<g data-id="a wire"><path d="M142.80,140.00 L168.00,140.00" fill="none" stroke="#425866" stroke-width="2.24" /></g>
+<g data-id="a wire"><path d="M686.00,140.00 L711.20,140.00" fill="none" stroke="#425866" stroke-width="2.24" /></g>
+<g data-id="a wire"><path d="M252.00,532.00 L420.00,532.00" fill="none" stroke="#425866" stroke-width="2.24" /></g>
+<g data-id="a wire"><path d="M420.00,532.00 L420.00,686.00" fill="none" stroke="#425866" stroke-width="2.24" /></g>
+<g data-id="a wire"><path d="M420.00,532.00 L602.00,532.00" fill="none" stroke="#425866" stroke-width="2.24" /></g>
+<g data-id="a wire"><path d="M420.00,686.00 L798.00,686.00" fill="none" stroke="#425866" stroke-width="2.24" /></g>
+<g data-id="a wire"><path d="M798.00,392.00 L798.00,686.00" fill="none" stroke="#425866" stroke-width="2.24" /></g>
+<g data-id="a wire"><path d="M798.00,392.00 L868.00,392.00" fill="none" stroke="#425866" stroke-width="2.24" /></g>
+<g data-id="a wire"><path d="M798.00,686.00 L868.00,686.00" fill="none" stroke="#425866" stroke-width="2.24" /></g>
+<g data-id="a wire"><path d="M924.00,392.00 L949.20,392.00" fill="none" stroke="#425866" stroke-width="2.24" /></g>
+<g data-id="a wire"><path d="M924.00,686.00 L949.20,686.00" fill="none" stroke="#425866" stroke-width="2.24" /></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="411.95" y="5.60" font-size="14.70" font-weight="bold" textLength="30.09" lengthAdjust="spacingAndGlyphs" fill="#204c68" xml:space="preserve">VDD</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="413.28" y="789.60" font-size="14.70" font-weight="bold" textLength="27.44" lengthAdjust="spacingAndGlyphs" fill="#204c68" xml:space="preserve">VSS</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="115.54" y="143.50" font-size="14.70" font-weight="bold" textLength="23.76" lengthAdjust="spacingAndGlyphs" fill="#204c68" xml:space="preserve">VIP</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="714.70" y="143.50" font-size="14.70" font-weight="bold" textLength="24.96" lengthAdjust="spacingAndGlyphs" fill="#204c68" xml:space="preserve">VIN</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="221.20" y="326.90" font-size="14.70" font-weight="bold" textLength="52.91" lengthAdjust="spacingAndGlyphs" fill="#204c68" xml:space="preserve">vi_lo_p</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="655.20" y="326.90" font-size="14.70" font-weight="bold" textLength="52.86" lengthAdjust="spacingAndGlyphs" fill="#204c68" xml:space="preserve">vi_lo_n</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="431.20" y="522.90" font-size="14.70" font-weight="bold" textLength="46.38" lengthAdjust="spacingAndGlyphs" fill="#204c68" xml:space="preserve">vtrack</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="952.70" y="395.50" font-size="14.70" font-weight="bold" textLength="30.06" lengthAdjust="spacingAndGlyphs" fill="#204c68" xml:space="preserve">VOC</text></g></g>
+<g data-id="a text"><g transform="matrix(1.000000000 -0.000000000 -0.000000000 1.000000000 0.000000000 -0.000000000)"><text x="952.70" y="689.50" font-size="14.70" font-weight="bold" textLength="38.79" lengthAdjust="spacingAndGlyphs" fill="#204c68" xml:space="preserve">VBN1</text></g></g>
+<g font-family="DejaVu Sans, sans-serif"><text x="224.7" y="127" text-anchor="start" font-size="20" fill="#902c32" font-weight="bold">M65</text><text x="224.7" y="145" text-anchor="start" font-size="14" fill="#904706" font-weight="normal">|ID| 110.04 µA</text><text x="224.7" y="160" text-anchor="start" font-size="14" fill="#904706" font-weight="normal">VGS +570.0</text><text x="224.7" y="175" text-anchor="start" font-size="14" fill="#904706" font-weight="normal">VDS +920.0</text><text x="224.7" y="190" text-anchor="start" font-size="14" fill="#904706" font-weight="normal">|Vth| 538.7</text><text x="224.7" y="205" text-anchor="start" font-size="14" fill="#904706" font-weight="normal">|VDSAT| 66.8</text><text x="629.3" y="127" text-anchor="end" font-size="20" fill="#902c32" font-weight="bold">M66</text><text x="629.3" y="145" text-anchor="end" font-size="14" fill="#904706" font-weight="normal">|ID| 110.04 µA</text><text x="629.3" y="160" text-anchor="end" font-size="14" fill="#904706" font-weight="normal">VGS +570.0</text><text x="629.3" y="175" text-anchor="end" font-size="14" fill="#904706" font-weight="normal">VDS +920.0</text><text x="629.3" y="190" text-anchor="end" font-size="14" fill="#904706" font-weight="normal">|Vth| 538.7</text><text x="629.3" y="205" text-anchor="end" font-size="14" fill="#904706" font-weight="normal">|VDSAT| 66.8</text><text x="195.3" y="519" text-anchor="end" font-size="20" fill="#902c32" font-weight="bold">M67</text><text x="195.3" y="537" text-anchor="end" font-size="14" fill="#904706" font-weight="normal">|ID| 110.04 µA</text><text x="195.3" y="552" text-anchor="end" font-size="14" fill="#904706" font-weight="normal">VGS +500.0</text><text x="195.3" y="567" text-anchor="end" font-size="14" fill="#904706" font-weight="normal">VDS +180.0</text><text x="195.3" y="582" text-anchor="end" font-size="14" fill="#904706" font-weight="normal">|Vth| 477.6</text><text x="195.3" y="597" text-anchor="end" font-size="14" fill="#904706" font-weight="normal">|VDSAT| 59.3</text><text x="658.7" y="519" text-anchor="start" font-size="20" fill="#902c32" font-weight="bold">M68</text><text x="658.7" y="537" text-anchor="start" font-size="14" fill="#904706" font-weight="normal">|ID| 110.04 µA</text><text x="658.7" y="552" text-anchor="start" font-size="14" fill="#904706" font-weight="normal">VGS +500.0</text><text x="658.7" y="567" text-anchor="start" font-size="14" fill="#904706" font-weight="normal">VDS +180.0</text><text x="658.7" y="582" text-anchor="start" font-size="14" fill="#904706" font-weight="normal">|Vth| 477.6</text><text x="658.7" y="597" text-anchor="start" font-size="14" fill="#904706" font-weight="normal">|VDSAT| 59.3</text></g></svg>

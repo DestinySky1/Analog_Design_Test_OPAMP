@@ -1,65 +1,25 @@
-hint ota.sp:21:5: RNL9403 route-overruled: UNROUTE removes 3 of 3 pins from this ROUTE-NET tree on VBN1 (13.7)
-hint ota.sp:21:5: RNL9403 route-overruled: UNROUTE removes 5 of 5 pins from this ROUTE-NET tree on VDD (13.7)
-hint ota.sp:21:5: RNL9403 route-overruled: UNROUTE removes 3 of 3 pins from this ROUTE-NET tree on VIN (13.7)
-hint ota.sp:21:5: RNL9403 route-overruled: UNROUTE removes 3 of 3 pins from this ROUTE-NET tree on VIP (13.7)
-hint ota.sp:21:5: RNL9403 route-overruled: UNROUTE removes 2 of 3 pins from this ROUTE-NET tree on VOC (13.7)
-hint ota.sp:21:5: RNL9403 route-overruled: UNROUTE removes 5 of 5 pins from this ROUTE-NET tree on VSS (13.7)
-hint ota.sp:21:5: RNL9403 route-overruled: UNROUTE removes 5 of 5 pins from this ROUTE-NET tree on vi_lo_n (13.7)
-hint ota.sp:21:5: RNL9403 route-overruled: UNROUTE removes 5 of 5 pins from this ROUTE-NET tree on vi_lo_p (13.7)
-hint ota.sp:136:5: RNL9403 route-overruled: UNROUTE removes 5 of 5 pins from this ROUTE-NET tree on VBN1 (13.7)
-hint ota.sp:136:5: RNL9403 route-overruled: UNROUTE removes 5 of 5 pins from this ROUTE-NET tree on VBN2 (13.7)
-hint ota.sp:136:5: RNL9403 route-overruled: UNROUTE removes 11 of 11 pins from this ROUTE-NET tree on VBP1 (13.7)
-hint ota.sp:136:5: RNL9403 route-overruled: UNROUTE removes 5 of 5 pins from this ROUTE-NET tree on VBP2 (13.7)
-hint ota.sp:136:5: RNL9403 route-overruled: UNROUTE removes 3 of 3 pins from this ROUTE-NET tree on VCMFB (13.7)
-hint ota.sp:136:5: RNL9403 route-overruled: UNROUTE removes 13 of 13 pins from this ROUTE-NET tree on VDD (13.7)
-hint ota.sp:136:5: RNL9403 route-overruled: UNROUTE removes 5 of 5 pins from this ROUTE-NET tree on VSS (13.7)
-hint ota.sp:136:5: RNL9403 route-overruled: UNROUTE removes 3 of 3 pins from this ROUTE-NET tree on vi_lo_n (13.7)
-hint ota.sp:136:5: RNL9403 route-overruled: UNROUTE removes 3 of 3 pins from this ROUTE-NET tree on vi_lo_p (13.7)
-hint ota.sp:331:5: RNL9403 route-overruled: UNROUTE removes 5 of 5 pins from this ROUTE-NET tree on VBIAS1 (13.7)
-hint ota.sp:331:5: RNL9403 route-overruled: UNROUTE removes 5 of 5 pins from this ROUTE-NET tree on VBIAS2 (13.7)
-hint ota.sp:331:5: RNL9403 route-overruled: UNROUTE removes 5 of 5 pins from this ROUTE-NET tree on VBN1 (13.7)
-hint ota.sp:331:5: RNL9403 route-overruled: UNROUTE removes 5 of 5 pins from this ROUTE-NET tree on VDD (13.7)
-hint ota.sp:331:5: RNL9403 route-overruled: UNROUTE removes 9 of 9 pins from this ROUTE-NET tree on VSS (13.7)
-hint ota.sp:494:5: RNL9403 route-overruled: UNROUTE removes 3 of 3 pins from this ROUTE-NET tree on VBN1 (13.7)
-hint ota.sp:494:5: RNL9403 route-overruled: UNROUTE removes 7 of 7 pins from this ROUTE-NET tree on VCMFB (13.7)
-hint ota.sp:494:5: RNL9403 route-overruled: UNROUTE removes 7 of 7 pins from this ROUTE-NET tree on VDD (13.7)
-hint ota.sp:494:5: RNL9403 route-overruled: UNROUTE removes 7 of 7 pins from this ROUTE-NET tree on VSS (13.7)
-hint ota.sp:633:5: RNL9403 route-overruled: UNROUTE removes 5 of 5 pins from this ROUTE-NET tree on VBN1 (13.7)
-hint ota.sp:633:5: RNL9403 route-overruled: UNROUTE removes 19 of 19 pins from this ROUTE-NET tree on VBN2 (13.7)
-hint ota.sp:633:5: RNL9403 route-overruled: UNROUTE removes 3 of 3 pins from this ROUTE-NET tree on VBP1 (13.7)
-hint ota.sp:633:5: RNL9403 route-overruled: UNROUTE removes 3 of 3 pins from this ROUTE-NET tree on VDD (13.7)
-hint ota.sp:633:5: RNL9403 route-overruled: UNROUTE removes 5 of 5 pins from this ROUTE-NET tree on VSS (13.7)
-hint ota.sp:741:5: RNL9403 route-overruled: UNROUTE removes 5 of 5 pins from this ROUTE-NET tree on VBN1 (13.7)
-hint ota.sp:741:5: RNL9403 route-overruled: UNROUTE removes 7 of 7 pins from this ROUTE-NET tree on VBP1 (13.7)
-hint ota.sp:741:5: RNL9403 route-overruled: UNROUTE removes 19 of 19 pins from this ROUTE-NET tree on VBP2 (13.7)
-hint ota.sp:741:5: RNL9403 route-overruled: UNROUTE removes 5 of 5 pins from this ROUTE-NET tree on VDD (13.7)
-hint ota.sp:741:5: RNL9403 route-overruled: UNROUTE removes 3 of 3 pins from this ROUTE-NET tree on VSS (13.7)
-hint ota.sp:848:5: RNL9403 route-overruled: UNROUTE removes 7 of 7 pins from this ROUTE-NET tree on VBIAS1 (13.7)
-hint ota.sp:848:5: RNL9403 route-overruled: UNROUTE removes 7 of 7 pins from this ROUTE-NET tree on VBIAS2 (13.7)
-hint ota.sp:848:5: RNL9403 route-overruled: UNROUTE removes 3 of 3 pins from this ROUTE-NET tree on VBN1 (13.7)
-hint ota.sp:848:5: RNL9403 route-overruled: UNROUTE removes 3 of 3 pins from this ROUTE-NET tree on VBP1 (13.7)
-hint ota.sp:848:5: RNL9403 route-overruled: UNROUTE removes 5 of 5 pins from this ROUTE-NET tree on VDD (13.7)
-hint ota.sp:848:5: RNL9403 route-overruled: UNROUTE removes 5 of 5 pins from this ROUTE-NET tree on VSS (13.7)
-hint ota.sp:951:5: RNL9403 route-overruled: UNROUTE removes 2 of 3 pins from this ROUTE-NET tree on VON1 (13.7)
-hint ota.sp:951:5: RNL9403 route-overruled: UNROUTE removes 2 of 3 pins from this ROUTE-NET tree on VOP1 (13.7)
-hint ota.sp:951:5: RNL9403 route-overruled: UNROUTE removes 2 of 3 pins from this ROUTE-NET tree on net17 (13.7)
-hint ota.sp:951:5: RNL9403 route-overruled: UNROUTE removes 2 of 3 pins from this ROUTE-NET tree on net18 (13.7)
-hint ota.sp:951:5: RNL9403 route-overruled: UNROUTE removes 2 of 3 pins from this ROUTE-NET tree on net8 (13.7)
-hint ota.sp:951:5: RNL9403 route-overruled: UNROUTE removes 2 of 3 pins from this ROUTE-NET tree on net9 (13.7)
-hint ota.sp:274:5: RNL7000 close: folded_stage: the wire of &net8 from %io_port_net8::pin to %rt5 (line 274) and the wire of &net3 from #M13::d to %rt8 (line 283) run 1 apart for 78: crowded
-hint ota.sp:274:5: RNL7000 close: folded_stage: the wire of &net8 from %io_port_net8::pin to %rt5 (line 274) and the wire of &net9 from %io_port_net9::pin to %rt6 (line 277) run 1 apart for 35: crowded
-hint ota.sp:280:5: RNL7000 close: folded_stage: the wire of &net1 from #M12::d to %rt7 (line 280) and the wire of &net3 from #M13::d to %rt8 (line 283) run 1 apart for 28: crowded
-hint ota.sp:271:5: RNL7016 zero-length: folded_stage: the wire of &VOP1 from %rt3 to %rt4 (line 271) has no length
-hint ota.sp:280:5: RNL7001 crossings: folded_stage: 11 crossings of wires: &VON1 with &net1 at (20, 7.4), &VON1 with &net3 at (0, 7.4), &VON1 with &VOP1 at (48, 4), &VOP1 with &net1 at (20, 4), &VOP1 with &net3 at (0, 4), &net8 with &net1 at (48, -6), &net8 with &net3 at (78, -6), &net8 with &net9 at (78, 29) and 3 more
-hint ota.sp:429:5: RNL7000 close: push_pull: the wire of &VOP1 from %io_port_VOP1::pin to %rt5 (line 429) and the wire of &net18 from %rt10 to #M41::d (line 443) run 1 apart for 19: crowded
-hint ota.sp:421:5: RNL7001 crossings: push_pull: 10 crossings of wires: &VON with &VON1 at (-8, 1), &VON with &VOP at (24, 1), &VON with &net17 at (0, 1), &VON with &net17 at (3, 1), &VON with &VOP1 at (49, -10), &VOP with &net17 at (0, -6.4), &VOP with &net17 at (3, -6.4), &VOP with &VOP1 at (24, -10) and 2 more
-hint ota.sp:570:5: RNL7000 close: cm_feedback: the wire of &VOC from %rt1 to %rt2 (line 570) and the wire of &net23 from #M45::s to %rt8 (line 585) run 1 apart for 12: crowded
-hint ota.sp:570:5: RNL7000 close: cm_feedback: the wire of &VOC from %rt1 to %rt2 (line 570) and the wire of &net23 from %rt8 to #M46::s (line 587) run 1 apart for 12: crowded
-hint ota.sp:581:5: RNL7000 close: cm_feedback: the wire of &VON from %rt6 to #Cf1::p (line 581) and the wire of &VOP from %io_port_VOP::pin to %rt7 (line 582) run 1 apart for 12: crowded
-hint ota.sp:582:5: RNL7001 crossings: cm_feedback: 7 crossings of wires: &VSS with &VOP at (12, -15), &VOC with &VOCREF at (-24, 4), &VOC with &net23 at (12, 4), &VOC with &VOP at (52, 8), &VON with &net23 at (12, -8), &VON with &VOP at (52, -8), &net21 with &VOCREF at (24, 13)
-hint ota.sp:1006:5: RNL7000 close: compensation: the wire of &VON from %io_port_VON::pin to %rt1 (line 1006) and the wire of &VOP from %rt4 to #Rz1::n (line 1015) run 1 apart for 16: crowded
-hint ota.sp:1012:5: RNL7001 crossings: compensation: 2 crossings of wires: &VON with &VOP at (0, -5), &VON with &VOP at (64, -5)
-0 errors, 0 violations, 0 warnings, 61 hints
+hint ota.sp:91:18: RNL0003 host-non-ascii-comment: non-ASCII characters in host comments have not been verified for the simulator/version used by this generic adapter; check compatibility before simulation (3.1)
+hint ota.sp:3: RNL9406 crowded-node: OTA: 80 devices directly in this level, in no group under it; consider grouping its functional blocks with GROUP (more than 20 devices in one node of the tree of groups, 11.5)
+hint ota.sp:428:5: RNL7008 partly-named: OTA: &VBIAS1 is drawn in 3 pieces joined only by its name: {#M2:d, #M2:g, #M49:d} wired, {#M33:g} wired, {#M41:g} wired; wire them, or draw the net by name alone
+hint ota.sp:420:5: RNL7008 partly-named: OTA: &VBIAS2 is drawn in 3 pieces joined only by its name: {#M48:d, #M3:d, #M3:g} wired, {#M34:g} wired, {#M40:g} wired; wire them, or draw the net by name alone
+hint ota.sp:96:5: RNL7008 partly-named: OTA: &VBN1 is drawn in 8 pieces joined only by its name: {#R8:n, #M19:d, #M18:g} wired, {#M29:g} wired, {#M9:g, #M8:g} wired, {#M49:g} wired, {#M55:g} wired, {#M57:g} wired, {#M59:g} wired, {#Rtrack:n} wired; wire them, or draw the net by name alone
+hint ota.sp:98:5: RNL7008 partly-named: OTA: &VBN2 is drawn in 3 pieces joined only by its name: {#M19:g} wired, {#M17:d, #M25:d, #M25:g, #M20:g, #M21:g, #M26:g, #M27:g, #M28:g} wired, {#M1:g, #M10:g} wired; wire them, or draw the net by name alone
+hint ota.sp:93:5: RNL7008 partly-named: OTA: &VBP1 is drawn in 6 pieces joined only by its name: {#M14:g, #M16:d, #R8:p, #M17:g} wired, {#M11:g} wired, {#M7:g, #M6:g} wired, {#M48:g} wired, {#M54:g} wired, {#M58:g} wired; wire them, or draw the net by name alone
+hint ota.sp:95:5: RNL7008 partly-named: OTA: &VBP2 is drawn in 3 pieces joined only by its name: {#M16:g} wired, {#M31:g, #M30:g, #M24:g, #M23:g, #M22:g, #M32:d, #M32:g, #M29:d} wired, {#M5:g, #M4:g} wired; wire them, or draw the net by name alone
+hint ota.sp:286:5: RNL7008 partly-named: OTA: &VCMFB is drawn in 2 pieces joined only by its name: {#M64:g} wired, {#M63:d, #M63:g, #M45:d} wired; wire them, or draw the net by name alone
+hint ota.sp:93:5: RNL7008 partly-named: OTA: &VDD is drawn in 6 pieces joined only by its name: {#M14:s, #M17:s, #M31:s, #R2:p} wired, {#M64:s, #M11:s, #M7:s, #M6:s} wired, {#M48:s, #M0:s} wired, {#M54:s, #M44:s, #M58:s, #M43:s} wired, {#M63:s, #M62:s} wired, {#M65:d, #M66:d} wired; wire them, or draw the net by name alone
+hint ota.sp:717:5: RNL7008 partly-named: OTA: &VOC is drawn in 2 pieces joined only by its name: {#R0:n, #R1:p, #Cf0:n, #Cf1:n, #Rc:p, #M45:g} wired, {#Ctrack:p} wired; wire them, or draw the net by name alone
+hint ota.sp:129:5: RNL7008 partly-named: OTA: &VOCREF is drawn in 2 pieces joined only by its name: {#R2:n, #R3:p} wired, {#M46:g} wired; wire them, or draw the net by name alone
+hint ota.sp:312:5: RNL7008 partly-named: OTA: &VON is drawn in 3 pieces joined only by its name: {#Rz5:n} wired, {#M43:d, #M42:d, #Rz2:n, #Rz3:n} wired, {#R1:n, #Cf1:p} wired; wire them, or draw the net by name alone
+hint ota.sp:296:5: RNL7008 partly-named: OTA: &VON1 is drawn in 2 pieces joined only by its name: {#M5:d, #M1:d} wired, {#M54:d, #M33:s, #M33:b, #M34:d, #M44:g, #C0:p} wired; wire them, or draw the net by name alone
+hint ota.sp:310:5: RNL7008 partly-named: OTA: &VOP is drawn in 3 pieces joined only by its name: {#Rz4:n} wired, {#M44:d, #M36:d, #Rz0:n, #Rz1:n} wired, {#R0:p, #Cf0:p} wired; wire them, or draw the net by name alone
+hint ota.sp:304:5: RNL7008 partly-named: OTA: &VOP1 is drawn in 2 pieces joined only by its name: {#M4:d, #M10:d} wired, {#M58:d, #M41:s, #M41:b, #M40:d, #M43:g, #C2:p} wired; wire them, or draw the net by name alone
+hint ota.sp:100:5: RNL7008 partly-named: OTA: &VSS is drawn in 6 pieces joined only by its name: {#M18:s, #M28:s, #M29:s, #R3:n} wired, {#M9:s, #M8:s} wired, {#M15:s, #M49:s} wired, {#M55:s, #M36:s, #M57:s, #M42:s} wired, {#Cc:n, #M59:s} wired, {#M67:s, #M68:s} wired; wire them, or draw the net by name alone
+hint ota.sp:290:5: RNL7008 partly-named: OTA: &vi_lo_n is drawn in 2 pieces joined only by its name: {#M13:g} wired, {#M66:s, #M68:d} wired; wire them, or draw the net by name alone
+hint ota.sp:292:5: RNL7008 partly-named: OTA: &vi_lo_p is drawn in 2 pieces joined only by its name: {#M12:g} wired, {#M65:s, #M67:d} wired; wire them, or draw the net by name alone
+hint ota.sp:389:5: RNL7001 crossings: OTA: 2 crossings of wires: &net1 with &net3 at (193, -76), &VSS with &vtrack at (46, -257)
+0 errors, 0 violations, 0 warnings, 20 hints
 
-Hierarchical pin order and expanded device connections / parameters match round5/ota.cir.
-Counter({'M': 57, 'R': 13, 'C': 10})
+SPICE pins and all 80 element records match round5/ota.cir (57 MOS, 13 R, 10 C).
+TT 1.1 V 27 C: 42 node voltages, 57 device operating points and 271 complex differential AC samples compared between the drawing and simulation netlists.
+Max |delta Vnode| = 5.838e-11 V; max |delta differential gain| = 4.086e-07 V/V.
