@@ -1,20 +1,12 @@
-"""Measure common-mode operating ranges and output-consistent AC rejection ratios."""
-import argparse
-import csv
-from concurrent.futures import ThreadPoolExecutor
-from pathlib import Path
-
+"""DC operating ranges and AC rejection measurements."""
 import numpy as np
-from bench import OPTIONS, PINS, setup, simulate
+from bench import OPTIONS, PINS, setup
 from measure import db, run_spice, table
-from size import write_csv
-from verify import checks
 
 
 REF = 0.75
 DVID = 1e-7
 TRACK_V = 0.010
-NOMINAL = "tt_1.1_27"
 AC = "ac dec 30 1 1G"
 
 
@@ -130,101 +122,3 @@ def rejection(dut, work, row):
         samples.append(dict(case=case,seed=row["seed"],f_Hz=freq,
                             **{key:(float(v[j]) if np.isfinite(v[j]) else None) for key,v in ratios.items()}))
     return samples
-
-
-def scan(dut, work, row):
-    seed=row["seed"]
-    ranges=[] if seed else dc_sweep(dut,work,row["corner"],float(row["supply_V"]),float(row["temp_C"]),row["case"])
-    return ranges,rejection(dut,work,row)
-
-
-def operating_points(dut,work,rows):
-    requests=[]
-    for row in rows:
-        if row["case"]!=NOMINAL or row["criterion"]!="gain_3dB_and_track10mV" or not row["center_pass"]:
-            continue
-        # Check the operating region on a 10 mV grid. DC endpoints are tabulated separately.
-        for mv in range(int(np.ceil(row["cmd_low_V"]*100))*10,int(np.floor(row["cmd_high_V"]*100))*10+1,10):
-            requests.append((row["mode"],mv))
-    def measure(point):
-        mode,mv=point
-        vic=mv/1000 if mode=="input" else REF
-        source=dut
-        if mode=="output":
-            current=(mv/1000-.55)/100000
-            source=dut.replace(".ends OTA", f"Itest VSS VOCREF {current:.16g}\n.ends OTA")
-        result=simulate(source,work/"nominal_dynamic"/f"{mode}_{mv}",vic=vic)
-        failed=checks(result)
-        if result["cm_crossings"]!=1 or (result["cm_pm_deg"] or 0)<60:
-            failed.append("cm_margin")
-        return dict(mode=mode,cmd_V=mv/1000,ocm_V=result["voc_V"],passed=not failed,failed=" ".join(failed),
-                    **{k:result[k] for k in ("dm_pm_deg","cm_pm_deg","rise_settle_ns","fall_settle_ns","rise_dynamic10_pct","fall_dynamic10_pct")})
-    with ThreadPoolExecutor(4) as pool:
-        return list(pool.map(measure,requests))
-
-
-def joint_and_divider(dut, output, work):
-    """Nominal two-axis DC grid and an independent six-pin divider check."""
-    path = work / "joint_dc"
-    setup(path, dut.replace(".ends OTA", "Gset VSS VOCREF cmd half 10u\n.ends OTA")
-          .replace("VOP VSS\n", "VOP VSS cmd half\n"), "tt", None)
-    body = (f"{OPTIONS}\n.temp 27\nX1 {PINS} cmd half OTA\nVdd vdd 0 1.1\n"
-            "Vcm cm 0 .75\nVcmd cmd 0 .55\nVhalf half 0 .55\nVid id 0 0\n"
-            "Ep ip cm id 0 .5\nEm im cm id 0 -.5\nClp op 0 450f\nClm om 0 450f")
-    ctrl = []
-    for key, delta in (("p", DVID), ("m", -DVID)):
-        ctrl.extend([f"alter Vid={delta}", "dc Vcm .50 1.10 .01 Vcmd .40 .80 .01",
-                     f"wrdata {key}.txt v(cm) v(cmd) v(op) v(om)"])
-    run_spice(path, "joint", body, "\n".join(ctrl))
-    _, vi, vr, vp, vn = table(path, "p")
-    _, mi, mr, mp, mn = table(path, "m")
-    np.testing.assert_allclose([vi, vr], [mi, mr], atol=1e-9)
-    gain = (vp-vn-mp+mn)/(2*DVID)
-    voc = (vp+vn+mp+mn)/4
-    center = np.isclose(vi, REF) & np.isclose(vr, .55)
-    assert sum(center) == 1 and len(vi) == 41*61
-    valid = (gain >= gain[center][0]*10**(-3/20)) & (abs(voc-vr) <= TRACK_V)
-    np.savez_compressed(output/"joint_dc.npz", vic_V=vi, vref_V=vr, voc_V=voc, gain_VV=gain,
-                        qualified=valid)
-    with np.load(work/NOMINAL/"output/sweep.npz") as raw:
-        sample = []
-        for target in (.48, .516, .55, .62, .719, .75):
-            run = work/"divider"/str(round(target*1000))
-            fraction = target/1.1
-            physical = dut.replace("R2 VDD VOCREF 200K", f"R2 VDD VOCREF {1e5/fraction:.16g}")
-            physical = physical.replace("R3 VOCREF VSS 200K", f"R3 VOCREF VSS {1e5/(1-fraction):.16g}")
-            setup(run, physical, "tt", None)
-            run_spice(run, "divider", f"{OPTIONS}\n.temp 27\nX1 {PINS} OTA\nVdd vdd 0 1.1\n"
-                      "Vip ip 0 .75\nVim im 0 .75\nClp op 0 450f\nClm om 0 450f",
-                      "op\nwrdata divider.txt v(x1.vocref) v(op) v(om)")
-            _, actual_ref, op, om = table(run, "divider")[:, 0]
-            actual = (op+om)/2
-            other = np.interp(target, raw["x_V"], raw["voc_V"])
-            assert abs(actual - other) < 1e-5 and abs(actual_ref-target) < 2e-6
-            sample.append(dict(target_V=target, divider_ref_V=actual_ref, divider_voc_V=actual,
-                               injection_voc_V=other, delta_V=actual-other))
-    write_csv(output/"divider_crosscheck.csv", sample)
-
-
-def run(design,output,work):
-    output.mkdir(parents=True,exist_ok=True)
-    netlists = design / "netlists" if (design / "netlists").is_dir() else design
-    results = design / "results" if (design / "results").is_dir() else design
-    dut=(netlists/"ota.cir").read_text()
-    cases=[]
-    for fn in ("pvt.csv","mismatch.csv"):
-        with (results/fn).open() as fp: cases.extend(csv.DictReader(fp))
-    with ThreadPoolExecutor(4) as pool:
-        datasets=list(pool.map(lambda r:scan(dut,work,r),cases))
-    ranges=[r for data,_ in datasets for r in data]
-    write_csv(output/"dc_ranges.csv",ranges)
-    write_csv(output/"rejection.csv",[r for _,data in datasets for r in data])
-    write_csv(output/"operating_points.csv",operating_points(dut,work,ranges))
-    joint_and_divider(dut,output,work)
-
-
-if __name__=="__main__":
-    p=argparse.ArgumentParser(description=__doc__)
-    for name in ("design","output","work"):p.add_argument(name,type=Path)
-    a=p.parse_args()
-    run(a.design,a.output,a.work)

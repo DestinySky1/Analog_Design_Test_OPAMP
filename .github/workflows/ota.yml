@@ -20,7 +20,8 @@ jobs:
           export PATH="$RUNNER_TEMP:$PATH"
           rnl check round3/schematics/ota.rnl.sp
           python3 sim/check_schematic.py
-          rnl check round5/schematics/rail_to_rail/stage1.sp
+          python3 round5/tb/rail_to_rail/draw_stage.py "$RUNNER_TEMP/round5-drawing"
+          cmp round5/schematics/rail_to_rail/stage1.sp "$RUNNER_TEMP/round5-drawing/stage1.sp"
           rnl check round4/schematics/ota.rnl.sp
           python3 sim/check_schematic.py round4
   replay:
@@ -116,8 +117,8 @@ jobs:
           for key in ("low_V", "high_V"):
               assert abs(found[key] - saved[key]) < 0.002, (key, found[key], saved[key])
           PYTHON
-      - name: Check the hand-wired round-five schematic and replay its DC and AC responses
-        run: python3 round5/tb/schematic_op.py round5 /tmp/round5-schematic
+      - name: Compare the drawn rail-to-rail input stage with the simulation netlist at both rails and mid-supply
+        run: python3 round5/tb/rail_to_rail/check_stage.py /tmp/round5-schematic
       - name: Characterize single transistors, size each stage, then test the integrated design
         run: |
           python3 round4/tb/devices.py round4-replay/scan

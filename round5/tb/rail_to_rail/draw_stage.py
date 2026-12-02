@@ -1,12 +1,10 @@
 """Draw the complementary signal paths of stage one using the actual instance lines."""
 import argparse
 import subprocess
-import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parent))
-import reference_drawing as drawing
+import drawing
 
 
 def input_bank(g, pmos):
@@ -76,8 +74,8 @@ def main():
     nets={pin[1] for pin in diagram.pins.values()}
     external={n for k,r in rows.items() if k not in diagram.parts for n in r[1:5 if k.startswith("M") else 3]}
     # The extracted view exports each net that connects to a device on another sheet.
-    drawing.TOP[:]=sorted((nets&external)|{"VIP","VIN","VDD","VSS"})
-    source=drawing.emit([diagram],rows,title="FoldedInput",offset=(0,0))
+    ports=sorted((nets&external)|{"VIP","VIN","VDD","VSS"})
+    source=drawing.emit(diagram,rows,"FoldedInput",ports)
     dest=args.dest
     dest.mkdir(parents=True,exist_ok=True)
     path=dest/"stage1.sp"
